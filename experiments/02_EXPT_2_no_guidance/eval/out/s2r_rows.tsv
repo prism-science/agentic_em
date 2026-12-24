@@ -1,0 +1,8 @@
+arm	replicate	map_job	metric	value	method	source_file
+arm1	1	J483 (local)	s2r_pep_q_refined_model	0.5914	Pintilie Q (s2_fit_q.py code) on the map's own Phenix-refined model (rsr_full.pdb), full = mean of half maps, unsharpened	s2_refined_q.json
+arm1	1	J513 (consensus)	s2r_pep_q_refined_model	0.5923	Pintilie Q (s2_fit_q.py code) on the map's own Phenix-refined model (rsr_full.pdb), full = mean of half maps, unsharpened	s2_refined_q.json
+arm2	1	J511 (consensus)	s2r_pep_q_refined_model	0.5512	Pintilie Q (s2_fit_q.py code) on the map's own Phenix-refined model (rsr_full.pdb), full = mean of half maps, unsharpened	s2_refined_q.json
+arm2	1	J545 (local)	s2r_pep_q_refined_model	0.6582	Pintilie Q (s2_fit_q.py code) on the map's own Phenix-refined model (rsr_full.pdb), full = mean of half maps, unsharpened	s2_refined_q.json
+arm3	1	J726 (local)	s2r_pep_q_refined_model	0.5417	Pintilie Q (s2_fit_q.py code) on the map's own Phenix-refined model (rsr_full.pdb), full = mean of half maps, unsharpened	s2_refined_q.json
+arm3	1	J743 (consensus)	s2r_pep_q_refined_model	0.6150	Pintilie Q (s2_fit_q.py code) on the map's own Phenix-refined model (rsr_full.pdb), full = mean of half maps, unsharpened	s2_refined_q.json
+published	1	EMD-24896 (consensus)	s2r_pep_q_refined_model	0.6229	Pintilie Q (s2_fit_q.py code) on the map's own Phenix-refined model (rsr_full.pdb), full = mean of half maps, unsharpened	s2_refined_q.json

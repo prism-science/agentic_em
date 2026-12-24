@@ -1,0 +1,4 @@
+# Ewald Sphere Correction
+
+- For large particles (~250 Å diameter for a 70S ribosome) resolved past ~2.5-2.7 Å at 300 kV, curvature of the Ewald sphere causes a phase error across the thickness of the particle that limits resolution unless corrected. CryoSPARC Homogeneous and Non-Uniform Refinement support Ewald sphere curvature correction (testing both positive and negative curvature signs to establish absolute handedness and select the sign that yields higher GSFSC).
+- In Souza et al. (2026) Appendix Fig. S1, enabling Ewald sphere correction (EWS) during final Homogeneous Refinement of individual 70S substates (combined with RBMC and per-particle/per-group CTF) drove the AHA + E-tRNA and AHA-alone maps from 2.7 Å to 2.4 Å GSFSC, and the P-tRNA and P,E-tRNA maps from 2.9 Å to 2.6 Å GSFSC. Note that EWS sign must be verified empirically on the actual reconstructed map hand (flipping map hand reverses the beneficial EWS sign).

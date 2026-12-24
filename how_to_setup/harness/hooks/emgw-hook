@@ -1,0 +1,443 @@
+#!/usr/bin/python3 -I
+"""Antigravity lifecycle hook for EXPT_HET1 (SessionStart + PreToolUse + PreInvocation + Stop).
+
+1. SessionStart:
+   - Injects LIBRARY.md (full_context) or ORG.md (no_context) into top-level lead ONLY
+     (conversationId == rootConversationId), guarded against double-injection on resume.
+2. PreToolUse (matcher: "*"):
+   - Hard-denies web/browser/marketplace/workflow/swarm/schedule/define_subagent/MCP/image tools.
+   - Prevents nested subagents and restricts lead's invoke_subagent TypeName strictly to run.json roster.
+   - Lead inline-media budget guard on read_file for image/PDF files (single file <= 2 MiB,
+     cumulative lead session media <= 16 MiB, auto-resets on compaction) to prevent agy's
+     24 MiB gRPC request inline-media limit crash (observed in nx_arm2_rep1).
+   - On subagent `send_message` to project lead: contacts host Task Validator (`validate_send`)
+     BEFORE delivery, blocking flawed handoffs up to max_revisions=2 per lead-assigned task turn.
+   - Rewrites run_command CommandLine to tag EMGW_AGENT / EMGW_AGENT_ID for gateway attribution.
+3. PreInvocation (lead ONLY):
+   - Contacts external host Monitor (`pre_invocation`), detects lead compaction, schedules 30-min
+     active checkpoints, and injects pending steering notes / validator escalations via injectSteps.
+4. Stop (lead + subagent fallback):
+   - Lead (`NO_TOOL_CALL` + `fullyIdle`): mandatory final audit (`stop`).
+   - Subagent (`NO_TOOL_CALL` + `fullyIdle`): lightweight fallback (`validate_subagent_stop`).
+"""
+import json
+import os
+import re
+import socket
+import sys
+import time
+from pathlib import Path
+
+NAME = re.compile(r"^[A-Za-z0-9_.:-]{1,80}$")
+MON_SOCK_ENV = os.environ.get("MON_SOCK", "")
+MON_TIMEOUT = float(os.environ.get("MON_TIMEOUT", "320"))
+
+
+def _resolve_mon_sock() -> str:
+    if MON_SOCK_ENV:
+        return MON_SOCK_ENV
+    if os.path.isdir("/run/agentic-em/mon"):
+        return "/run/agentic-em/mon/m.sock"
+    return "/run/agentic-em/mon.sock"
+
+# Inline-media guard for top-level lead (agy hard limit is 25,165,824 B = 24 MiB per gRPC request)
+MEDIA_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp", ".tif", ".tiff", ".pdf"}
+LEAD_SINGLE_MEDIA_MAX_BYTES = 2_000_000        # 2.0 MiB per single image/PDF read by lead
+LEAD_TOTAL_MEDIA_MAX_BYTES = 16_000_000        # 16.0 MiB cumulative between compactions
+MEDIA_STATE_PATH = Path("/tmp/emgw_lead_media_budget.json")
+
+ALWAYS_DENY = {
+    "search_web",
+    "read_url_content",
+    "open_browser_url",
+    "read_browser_page",
+    "browser_subagent",
+    "click_browser_pixel",
+    "capture_browser_console_logs",
+    "capture_browser_screenshot",
+    "execute_browser_javascript",
+    "list_browser_pages",
+    "search_marketplace",
+    "run_workflow",
+    "swarm",
+    "schedule",
+    "define_subagent",
+    "call_mcp_tool",
+    "list_plugin_accounts",
+    "generate_image",
+    "ask_question",
+    "ask_permission",
+    "ask_custom_permission",
+}
+
+
+def q(s: str) -> str:
+    return "'" + str(s).replace("'", "'\\''") + "'"
+
+
+def load_run_meta(ev: dict) -> tuple[Path, dict]:
+    for cand in (Path(ev.get("cwd") or ""), Path("/home/agent/run")):
+        if cand and (cand / "run.json").is_file():
+            try:
+                return cand, json.loads((cand / "run.json").read_text())
+            except Exception:
+                return cand, {}
+    return Path("/home/agent/run"), {}
+
+
+def _latest_compaction_step(tp: Path) -> int:
+    if not tp.is_file():
+        return -1
+    last = -1
+    try:
+        for line in tp.open(errors="replace"):
+            if '"CHECKPOINT"' not in line:
+                continue
+            d = json.loads(line)
+            if d.get("type") == "CHECKPOINT":
+                last = max(last, int(d.get("step_index", -1)))
+    except Exception:
+        pass
+    return last
+
+
+def check_lead_media_budget(ev: dict, target_path: str) -> str | None:
+    """Return denial reason if reading this image/PDF in the lead risks hitting agy's 24 MiB gRPC cap."""
+    p = Path(target_path)
+    if p.suffix.lower() not in MEDIA_EXTS or not p.is_file():
+        return None
+    try:
+        sz = p.stat().st_size
+    except OSError:
+        return None
+    if sz > LEAD_SINGLE_MEDIA_MAX_BYTES:
+        mb = sz / 1e6
+        return (
+            f"Image/media file {p.name!r} is {mb:.2f} MB (>2.0 MB limit for the lead session). "
+            "Large inline media can hit the 24 MB RPC payload cap on long sessions. "
+            "Downsample/compress it in your pod (e.g. JPEG/PNG <=1024 px, <250 KB, or a compact multi-panel contact sheet) "
+            "or delegate visual inspection to a task specialist and have it report quantitative measurements."
+        )
+    conv_id = str(ev.get("conversationId") or "")
+    tp = Path(ev.get("transcriptPath") or "")
+    comp = _latest_compaction_step(tp)
+    state = {"conv": conv_id, "comp": comp, "bytes": 0, "count": 0}
+    if MEDIA_STATE_PATH.is_file():
+        try:
+            loaded = json.loads(MEDIA_STATE_PATH.read_text())
+            if loaded.get("conv") == conv_id and loaded.get("comp") == comp:
+                state = loaded
+        except Exception:
+            pass
+    if state["bytes"] + sz > LEAD_TOTAL_MEDIA_MAX_BYTES:
+        cur_mb = state["bytes"] / 1e6
+        return (
+            f"Lead inline-media safety budget reached ({cur_mb:.1f} MB across {state['count']} images since last compaction; "
+            f"reading {p.name!r} would risk hitting the 24 MB session RPC limit). "
+            "Delegate further visual/orthoslice inspection to a task specialist (whose context is separate) "
+            "and review its quantitative metrics/summary, or wait until after compaction."
+        )
+    state["bytes"] += sz
+    state["count"] += 1
+    try:
+        MEDIA_STATE_PATH.write_text(json.dumps(state))
+    except Exception:
+        pass
+    return None
+
+
+def call_monitor(op: str, ev: dict) -> dict:
+    if os.environ.get("EMGW_SKIP_MONITOR") == "1":
+        return {}
+    sock_path = _resolve_mon_sock()
+    last_err = None
+    for attempt in range(4):
+        if not os.path.exists(sock_path):
+            last_err = FileNotFoundError(sock_path)
+            if attempt < 3:
+                time.sleep(0.5)
+                continue
+            break
+        s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+        s.settimeout(MON_TIMEOUT)
+        try:
+            s.connect(sock_path)
+            s.sendall((json.dumps({"op": op, "event": ev}) + "\n").encode("utf-8"))
+            buf = b""
+            while not buf.endswith(b"\n"):
+                chunk = s.recv(65536)
+                if not chunk:
+                    break
+                buf += chunk
+            out = json.loads(buf.decode("utf-8") or "{}")
+            return out if isinstance(out, dict) and not out.get("error") else {}
+        except (FileNotFoundError, ConnectionRefusedError) as exc:
+            last_err = exc
+            if attempt < 3:
+                time.sleep(0.5)
+                continue
+            break
+        except Exception as exc:
+            last_err = exc
+            break
+        finally:
+            try:
+                s.close()
+            except Exception:
+                pass
+    if last_err is not None:
+        try:
+            with open("/tmp/emgw_mon_errors.log", "a", encoding="utf-8") as lf:
+                lf.write(f"{time.time():.1f} op={op} sock={sock_path} err={type(last_err).__name__}: {last_err}\n")
+        except Exception:
+            pass
+    return {}
+
+
+def _scan_root_transcript(root_tp: Path, conv_id: str) -> str | None:
+    if not root_tp.is_file():
+        return None
+    steps = {}
+    ordered = []
+    for line in root_tp.open(errors="replace"):
+        if not line.strip():
+            continue
+        try:
+            d = json.loads(line)
+        except Exception:
+            continue
+        ordered.append(d)
+        idx = d.get("step_index")
+        if idx is not None:
+            steps[idx] = d
+
+    for idx, d in steps.items():
+        if d.get("type") == "PLANNER_RESPONSE" and d.get("tool_calls"):
+            for j, tc in enumerate(d["tool_calls"]):
+                if tc.get("name") == "invoke_subagent":
+                    res = steps.get(idx + 1 + j, {})
+                    if conv_id in str(res.get("content", "")):
+                        tname = (tc.get("args") or {}).get("TypeName")
+                        if isinstance(tname, str) and tname:
+                            return tname
+
+    pending = []
+    for d in ordered:
+        if d.get("type") == "PLANNER_RESPONSE" and d.get("tool_calls"):
+            pending = [
+                (tc.get("args") or {}).get("TypeName")
+                for tc in d["tool_calls"]
+                if tc.get("name") == "invoke_subagent"
+            ]
+        elif pending and "Created the following subagent" in str(d.get("content", "")):
+            tname = pending.pop(0)
+            if conv_id in str(d.get("content", "")) and isinstance(tname, str) and tname:
+                return tname
+    return None
+
+
+def resolve_subagent(ev: dict) -> str:
+    conv_id = str(ev.get("conversationId") or "")
+    root_id = str(ev.get("rootConversationId") or "")
+    if not root_id or not conv_id or conv_id == root_id:
+        return "lead"
+    tp = Path(ev.get("transcriptPath") or "")
+    try:
+        brain_dir = tp.parents[3]
+    except IndexError:
+        brain_dir = Path(os.environ.get("HOME", "/home/agent")) / ".gemini" / "antigravity-cli" / "brain"
+
+    candidates = [
+        brain_dir / root_id / ".system_generated" / "logs" / "transcript_full.jsonl",
+        brain_dir / root_id / ".system_generated" / "logs" / "transcript.jsonl",
+    ]
+    for _ in range(10):
+        for path in candidates:
+            found = _scan_root_transcript(path, conv_id)
+            if found:
+                return found
+        time.sleep(0.05)
+    return "subagent-unmatched"
+
+
+def main() -> int:
+    try:
+        ev = json.load(sys.stdin)
+    except Exception:
+        json.dump({}, sys.stdout)
+        return 0
+
+    run_dir, meta = load_run_meta(ev)
+    allowed_agents = set(meta.get("agents") or [])
+
+    event_name = ev.get("hookEventName") or ""
+    conv_id = str(ev.get("conversationId") or "")
+    root_id = str(ev.get("rootConversationId") or "")
+    is_lead = (not root_id) or (conv_id == root_id)
+
+    # ── SessionStart ─────────────────────────────────────────────────────────
+    if event_name == "SessionStart":
+        if not is_lead or os.environ.get("EMGW_SKIP_LIBRARY") == "1":
+            json.dump({}, sys.stdout)
+            return 0
+        tp = Path(ev.get("transcriptPath") or "")
+        existing = tp.read_text(errors="replace") if tp.is_file() else ""
+        for fname, marker in (("LIBRARY.md", "# Reference library: index"), ("ORG.md", "# Roster: task specialists")):
+            ctx_file = run_dir / fname
+            if ctx_file.is_file():
+                if marker in existing:
+                    json.dump({}, sys.stdout)
+                    return 0
+                json.dump({
+                    "injectSteps": [
+                        {"systemMessage": {"systemMessage": ctx_file.read_text()}}
+                    ]
+                }, sys.stdout)
+                return 0
+        json.dump({}, sys.stdout)
+        return 0
+
+    # ── PreInvocation (lead only -> external monitor) ────────────────────────
+    if event_name == "PreInvocation":
+        if not is_lead:
+            json.dump({}, sys.stdout)
+            return 0
+        out = call_monitor("pre_invocation", {
+            "conversationId": conv_id,
+            "rootConversationId": root_id or conv_id,
+            "transcriptPath": ev.get("transcriptPath"),
+            "invocationNum": ev.get("invocationNum"),
+            "initialNumSteps": ev.get("initialNumSteps"),
+        })
+        text = str(out.get("inject_text") or "").strip()
+        if text:
+            json.dump({
+                "injectSteps": [
+                    {"systemMessage": {"systemMessage": text}}
+                ]
+            }, sys.stdout)
+        else:
+            json.dump({}, sys.stdout)
+        return 0
+
+    # ── Stop (lead -> monitor final audit; subagent -> task-validator fallback) ──
+    if event_name == "Stop":
+        term = str(ev.get("terminationReason") or "")
+        fully_idle = bool(ev.get("fullyIdle", True))
+        if term != "NO_TOOL_CALL" or not fully_idle:
+            json.dump({}, sys.stdout)
+            return 0
+        if not is_lead:
+            agent = resolve_subagent(ev)
+            out = call_monitor("validate_subagent_stop", {
+                "conversationId": conv_id,
+                "rootConversationId": root_id,
+                "transcriptPath": ev.get("transcriptPath"),
+                "agent": agent,
+                "terminationReason": term,
+                "fullyIdle": fully_idle,
+            })
+            if out.get("decision") == "continue" and out.get("reason"):
+                json.dump({"decision": "continue", "reason": str(out["reason"])}, sys.stdout)
+            else:
+                json.dump({}, sys.stdout)
+            return 0
+        out = call_monitor("stop", {
+            "conversationId": conv_id,
+            "rootConversationId": root_id or conv_id,
+            "transcriptPath": ev.get("transcriptPath"),
+            "executionNum": ev.get("executionNum"),
+            "terminationReason": term,
+            "fullyIdle": fully_idle,
+            "continuationActive": bool(ev.get("continuationActive", False)),
+        })
+        if out.get("decision") == "continue" and out.get("reason"):
+            json.dump({"decision": "continue", "reason": str(out["reason"])}, sys.stdout)
+        else:
+            json.dump({}, sys.stdout)
+        return 0
+
+    # ── PreToolUse ───────────────────────────────────────────────────────────
+    if event_name != "PreToolUse":
+        json.dump({}, sys.stdout)
+        return 0
+
+    tc = ev.get("toolCall") or {}
+    tname = str(tc.get("name") or "")
+    args = dict(tc.get("args") or {})
+
+    if tname in ALWAYS_DENY or tname.startswith("browser_"):
+        json.dump({
+            "decision": "deny",
+            "reason": f"Tool {tname!r} is disabled in this experiment.",
+        }, sys.stdout)
+        return 0
+
+    if tname in ("read_file", "view_file") and is_lead:
+        fpath = str(args.get("Path") or args.get("AbsolutePath") or args.get("path") or "")
+        if fpath:
+            deny_msg = check_lead_media_budget(ev, fpath)
+            if deny_msg:
+                json.dump({"decision": "deny", "reason": deny_msg}, sys.stdout)
+                return 0
+
+    if tname == "invoke_subagent":
+        if not is_lead:
+            json.dump({
+                "decision": "deny",
+                "reason": "Specialists may not spawn nested subagents; report back to the project lead.",
+            }, sys.stdout)
+            return 0
+        sub_type = str(args.get("TypeName") or "")
+        if allowed_agents and sub_type not in allowed_agents:
+            json.dump({
+                "decision": "deny",
+                "reason": f"Subagent {sub_type!r} is not in this arm's specialist roster.",
+            }, sys.stdout)
+            return 0
+        json.dump({"decision": "allow"}, sys.stdout)
+        return 0
+
+    if tname == "send_message" and not is_lead:
+        recipient = str(args.get("Recipient") or "")
+        if (not recipient) or (not root_id) or (recipient == root_id):
+            agent = resolve_subagent(ev)
+            out = call_monitor("validate_send", {
+                "conversationId": conv_id,
+                "rootConversationId": root_id,
+                "transcriptPath": ev.get("transcriptPath"),
+                "agent": agent,
+                "recipient": recipient,
+                "message": str(args.get("Message") or ""),
+            })
+            if out.get("decision") == "deny" and out.get("reason"):
+                json.dump({"decision": "deny", "reason": str(out["reason"])}, sys.stdout)
+                return 0
+        json.dump({"decision": "allow"}, sys.stdout)
+        return 0
+
+    if tname == "run_command":
+        cmd = args.get("CommandLine")
+        if not isinstance(cmd, str):
+            json.dump({"decision": "allow"}, sys.stdout)
+            return 0
+        agent = "lead" if is_lead else resolve_subagent(ev)
+        aid = conv_id if not is_lead else ""
+        if not NAME.match(agent):
+            agent = "invalid-name"
+        if aid and not NAME.match(aid):
+            aid = "invalid-id"
+        json.dump({
+            "decision": "allow",
+            "overwrite": {
+                "CommandLine": f"export EMGW_AGENT={q(agent)} EMGW_AGENT_ID={q(aid)}\n{cmd}",
+            },
+        }, sys.stdout)
+        return 0
+
+    json.dump({"decision": "allow"}, sys.stdout)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

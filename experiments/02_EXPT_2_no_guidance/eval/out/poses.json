@@ -1,0 +1,185 @@
+{
+ "arm1_J513": {
+  "set": "consensus",
+  "arm": "arm1_rep1",
+  "job": "J513",
+  "flip": false,
+  "map_to_published_cc": 0.9774,
+  "margin_next_pose": 0.4813,
+  "reference": "raw_half_average",
+  "search": null,
+  "local_refined_cc": 0.8998,
+  "model_pos": [
+   [
+    -0.9875239505140462,
+    0.15357304209209618,
+    0.034809765941585726,
+    211.2332775382383
+   ],
+   [
+    0.1563353095410217,
+    0.982636139569912,
+    0.09992696980848935,
+    -27.49325706622224
+   ],
+   [
+    -0.01885926949075144,
+    0.10412227738275162,
+    -0.9943857003271465,
+    217.48486525045988
+   ]
+  ],
+  "provenance": "validated global fit from eval_rep1/out/bigsearch.json; model placed by inverse transform; receptor locally refined"
+ },
+ "arm2_J511": {
+  "set": "consensus",
+  "arm": "arm2_rep1",
+  "job": "J511",
+  "flip": false,
+  "map_to_published_cc": 0.9181,
+  "margin_next_pose": 0.5092,
+  "reference": "deposited",
+  "search": 800,
+  "local_refined_cc": 0.9017,
+  "model_pos": [
+   [
+    -0.9972628396772806,
+    0.07312906941472823,
+    -0.010905731704419809,
+    240.7153422297274
+   ],
+   [
+    0.07388739567116713,
+    0.9911273853299751,
+    -0.11048595390854317,
+    19.995756485286666
+   ],
+   [
+    0.002729235587279405,
+    -0.11098933278828042,
+    -0.9938178484803034,
+    256.7011330085396
+   ]
+  ],
+  "provenance": "validated global fit from eval_rep1/out/arm2_fit.json; model placed by inverse transform; receptor locally refined"
+ },
+ "arm3_J743": {
+  "set": "consensus",
+  "arm": "arm3_rep3",
+  "job": "J743",
+  "flip": false,
+  "map_to_published_cc": 0.9835,
+  "margin_next_pose": 0.4339,
+  "reference": "raw_half_average",
+  "search": 2000,
+  "local_refined_cc": 0.905,
+  "model_pos": [
+   [
+    0.9488843726336769,
+    -0.30145293269713763,
+    0.093512532791485,
+    30.147960317147856
+   ],
+   [
+    0.3002735698971262,
+    0.9534773439175008,
+    0.02677329266903097,
+    -32.31115559626524
+   ],
+   [
+    -0.09723297241013147,
+    0.0026745968122251656,
+    0.9952580663740208,
+    11.314576320736846
+   ]
+  ],
+  "provenance": "validated global fit from eval_rep1/out/arm3rep3_bigsearch.json; model placed by inverse transform; receptor locally refined"
+ },
+ "arm1_J483": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J483",
+  "flip": false,
+  "inherited_from": "arm1_J513",
+  "local_refined_cc": 0.8663,
+  "model_pos": [
+   [
+    -0.9872275710260301,
+    0.15621493697439504,
+    0.03128207935453315,
+    211.21191016323758
+   ],
+   [
+    0.15854092129669842,
+    0.9826468214900246,
+    0.09628037986417376,
+    -27.325554038327155
+   ],
+   [
+    -0.015698826579508156,
+    0.10001014126257643,
+    -0.9948625835046336,
+    218.0452267800304
+   ]
+  ],
+  "provenance": "inherited arm1_J513 pose, receptor locally refined (EXPT_1 method)"
+ },
+ "arm2_J545": {
+  "set": "local",
+  "arm": "arm2_rep1",
+  "job": "J545",
+  "flip": false,
+  "inherited_from": "arm2_J511",
+  "local_refined_cc": 0.8824,
+  "model_pos": [
+   [
+    -0.9972887057087458,
+    0.07263866467211404,
+    -0.011782573077162347,
+    240.9446903150044
+   ],
+   [
+    0.0734948688844956,
+    0.9912313370345027,
+    -0.10981315002568874,
+    19.795839545619213
+   ],
+   [
+    0.0037025763076433743,
+    -0.11038137344966169,
+    -0.9938824075299452,
+    256.3019853174237
+   ]
+  ],
+  "provenance": "inherited arm2_J511 pose, receptor locally refined (EXPT_1 method)"
+ },
+ "arm3_J726": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J726",
+  "flip": false,
+  "inherited_from": "arm3_J743",
+  "local_refined_cc": 0.8251,
+  "model_pos": [
+   [
+    0.9456611591920523,
+    -0.30954083691637735,
+    0.09954626690658938,
+    30.829464788461912
+   ],
+   [
+    0.3089503787883474,
+    0.9508309566847943,
+    0.02168470313624008,
+    -32.549313857874886
+   ],
+   [
+    -0.10136397655903506,
+    0.010248489197796263,
+    0.9947966304950041,
+    10.569624753717788
+   ]
+  ],
+  "provenance": "inherited arm3_J743 pose, receptor locally refined (EXPT_1 method)"
+ }
+}

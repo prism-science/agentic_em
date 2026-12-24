@@ -1,0 +1,36 @@
+# EXPT_MON_VAL egress lockdown (apply AFTER fresh worker pod bootstrap completes).
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: agentic-em-monv-egress
+  namespace: diffuse
+  labels:
+    app.kubernetes.io/part-of: agentic-em-monv
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/part-of: agentic-em-monv
+  policyTypes:
+    - Egress
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              k8s-app: kube-dns
+      ports:
+        - protocol: UDP
+          port: 53
+        - protocol: TCP
+          port: 53
+    - to:
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/name: cryosparc
+              app.kubernetes.io/component: master
+      ports:
+        - protocol: TCP
+          port: 61000
+          endPort: 61009

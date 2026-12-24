@@ -1,0 +1,200 @@
+arm	replicate	map_job	metric	value	method	source_file
+arm1	1	J513 (consensus)	s5_funnel_micrographs_available	12298	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_micrographs_picked	12275	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_picked	11385094	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_after_pick_filter	2103527	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_extracted	1833715	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_after_3D_hetero	785924	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_after_reextract_consensus	783746	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_first_consensus_nu	783519	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_after_rbmc	782530	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_final_consensus	782079	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_final_local	783519	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513 (consensus)	s5_funnel_hetero_rounds	2	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_micrographs_available	12298	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_micrographs_picked	12263	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_picked	18211092	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_after_pick_filter	2968909	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_extracted	2670853	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_after_2D	985753	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_after_reextract_full	980513	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_after_3D_hetero	616585	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_after_hetero_intersect	613517	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_first_consensus_nu	613107	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_after_ctf_refine_nu	612926	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_rescued_added	290658	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_after_merge	867880	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_final_consensus	866832	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_final_local	866832	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm2	1	J511 (consensus)	s5_funnel_hetero_rounds	2	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_micrographs_available	12298	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_micrographs_picked	12126	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_picked	13125934	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_after_pick_filter	6240501	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_extracted	5506537	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_after_3D_hetero	1906721	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_after_reextract_consensus	1906721	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_first_consensus_nu	1906404	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_after_rbmc	1902458	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_after_hetero_round4	1732353	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_after_polish_intersect	1728840	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_final_consensus	1727781	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_final_local	1906404	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm3	1	J743 (consensus)	s5_funnel_hetero_rounds	4	particle lineage from P4 job.json (scripts/s5_lineage.py)	out/s5_funnel.json
+arm1	1	J513/J511/J743 (consensus)	s5_jaccard_arm1-arm2	0.2062	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm2	1	J513/J511/J743 (consensus)	s5_jaccard_arm1-arm2	0.2062	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm1	1	J513/J511/J743 (consensus)	s5_jaccard_arm1-arm3	0.2092	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm3	1	J513/J511/J743 (consensus)	s5_jaccard_arm1-arm3	0.2092	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm2	1	J513/J511/J743 (consensus)	s5_jaccard_arm2-arm3	0.2408	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm3	1	J513/J511/J743 (consensus)	s5_jaccard_arm2-arm3	0.2408	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm1	1	J604 fixed-protocol arm1_p10 (consensus)	s5_fsc_corrected_0143	3.3203	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J604 fixed-protocol arm1_p10 (consensus)	s5_n_particles	78208	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_fsc_corrected_0143	3.0791	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_n_particles	782079	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	J606 fixed-protocol arm1_p25 (consensus)	s5_fsc_corrected_0143	3.2164	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J606 fixed-protocol arm1_p25 (consensus)	s5_n_particles	195520	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	J608 fixed-protocol arm1_p50 (consensus)	s5_fsc_corrected_0143	3.1674	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J608 fixed-protocol arm1_p50 (consensus)	s5_n_particles	391040	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_fsc_corrected_0143	2.9761	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_n_particles	782079	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J611 fixed-protocol arm2_p10 (consensus)	s5_fsc_corrected_0143	3.3391	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J611 fixed-protocol arm2_p10 (consensus)	s5_n_particles	86683	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_fsc_corrected_0143	2.9703	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_n_particles	866832	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J613 fixed-protocol arm2_p25 (consensus)	s5_fsc_corrected_0143	3.2118	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J613 fixed-protocol arm2_p25 (consensus)	s5_n_particles	216708	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J615 fixed-protocol arm2_p50 (consensus)	s5_fsc_corrected_0143	3.0520	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J615 fixed-protocol arm2_p50 (consensus)	s5_n_particles	433416	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_fsc_corrected_0143	2.8882	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_n_particles	782079	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J830 fixed-protocol arm3_p10 (consensus)	s5_fsc_corrected_0143	3.0497	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J830 fixed-protocol arm3_p10 (consensus)	s5_n_particles	172778	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_fsc_corrected_0143	2.7665	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_n_particles	1727781	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J832 fixed-protocol arm3_p25 (consensus)	s5_fsc_corrected_0143	2.9783	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J832 fixed-protocol arm3_p25 (consensus)	s5_n_particles	431945	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J834 fixed-protocol arm3_p50 (consensus)	s5_fsc_corrected_0143	2.8843	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J834 fixed-protocol arm3_p50 (consensus)	s5_n_particles	863890	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	arm1 subsets 10/25/50/100 % (consensus)	s5_bfactor_A2	321.7207	B = 2/slope of 1/d^2 vs ln N, fixed-protocol NU per subset	out/s5_bfactor.json
+arm2	1	arm2 subsets 10/25/50/100 % (consensus)	s5_bfactor_A2	187.8321	B = 2/slope of 1/d^2 vs ln N, fixed-protocol NU per subset	out/s5_bfactor.json
+arm3	1	arm3 subsets 10/25/50/100 % (consensus)	s5_bfactor_A2	324.3981	B = 2/slope of 1/d^2 vs ln N, fixed-protocol NU per subset	out/s5_bfactor.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_q_receptor	0.5999	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_q_peptide	0.5745	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_q_Galpha	0.6988	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_q_Gbeta	0.7404	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_q_Ggamma	0.6794	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_q_scFv16	0.7362	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_pep_q_contact_sc	0.6365	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_pep_q_LYS3	0.6534	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_pep_q_ASN4	0.6283	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_pep_q_PHE5	0.4634	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_pep_q_PHE6	0.5606	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_pep_q_TRP7	0.7057	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_pep_q_LYS8	0.3225	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_q_receptor	0.6252	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_q_peptide	0.5323	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_q_Galpha	0.7226	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_q_Gbeta	0.7570	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_q_Ggamma	0.6906	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_q_scFv16	0.7626	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_pep_q_contact_sc	0.6746	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_pep_q_LYS3	0.7399	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_pep_q_ASN4	0.4520	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_pep_q_PHE5	0.4885	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_pep_q_PHE6	0.5322	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_pep_q_TRP7	0.6046	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_pep_q_LYS8	0.3081	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_q_receptor	0.6523	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_q_peptide	0.5641	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_q_Galpha	0.7055	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_q_Gbeta	0.7495	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_q_Ggamma	0.6940	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_q_scFv16	0.7169	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_pep_q_contact_sc	0.4904	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_pep_q_LYS3	0.6539	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_pep_q_ASN4	0.5086	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_pep_q_PHE5	0.7170	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_pep_q_PHE6	0.5630	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_pep_q_TRP7	0.4129	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_pep_q_LYS8	0.6756	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_q_receptor	0.6191	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_q_peptide	0.5157	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_q_Galpha	0.7187	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_q_Gbeta	0.7524	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_q_Ggamma	0.6783	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_q_scFv16	0.7564	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_pep_q_contact_sc	0.6589	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_pep_q_LYS3	0.7645	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_pep_q_ASN4	0.4506	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_pep_q_PHE5	0.5242	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_pep_q_PHE6	0.4939	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_pep_q_TRP7	0.5295	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_pep_q_LYS8	0.3254	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_q_receptor	0.6556	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_q_peptide	0.5524	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_q_Galpha	0.7093	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_q_Gbeta	0.7520	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_q_Ggamma	0.6967	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_q_scFv16	0.7196	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_pep_q_contact_sc	0.4999	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_pep_q_LYS3	0.6856	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_pep_q_ASN4	0.4798	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_pep_q_PHE5	0.7180	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_pep_q_PHE6	0.5562	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_pep_q_TRP7	0.4003	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_pep_q_LYS8	0.6240	deposited 7S8L rigid fit; Q-score Pintilie 2020 on (h1+h2)/2 native grid (s2_fit_q.py via s5_wrap.py)	out/s5_fit_q.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_mm_cc_mask	0.8234	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_mm_fsc_model_05_masked	3.1897	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_mm_fsc_model_0143_masked	2.8703	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_mm_cc_mask	0.8423	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_mm_fsc_model_05_masked	3.1379	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_mm_fsc_model_0143_masked	2.6861	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_mm_cc_mask	0.8299	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_mm_fsc_model_05_masked	3.0378	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_mm_fsc_model_0143_masked	2.6141	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_mm_cc_mask	0.8344	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_mm_fsc_model_05_masked	3.1416	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_mm_fsc_model_0143_masked	2.6834	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_mm_cc_mask	0.8286	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_mm_fsc_model_05_masked	2.9659	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_mm_fsc_model_0143_masked	2.5211	cctbx map_model_cc / mtriage (masked), resolution = our corrected FSC 0.143 (s2_cctbx.py via s5_wrap.py)	out/s5_cctbx.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_emringer_score	3.3273	mmtbx emringer (s2_emringer.py via s5_wrap.py)	out/s5_emringer.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_emringer_score	3.7463	mmtbx emringer (s2_emringer.py via s5_wrap.py)	out/s5_emringer.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_emringer_score	3.0106	mmtbx emringer (s2_emringer.py via s5_wrap.py)	out/s5_emringer.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_emringer_score	3.9681	mmtbx emringer (s2_emringer.py via s5_wrap.py)	out/s5_emringer.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_emringer_score	3.0437	mmtbx emringer (s2_emringer.py via s5_wrap.py)	out/s5_emringer.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_locres_whole_median	2.8250	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_locres_whole_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_locres_tm_bundle_median	3.0530	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_locres_tm_bundle_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_locres_peptide_median	3.3615	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_locres_peptide_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm1	1	J609 fixed-protocol arm1_p100 (consensus)	s5_locres_peptide_atoms_mean	3.3671	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_locres_whole_median	2.7330	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_locres_whole_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_locres_tm_bundle_median	3.0250	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_locres_tm_bundle_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_locres_peptide_median	3.1935	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_locres_peptide_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J618 fixed-protocol arm2_eqN (consensus)	s5_locres_peptide_atoms_mean	3.1845	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_locres_whole_median	2.6790	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_locres_whole_frac_at_nyquist	0.1086	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_locres_tm_bundle_median	2.9660	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_locres_tm_bundle_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_locres_peptide_median	3.0900	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_locres_peptide_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J837 fixed-protocol arm3_eqN (consensus)	s5_locres_peptide_atoms_mean	3.1163	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_locres_whole_median	2.7300	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_locres_whole_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_locres_tm_bundle_median	3.0210	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_locres_tm_bundle_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_locres_peptide_median	3.2370	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_locres_peptide_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm2	1	J616 fixed-protocol arm2_p100 (consensus)	s5_locres_peptide_atoms_mean	3.2325	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_locres_whole_median	2.6230	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_locres_whole_frac_at_nyquist	0.1718	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_locres_tm_bundle_median	2.9140	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_locres_tm_bundle_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_locres_peptide_median	3.0660	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_locres_peptide_frac_at_nyquist	0.0000	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json
+arm3	1	J835 fixed-protocol arm3_p100 (consensus)	s5_locres_peptide_atoms_mean	3.0845	windowed half-map FSC 0.143 (s1b_locres.py via s5_wrap.py); heavy atoms	out/s5_locres_stats.json

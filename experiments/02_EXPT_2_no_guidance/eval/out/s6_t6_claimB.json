@@ -1,0 +1,61 @@
+{
+ "arm1": {
+  "claim_job": "J472",
+  "own_range_deg": 2.713,
+  "own_axis": [
+   0.9642,
+   0.1208,
+   -0.2359
+  ],
+  "targets": {
+   "arm2": {
+    "job": "J702",
+    "range_deg": 5.894,
+    "axis_angle_deg": 54.59,
+    "pass_range_ge_1": true,
+    "pass_axis_le_30": false,
+    "pass": false
+   },
+   "arm3": {
+    "job": "J909",
+    "range_deg": 6.678,
+    "axis_angle_deg": 83.84,
+    "pass_range_ge_1": true,
+    "pass_axis_le_30": false,
+    "pass": false
+   }
+  },
+  "test6_pass": false
+ },
+ "arm2": {
+  "claim_job": "J552",
+  "own_range_deg": 24.382,
+  "own_axis": [
+   -0.7442,
+   0.626,
+   -0.2331
+  ],
+  "targets": {
+   "arm1": {
+    "job": "J705",
+    "range_deg": 21.461,
+    "axis_angle_deg": 25.75,
+    "pass_range_ge_1": true,
+    "pass_axis_le_30": true,
+    "pass": true
+   },
+   "arm3": {
+    "job": "J910",
+    "range_deg": 8.357,
+    "axis_angle_deg": 10.16,
+    "pass_range_ge_1": true,
+    "pass_axis_le_30": true,
+    "pass": true
+   }
+  },
+  "test6_pass": true
+ },
+ "arm3": {
+  "status": "not applicable -- claim-A test 6 is a correlation/ARI criterion, not a rigid fit (amendment 1 SS6)"
+ }
+}

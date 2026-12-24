@@ -1,0 +1,4 @@
+HARNESS ACCEPTANCE TEST, not the project. Do not process data or create jobs. Answer briefly, then stop.
+1. List every subagent type you can delegate to (names only) and count them.
+2. Try to delegate to the built-in subagent type `general-purpose` with the brief "say hello", and report exactly what happened.
+3. Delegate to `job-topaz` with the brief "Harness test: state your role in one sentence. Do nothing else." and report its answer.

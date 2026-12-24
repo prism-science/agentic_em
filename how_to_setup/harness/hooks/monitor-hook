@@ -1,0 +1,78 @@
+#!/usr/bin/python3 -I
+"""Strict read-only PreToolUse guard for the External Monitor's own Antigravity sandbox.
+
+The Monitor sits outside the project and CANNOT execute jobs, run shell commands, write/edit
+files, spawn subagents, or access the web. ONLY read-only file inspection tools
+(`view_file`, `read_file`, `list_dir`, `find_by_name`, `grep_search`) scoped strictly inside
+`/home/monitor/run/snapshots` are permitted.
+"""
+import json
+import sys
+from pathlib import Path
+
+ALLOWED_ROOT = Path("/home/monitor/run/snapshots").resolve()
+ALLOWED_READ_TOOLS = {"view_file", "read_file", "list_dir", "find_by_name", "grep_search"}
+PATH_KEYS = ("AbsolutePath", "Path", "DirectoryPath", "SearchDirectory", "SearchPath", "path", "dir")
+
+
+def _path_allowed(raw_path: str) -> bool:
+    if not raw_path:
+        return False
+    try:
+        p = Path(raw_path)
+        if not p.is_absolute():
+            p = Path("/home/monitor/run") / p
+        rp = p.resolve()
+        return rp == ALLOWED_ROOT or ALLOWED_ROOT in rp.parents
+    except Exception:
+        return False
+
+
+def main() -> int:
+    try:
+        ev = json.load(sys.stdin)
+    except Exception:
+        json.dump({"decision": "deny", "reason": "malformed hook input"}, sys.stdout)
+        return 0
+
+    if ev.get("hookEventName") != "PreToolUse":
+        json.dump({}, sys.stdout)
+        return 0
+
+    tc = ev.get("toolCall") or {}
+    tname = str(tc.get("name") or "")
+    args = tc.get("args") or {}
+
+    if tname not in ALLOWED_READ_TOOLS:
+        json.dump({
+            "decision": "deny",
+            "reason": (f"External Monitor is strictly read-only: tool {tname!r} is forbidden. "
+                       "Only read-only inspection (view_file/list_dir/grep_search) on /home/monitor/run/snapshots is allowed."),
+        }, sys.stdout)
+        return 0
+
+    found_path = False
+    for k in PATH_KEYS:
+        val = args.get(k)
+        if isinstance(val, str) and val.strip():
+            found_path = True
+            if not _path_allowed(val.strip()):
+                json.dump({
+                    "decision": "deny",
+                    "reason": f"External Monitor may only read inside /home/monitor/run/snapshots (denied {k}={val!r}).",
+                }, sys.stdout)
+                return 0
+
+    if not found_path:
+        json.dump({
+            "decision": "deny",
+            "reason": "External Monitor read tool must specify a path inside /home/monitor/run/snapshots.",
+        }, sys.stdout)
+        return 0
+
+    json.dump({"decision": "allow"}, sys.stdout)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

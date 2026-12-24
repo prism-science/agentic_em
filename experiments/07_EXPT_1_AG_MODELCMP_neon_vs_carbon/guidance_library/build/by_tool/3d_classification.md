@@ -1,0 +1,6 @@
+# 3D Classification
+
+- A focused-classification mask that is too small introduces artefacts: density inside the mask that is either completely missing or stronger than the rest of the map.
+- The case study ran CryoSPARC 3D Classification (no alignment) on the locally refined particles, focused with a mask made from the ligand chain (7S8L chain A) alone (Volume Tools threshold 0.0063), with 10 classes, O-EM batch size 20,000 per class, O-EM learning rate init 1, class similarity 0 and filter resolution 3.5 Å.
+- In CryoSPARC 3D Classification, class similarity 0 (default 0.5) makes each class's masked density more independent, and learning rate init 1 (default 0.4) lets class volumes be fully replaced each iteration so they can evolve more. The filter resolution is best set to the lowest value that still shows the differences of interest; 3.5 Å is enough to see ligand density without classes differing only by high-frequency noise.
+- In the case study's focused classification, per-particle class ESS averaged about 2.8 and all classes were roughly equally populated. This points either to continuous heterogeneity (for example a flexible ligand) or to too little signal in the mask for confident assignment at 3.5 Å.

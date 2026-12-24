@@ -1,0 +1,3212 @@
+{
+ "J751": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T20:47:42.728000Z",
+  "completed_at": "2026-12-07T20:47:59.904000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T20:47:59.904000Z"
+ },
+ "J750": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T20:47:40.600000Z",
+  "completed_at": "2026-12-07T20:47:53.840000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T20:47:53.840000Z"
+ },
+ "J752": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T20:48:24.679000Z",
+  "completed_at": "2026-12-07T21:07:20.664000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:07:20.664000Z"
+ },
+ "J753": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T20:48:29.100000Z",
+  "completed_at": "2026-12-07T21:15:50.445000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:15:50.445000Z"
+ },
+ "J771": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:07:55.796000Z",
+  "completed_at": "2026-12-07T21:52:53.014000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:52:53.014000Z"
+ },
+ "J772": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:16:04.994000Z",
+  "completed_at": "2026-12-07T22:41:44.053000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:41:44.053000Z"
+ },
+ "J780": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:53:13.775000Z",
+  "completed_at": "2026-12-07T21:53:14.737000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:53:14.737000Z"
+ },
+ "J781": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:53:39.248000Z",
+  "completed_at": "2026-12-07T21:54:17.545000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:54:17.545000Z"
+ },
+ "J782": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:54:34.400000Z",
+  "completed_at": "2026-12-07T21:55:13.250000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:55:13.250000Z"
+ },
+ "J783": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:56:13.688000Z",
+  "completed_at": "2026-12-07T21:56:25.599000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:56:25.599000Z"
+ },
+ "J784": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:56:33.378000Z",
+  "completed_at": "2026-12-07T21:58:48.515000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:58:48.515000Z"
+ },
+ "J785": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T21:58:59.467000Z",
+  "completed_at": "2026-12-07T22:05:57.868000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:05:57.868000Z"
+ },
+ "J786": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:07:07.029000Z",
+  "completed_at": "2026-12-07T22:07:16.124000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:07:16.124000Z"
+ },
+ "J787": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:07:36.759000Z",
+  "completed_at": "2026-12-07T22:10:30.996000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:10:30.996000Z"
+ },
+ "J788": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:10:36.424000Z",
+  "completed_at": "2026-12-07T22:22:54.648000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:22:54.648000Z"
+ },
+ "J789": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:23:00.239000Z",
+  "completed_at": "2026-12-07T22:49:43.030000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:49:43.030000Z"
+ },
+ "J790": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:42:01.609000Z",
+  "completed_at": "2026-12-07T23:33:29.111000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:33:29.111000Z"
+ },
+ "J792": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:50:05.285000Z",
+  "completed_at": "2026-12-07T22:54:40.051000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:54:40.051000Z"
+ },
+ "J796": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:56:24.326000Z",
+  "completed_at": "2026-12-07T22:57:50.534000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:57:50.534000Z"
+ },
+ "J798": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T22:58:01.069000Z",
+  "completed_at": "2026-12-07T23:40:05.664000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:40:05.664000Z"
+ },
+ "J806": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T23:33:52.756000Z",
+  "completed_at": "2026-12-07T23:45:06.100000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:45:06.100000Z"
+ },
+ "J807": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T23:40:42.114000Z",
+  "completed_at": "2026-12-08T02:33:46.502000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T02:33:46.502000Z"
+ },
+ "J810": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T23:46:03.328000Z",
+  "completed_at": "2026-12-07T23:48:47.498000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:48:47.498000Z"
+ },
+ "J811": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-07T23:48:57.594000Z",
+  "completed_at": "2026-12-08T01:11:57.036000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T01:11:57.036000Z"
+ },
+ "J824": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T01:12:42.920000Z",
+  "completed_at": "2026-12-08T01:13:44.594000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T01:13:44.594000Z"
+ },
+ "J825": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T01:14:02.393000Z",
+  "completed_at": "2026-12-08T03:08:24.494000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T03:08:24.494000Z"
+ },
+ "J826": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T02:33:51.676000Z",
+  "completed_at": "2026-12-08T04:25:19.538000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T04:25:19.538000Z"
+ },
+ "J842": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T03:08:29.596000Z",
+  "completed_at": "2026-12-08T03:21:01.602000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T03:21:01.602000Z"
+ },
+ "J855": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T03:23:20.802000Z",
+  "completed_at": "2026-12-08T04:42:13.898000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T04:42:13.898000Z"
+ },
+ "J857": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T04:25:48.562000Z",
+  "completed_at": "2026-12-08T05:17:43.651000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T05:17:43.651000Z"
+ },
+ "J858": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T04:43:36.408000Z",
+  "completed_at": "2026-12-08T05:31:31.587000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T05:31:31.587000Z"
+ },
+ "J859": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T05:18:08.712000Z",
+  "completed_at": "2026-12-08T05:54:12.727000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T05:54:12.727000Z"
+ },
+ "J860": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T05:32:02.040000Z",
+  "completed_at": "2026-12-08T06:19:07.406000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T06:19:07.406000Z"
+ },
+ "J861": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T05:54:38.568000Z",
+  "completed_at": "2026-12-08T06:29:27.092000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T06:29:27.092000Z"
+ },
+ "J862": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T06:30:48.512000Z",
+  "completed_at": "2026-12-08T06:31:35.263000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T06:31:35.263000Z"
+ },
+ "J863": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T06:32:23.159000Z",
+  "completed_at": "2026-12-08T07:45:40.174000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T07:45:40.174000Z"
+ },
+ "J864": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T07:45:52.236000Z",
+  "completed_at": "2026-12-08T08:45:12.030000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T08:45:12.030000Z"
+ },
+ "J867": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T08:46:28.520000Z",
+  "completed_at": "2026-12-08T08:47:33.316000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T08:47:33.316000Z"
+ },
+ "J868": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T08:47:55.761000Z",
+  "completed_at": "2026-12-08T08:48:28.968000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T08:48:28.968000Z"
+ },
+ "J869": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T08:49:33.180000Z",
+  "completed_at": "2026-12-08T08:50:00.385000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T08:50:00.385000Z"
+ },
+ "J870": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T08:50:29.246000Z",
+  "completed_at": "2026-12-08T09:01:35.884000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:01:35.884000Z"
+ },
+ "J871": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T08:50:32.268000Z",
+  "completed_at": "2026-12-08T09:02:05.962000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:02:05.962000Z"
+ },
+ "J872": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T09:02:13.869000Z",
+  "completed_at": "2026-12-08T09:07:54.354000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:07:54.354000Z"
+ },
+ "J873": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T09:02:19.509000Z",
+  "completed_at": "2026-12-08T09:07:53.966000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:07:53.966000Z"
+ },
+ "J874": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T09:07:59.685000Z",
+  "completed_at": "2026-12-08T09:13:59.358000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:13:59.358000Z"
+ },
+ "J875": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T09:14:40.971000Z",
+  "completed_at": "2026-12-08T10:31:41.572000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T10:31:41.572000Z"
+ },
+ "J876": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T09:14:45.825000Z",
+  "completed_at": "2026-12-08T09:15:44.523000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:15:44.523000Z"
+ },
+ "J877": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T09:15:52.216000Z",
+  "completed_at": "2026-12-08T09:22:21.484000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:22:21.484000Z"
+ },
+ "J878": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T09:22:32.403000Z",
+  "completed_at": "2026-12-08T09:28:25.518000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T09:28:25.518000Z"
+ },
+ "J879": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T10:32:31.895000Z",
+  "completed_at": "2026-12-08T10:33:31.568000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T10:33:31.568000Z"
+ },
+ "J880": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T10:32:34.547000Z",
+  "completed_at": "2026-12-08T10:33:29.230000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T10:33:29.230000Z"
+ },
+ "J881": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "failed",
+  "started_at": "2026-12-08T10:34:15.898000Z",
+  "completed_at": null,
+  "killed_at": null,
+  "failed_at": "2026-12-08T10:40:41.828000Z",
+  "end_at": "2026-12-08T10:40:41.828000Z"
+ },
+ "J882": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T10:34:18.567000Z",
+  "completed_at": "2026-12-08T11:25:17.058000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T11:25:17.058000Z"
+ },
+ "J886": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T11:26:07.525000Z",
+  "completed_at": "2026-12-08T11:32:28.388000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T11:32:28.388000Z"
+ },
+ "J888": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T11:35:24.828000Z",
+  "completed_at": "2026-12-08T11:41:11.553000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T11:41:11.553000Z"
+ },
+ "J889": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T11:42:30.432000Z",
+  "completed_at": "2026-12-08T11:47:39.453000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T11:47:39.453000Z"
+ },
+ "J890": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T11:48:33.627000Z",
+  "completed_at": "2026-12-08T13:26:00.293000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T13:26:00.293000Z"
+ },
+ "J891": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T13:26:06.067000Z",
+  "completed_at": "2026-12-08T16:37:48.130000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T16:37:48.130000Z"
+ },
+ "J893": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T13:39:58.373000Z",
+  "completed_at": "2026-12-08T13:40:04.326000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T13:40:04.326000Z"
+ },
+ "J894": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T13:39:55.671000Z",
+  "completed_at": "2026-12-08T13:40:01.670000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T13:40:01.670000Z"
+ },
+ "J899": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T16:38:42.006000Z",
+  "completed_at": "2026-12-08T17:49:56.272000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:49:56.272000Z"
+ },
+ "J900": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T16:38:53.582000Z",
+  "completed_at": "2026-12-08T17:51:33.273000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:51:33.273000Z"
+ },
+ "J924": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T17:51:14.773000Z",
+  "completed_at": "2026-12-08T19:07:32.698000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:07:32.698000Z"
+ },
+ "J925": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T17:53:20.364000Z",
+  "completed_at": "2026-12-08T17:54:23.672000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:54:23.672000Z"
+ },
+ "J926": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T17:53:24.462000Z",
+  "completed_at": "2026-12-08T17:54:36.474000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:54:36.474000Z"
+ },
+ "J927": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T17:55:57.184000Z",
+  "completed_at": "2026-12-08T17:56:03.036000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:56:03.036000Z"
+ },
+ "J928": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T17:56:11.213000Z",
+  "completed_at": "2026-12-08T18:37:20.564000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:37:20.564000Z"
+ },
+ "J936": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T18:37:53.345000Z",
+  "completed_at": "2026-12-08T20:01:29.688000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:01:29.688000Z"
+ },
+ "J944": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T19:13:08.813000Z",
+  "completed_at": "2026-12-08T19:13:14.698000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:13:14.698000Z"
+ },
+ "J945": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T19:13:27.346000Z",
+  "completed_at": "2026-12-08T20:14:02.640000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:14:02.640000Z"
+ },
+ "J950": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:02:12.225000Z",
+  "completed_at": "2026-12-08T20:03:08.891000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:03:08.891000Z"
+ },
+ "J951": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:03:13.095000Z",
+  "completed_at": "2026-12-08T21:15:40.874000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:15:40.874000Z"
+ },
+ "J952": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:14:37.701000Z",
+  "completed_at": "2026-12-08T20:24:51.680000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:24:51.680000Z"
+ },
+ "J954": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:33:19.588000Z",
+  "completed_at": "2026-12-08T20:35:19.318000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:35:19.318000Z"
+ },
+ "J955": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:35:23.922000Z",
+  "completed_at": "2026-12-08T20:37:22.840000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:37:22.840000Z"
+ },
+ "J956": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:37:28.779000Z",
+  "completed_at": "2026-12-08T20:40:07.163000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:40:07.163000Z"
+ },
+ "J957": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:40:11.570000Z",
+  "completed_at": "2026-12-08T20:42:59.843000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:42:59.843000Z"
+ },
+ "J958": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:43:04.064000Z",
+  "completed_at": "2026-12-08T20:45:14.074000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:45:14.074000Z"
+ },
+ "J959": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:47:06.637000Z",
+  "completed_at": "2026-12-08T20:48:32.374000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:48:32.374000Z"
+ },
+ "J960": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:48:37.644000Z",
+  "completed_at": "2026-12-08T20:50:06.473000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:50:06.473000Z"
+ },
+ "J961": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T20:50:12.417000Z",
+  "completed_at": "2026-12-08T21:13:53.281000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:13:53.281000Z"
+ },
+ "J962": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:22.609000Z",
+  "completed_at": "2026-12-08T21:25:52.090000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:25:52.090000Z"
+ },
+ "J963": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:39.578000Z",
+  "completed_at": "2026-12-08T21:17:08.044000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:08.044000Z"
+ },
+ "J964": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:42.270000Z",
+  "completed_at": "2026-12-08T21:17:11.324000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:11.324000Z"
+ },
+ "J965": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:49.284000Z",
+  "completed_at": "2026-12-08T21:17:18.472000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:18.472000Z"
+ },
+ "J966": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:52.038000Z",
+  "completed_at": "2026-12-08T21:17:20.201000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:20.201000Z"
+ },
+ "J967": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:54.624000Z",
+  "completed_at": "2026-12-08T21:17:23.124000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:23.124000Z"
+ },
+ "J968": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:57.274000Z",
+  "completed_at": "2026-12-08T21:17:25.416000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:25.416000Z"
+ },
+ "J969": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:16:59.941000Z",
+  "completed_at": "2026-12-08T21:17:28.097000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:28.097000Z"
+ },
+ "J970": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:17:02.767000Z",
+  "completed_at": "2026-12-08T21:17:30.895000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:17:30.895000Z"
+ },
+ "J974": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:31:09.442000Z",
+  "completed_at": "2026-12-08T21:31:22.661000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:31:22.661000Z"
+ },
+ "J975": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:31:17.615000Z",
+  "completed_at": "2026-12-08T21:31:31.357000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:31:31.357000Z"
+ },
+ "J976": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:31:26.947000Z",
+  "completed_at": "2026-12-08T21:32:25.573000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:32:25.573000Z"
+ },
+ "J977": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:31:36.891000Z",
+  "completed_at": "2026-12-08T21:32:33.929000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:32:33.929000Z"
+ },
+ "J978": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:32:30.915000Z",
+  "completed_at": "2026-12-08T21:33:29.414000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:33:29.414000Z"
+ },
+ "J979": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:32:38.438000Z",
+  "completed_at": "2026-12-08T21:33:36.694000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:33:36.694000Z"
+ },
+ "J980": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:33:33.684000Z",
+  "completed_at": "2026-12-08T21:34:30.773000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:34:30.773000Z"
+ },
+ "J981": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:33:41.249000Z",
+  "completed_at": "2026-12-08T21:34:39.058000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:34:39.058000Z"
+ },
+ "J982": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:34:43.291000Z",
+  "completed_at": "2026-12-08T21:35:40.443000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:40.443000Z"
+ },
+ "J983": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:34:34.946000Z",
+  "completed_at": "2026-12-08T21:34:47.408000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:34:47.408000Z"
+ },
+ "J758": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T21:01:31.668000Z",
+  "completed_at": "2026-12-07T21:01:54.007000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:01:54.007000Z"
+ },
+ "J770": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T21:07:50.824000Z",
+  "completed_at": "2026-12-07T21:37:21.189000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:37:21.189000Z"
+ },
+ "J776": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T21:38:18.141000Z",
+  "completed_at": "2026-12-07T21:38:19.559000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:38:19.559000Z"
+ },
+ "J777": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "building",
+  "started_at": null,
+  "completed_at": null,
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": null
+ },
+ "J778": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T21:39:00.783000Z",
+  "completed_at": "2026-12-07T22:45:18.734000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:45:18.734000Z"
+ },
+ "J779": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T21:39:05.483000Z",
+  "completed_at": "2026-12-07T22:44:46.465000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:44:46.465000Z"
+ },
+ "J791": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T22:45:48.012000Z",
+  "completed_at": "2026-12-07T22:45:49.612000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:45:49.612000Z"
+ },
+ "J793": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T22:52:09.077000Z",
+  "completed_at": "2026-12-07T22:52:10.552000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:52:10.552000Z"
+ },
+ "J794": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T22:52:42.996000Z",
+  "completed_at": "2026-12-07T22:53:22.944000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:53:22.944000Z"
+ },
+ "J795": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T22:53:40.542000Z",
+  "completed_at": "2026-12-07T22:54:21.947000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:54:21.947000Z"
+ },
+ "J797": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T22:57:39.841000Z",
+  "completed_at": "2026-12-07T22:57:51.798000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T22:57:51.798000Z"
+ },
+ "J799": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T23:00:07.883000Z",
+  "completed_at": "2026-12-07T23:01:26.371000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:01:26.371000Z"
+ },
+ "J800": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T23:03:30.873000Z",
+  "completed_at": "2026-12-07T23:09:47.283000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:09:47.283000Z"
+ },
+ "J801": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T23:14:55.645000Z",
+  "completed_at": "2026-12-07T23:15:04.553000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:15:04.553000Z"
+ },
+ "J802": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T23:18:35.279000Z",
+  "completed_at": "2026-12-07T23:21:26.689000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:21:26.689000Z"
+ },
+ "J803": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T23:18:38.087000Z",
+  "completed_at": "2026-12-07T23:34:14.107000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:34:14.107000Z"
+ },
+ "J804": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T23:21:31.218000Z",
+  "completed_at": "2026-12-08T00:06:13.113000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:06:13.113000Z"
+ },
+ "J805": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-07T23:34:19.230000Z",
+  "completed_at": "2026-12-08T00:18:38.177000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:18:38.177000Z"
+ },
+ "J816": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T00:19:01.451000Z",
+  "completed_at": "2026-12-08T00:26:14.689000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:26:14.689000Z"
+ },
+ "J817": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T00:19:04.078000Z",
+  "completed_at": "2026-12-08T00:26:20.662000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:26:20.662000Z"
+ },
+ "J822": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T00:32:58.792000Z",
+  "completed_at": "2026-12-08T00:37:11.023000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:37:11.023000Z"
+ },
+ "J823": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T00:40:17.603000Z",
+  "completed_at": "2026-12-08T01:46:23.325000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T01:46:23.325000Z"
+ },
+ "J827": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T01:49:01.265000Z",
+  "completed_at": "2026-12-08T08:21:23.059000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T08:21:23.059000Z"
+ },
+ "J865": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T08:23:49.155000Z",
+  "completed_at": "2026-12-08T08:39:17.482000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T08:39:17.482000Z"
+ },
+ "J866": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T08:40:37.924000Z",
+  "completed_at": "2026-12-08T11:27:02.375000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T11:27:02.375000Z"
+ },
+ "J887": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T11:29:01.203000Z",
+  "completed_at": "2026-12-08T13:25:15.020000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T13:25:15.020000Z"
+ },
+ "J892": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T13:27:07.552000Z",
+  "completed_at": "2026-12-08T14:53:04.493000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T14:53:04.493000Z"
+ },
+ "J896": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T15:09:18.295000Z",
+  "completed_at": "2026-12-08T15:10:08.126000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T15:10:08.126000Z"
+ },
+ "J897": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T15:11:02.062000Z",
+  "completed_at": "2026-12-08T16:25:31.561000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T16:25:31.561000Z"
+ },
+ "J898": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T16:30:31.447000Z",
+  "completed_at": "2026-12-08T17:24:51.742000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:24:51.742000Z"
+ },
+ "J913": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:25:49.328000Z",
+  "completed_at": "2026-12-08T17:26:59.908000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:26:59.908000Z"
+ },
+ "J914": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:32:00.147000Z",
+  "completed_at": "2026-12-08T17:32:47.940000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:32:47.940000Z"
+ },
+ "J915": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:33:24.067000Z",
+  "completed_at": "2026-12-08T17:34:08.094000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:34:08.094000Z"
+ },
+ "J916": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:37:02.473000Z",
+  "completed_at": "2026-12-08T17:37:42.683000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:37:42.683000Z"
+ },
+ "J917": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:37:05.249000Z",
+  "completed_at": "2026-12-08T17:37:41.785000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:37:41.785000Z"
+ },
+ "J918": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:37:10.864000Z",
+  "completed_at": "2026-12-08T17:37:47.296000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:37:47.296000Z"
+ },
+ "J919": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:37:13.844000Z",
+  "completed_at": "2026-12-08T17:46:47.578000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:46:47.578000Z"
+ },
+ "J920": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:47:21.607000Z",
+  "completed_at": "2026-12-08T17:48:35.025000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:48:35.025000Z"
+ },
+ "J921": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:47:27.158000Z",
+  "completed_at": "2026-12-08T17:56:11.774000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:56:11.774000Z"
+ },
+ "J922": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:47:29.830000Z",
+  "completed_at": "2026-12-08T17:56:14.294000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T17:56:14.294000Z"
+ },
+ "J923": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T17:56:17.314000Z",
+  "completed_at": "2026-12-08T18:03:48.105000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:03:48.105000Z"
+ },
+ "J929": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:04:17.917000Z",
+  "completed_at": "2026-12-08T18:05:58.142000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:05:58.142000Z"
+ },
+ "J930": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:04:20.674000Z",
+  "completed_at": "2026-12-08T18:05:57.793000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:05:57.793000Z"
+ },
+ "J931": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:04:23.359000Z",
+  "completed_at": "2026-12-08T18:06:00.117000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:06:00.117000Z"
+ },
+ "J932": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:06:41.359000Z",
+  "completed_at": "2026-12-08T18:07:09.807000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:07:09.807000Z"
+ },
+ "J933": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:07:28.926000Z",
+  "completed_at": "2026-12-08T18:15:05.556000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:15:05.556000Z"
+ },
+ "J934": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:15:15.344000Z",
+  "completed_at": "2026-12-08T18:16:20.247000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:16:20.247000Z"
+ },
+ "J935": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:16:49.796000Z",
+  "completed_at": "2026-12-08T18:51:29.589000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:51:29.589000Z"
+ },
+ "J937": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:51:41.106000Z",
+  "completed_at": "2026-12-08T18:52:45.546000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:52:45.546000Z"
+ },
+ "J939": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:57:12.895000Z",
+  "completed_at": "2026-12-08T19:11:31.911000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:11:31.911000Z"
+ },
+ "J940": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T18:57:15.720000Z",
+  "completed_at": "2026-12-08T19:12:08.982000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:12:08.982000Z"
+ },
+ "J942": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T19:12:28.143000Z",
+  "completed_at": "2026-12-08T19:19:51.022000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:19:51.022000Z"
+ },
+ "J943": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T19:12:31.101000Z",
+  "completed_at": "2026-12-08T19:19:52.263000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:19:52.263000Z"
+ },
+ "J946": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T19:20:24.735000Z",
+  "completed_at": "2026-12-08T19:27:26.510000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:27:26.510000Z"
+ },
+ "J947": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T19:20:30.167000Z",
+  "completed_at": "2026-12-08T19:27:53.817000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:27:53.817000Z"
+ },
+ "J948": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T19:28:11.949000Z",
+  "completed_at": "2026-12-08T19:35:37.604000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T19:35:37.604000Z"
+ },
+ "J949": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T19:37:27.500000Z",
+  "completed_at": "2026-12-08T21:28:48.819000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:28:48.819000Z"
+ },
+ "J971": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T21:29:05.378000Z",
+  "completed_at": "2026-12-08T21:30:07.623000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:30:07.623000Z"
+ },
+ "J992": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T21:35:00.695000Z",
+  "completed_at": "2026-12-08T21:35:03.804000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:03.804000Z"
+ },
+ "J993": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T21:35:03.412000Z",
+  "completed_at": "2026-12-08T21:36:08.525000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:36:08.525000Z"
+ },
+ "J994": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T21:36:51.537000Z",
+  "completed_at": "2026-12-08T22:24:59.989000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:24:59.989000Z"
+ },
+ "J995": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T21:36:54.403000Z",
+  "completed_at": "2026-12-08T22:35:14.554000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:35:14.554000Z"
+ },
+ "J1010": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T22:36:38.163000Z",
+  "completed_at": "2026-12-08T22:43:57.593000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:43:57.593000Z"
+ },
+ "J1011": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-08T22:36:42.637000Z",
+  "completed_at": "2026-12-08T22:45:13.620000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:45:13.620000Z"
+ },
+ "J1012": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "failed",
+  "started_at": "2026-12-08T22:46:19.821000Z",
+  "completed_at": null,
+  "killed_at": null,
+  "failed_at": "2026-12-09T00:02:29.504000Z",
+  "end_at": "2026-12-09T00:02:29.504000Z"
+ },
+ "J1013": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "failed",
+  "started_at": "2026-12-08T22:49:21.784000Z",
+  "completed_at": null,
+  "killed_at": null,
+  "failed_at": "2026-12-09T01:24:31.212000Z",
+  "end_at": "2026-12-09T01:24:31.212000Z"
+ },
+ "J1019": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T00:51:14.171000Z",
+  "completed_at": "2026-12-09T03:18:53.624000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T03:18:53.624000Z"
+ },
+ "J1024": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T02:55:12.989000Z",
+  "completed_at": "2026-12-09T02:55:14.617000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T02:55:14.617000Z"
+ },
+ "J1026": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T03:19:18.095000Z",
+  "completed_at": "2026-12-09T04:20:40.157000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T04:20:40.157000Z"
+ },
+ "J1027": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T04:20:46.235000Z",
+  "completed_at": "2026-12-09T05:24:45.263000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T05:24:45.263000Z"
+ },
+ "J1028": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T05:24:50.203000Z",
+  "completed_at": "2026-12-09T06:21:30.675000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T06:21:30.675000Z"
+ },
+ "J1034": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T06:22:33.822000Z",
+  "completed_at": "2026-12-09T08:08:05.155000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T08:08:05.155000Z"
+ },
+ "J1035": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T08:08:34.867000Z",
+  "completed_at": "2026-12-09T08:10:01.706000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T08:10:01.706000Z"
+ },
+ "J1036": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T08:24:28.230000Z",
+  "completed_at": "2026-12-09T08:24:34.247000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T08:24:34.247000Z"
+ },
+ "J1037": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T08:25:06.302000Z",
+  "completed_at": "2026-12-09T08:25:21.015000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T08:25:21.015000Z"
+ },
+ "J1038": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T08:27:53.227000Z",
+  "completed_at": "2026-12-09T10:46:29.210000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T10:46:29.210000Z"
+ },
+ "J1040": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T10:50:15.444000Z",
+  "completed_at": "2026-12-09T10:51:51.687000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T10:51:51.687000Z"
+ },
+ "J1041": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T10:50:20.298000Z",
+  "completed_at": "2026-12-09T10:51:49.351000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T10:51:49.351000Z"
+ },
+ "J1042": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T10:59:57.034000Z",
+  "completed_at": "2026-12-09T11:00:03.205000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T11:00:03.205000Z"
+ },
+ "J1043": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T11:00:12.669000Z",
+  "completed_at": "2026-12-09T11:00:27.023000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T11:00:27.023000Z"
+ },
+ "J1044": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T11:02:13.813000Z",
+  "completed_at": "2026-12-09T12:47:43.923000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T12:47:43.923000Z"
+ },
+ "J1045": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T11:02:16.507000Z",
+  "completed_at": "2026-12-09T12:49:45.454000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T12:49:45.454000Z"
+ },
+ "J1048": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "building",
+  "started_at": null,
+  "completed_at": null,
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": null
+ },
+ "J1049": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "building",
+  "started_at": null,
+  "completed_at": null,
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": null
+ },
+ "J1050": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T12:51:07.721000Z",
+  "completed_at": "2026-12-09T13:06:40.676000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:06:40.676000Z"
+ },
+ "J1051": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T12:51:10.274000Z",
+  "completed_at": "2026-12-09T13:06:43.400000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:06:43.400000Z"
+ },
+ "J1052": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T13:24:17.221000Z",
+  "completed_at": "2026-12-09T13:27:22.242000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:27:22.242000Z"
+ },
+ "J1053": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T13:24:19.967000Z",
+  "completed_at": "2026-12-09T13:28:00.145000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:28:00.145000Z"
+ },
+ "J1054": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T13:27:27.916000Z",
+  "completed_at": "2026-12-09T13:30:45.865000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:30:45.865000Z"
+ },
+ "J1055": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T13:28:04.830000Z",
+  "completed_at": "2026-12-09T13:32:12.727000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:32:12.727000Z"
+ },
+ "J1056": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T13:30:50.247000Z",
+  "completed_at": "2026-12-09T13:34:21.983000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:34:21.983000Z"
+ },
+ "J1057": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T13:35:00.129000Z",
+  "completed_at": "2026-12-09T13:54:56.193000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:54:56.193000Z"
+ },
+ "J1058": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T13:35:02.879000Z",
+  "completed_at": "2026-12-09T13:55:32.001000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:55:32.001000Z"
+ },
+ "J1064": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:08:58.710000Z",
+  "completed_at": "2026-12-09T14:09:17.744000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:09:17.744000Z"
+ },
+ "J1065": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:09:39.020000Z",
+  "completed_at": "2026-12-09T14:10:25.311000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:10:25.311000Z"
+ },
+ "J1066": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:11:46.524000Z",
+  "completed_at": "2026-12-09T14:12:31.243000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:12:31.243000Z"
+ },
+ "J1067": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:11:52.418000Z",
+  "completed_at": "2026-12-09T14:12:35.020000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:12:35.020000Z"
+ },
+ "J1069": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:12:41.329000Z",
+  "completed_at": "2026-12-09T14:13:22.528000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:13:22.528000Z"
+ },
+ "J1070": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:12:46.318000Z",
+  "completed_at": "2026-12-09T14:13:23.525000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:13:23.525000Z"
+ },
+ "J1071": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:13:31.124000Z",
+  "completed_at": "2026-12-09T14:14:13.304000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:14:13.304000Z"
+ },
+ "J749": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-07T20:52:17.975000Z",
+  "completed_at": "2026-12-07T20:52:40.946000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T20:52:40.946000Z"
+ },
+ "J757": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-07T20:58:15.826000Z",
+  "completed_at": "2026-12-07T21:27:31.273000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T21:27:31.273000Z"
+ },
+ "J775": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-07T21:32:12.260000Z",
+  "completed_at": "2026-12-07T23:39:25.655000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:39:25.655000Z"
+ },
+ "J808": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-07T23:44:42.586000Z",
+  "completed_at": "2026-12-07T23:44:43.941000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:44:43.941000Z"
+ },
+ "J809": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-07T23:45:48.965000Z",
+  "completed_at": "2026-12-07T23:46:29.106000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:46:29.106000Z"
+ },
+ "J812": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-07T23:49:49.101000Z",
+  "completed_at": "2026-12-07T23:50:30.056000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:50:30.056000Z"
+ },
+ "J813": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-07T23:59:37.781000Z",
+  "completed_at": "2026-12-07T23:59:50.735000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-07T23:59:50.735000Z"
+ },
+ "J814": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T00:03:18.841000Z",
+  "completed_at": "2026-12-08T00:04:35.881000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:04:35.881000Z"
+ },
+ "J815": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T00:06:39.929000Z",
+  "completed_at": "2026-12-08T00:13:07.149000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:13:07.149000Z"
+ },
+ "J818": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T00:19:42.846000Z",
+  "completed_at": "2026-12-08T00:19:52.066000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:19:52.066000Z"
+ },
+ "J819": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T00:25:29.139000Z",
+  "completed_at": "2026-12-08T01:48:12.335000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T01:48:12.335000Z"
+ },
+ "J820": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T00:22:34.648000Z",
+  "completed_at": "2026-12-08T00:25:24.082000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:25:24.082000Z"
+ },
+ "J821": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T00:22:37.423000Z",
+  "completed_at": "2026-12-08T00:39:55.295000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T00:39:55.295000Z"
+ },
+ "J828": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T01:54:51.128000Z",
+  "completed_at": "2026-12-08T02:15:17.646000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T02:15:17.646000Z"
+ },
+ "J841": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T02:24:03.114000Z",
+  "completed_at": "2026-12-08T02:32:25.393000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T02:32:25.393000Z"
+ },
+ "J854": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T02:42:09.118000Z",
+  "completed_at": "2026-12-08T03:46:36.100000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T03:46:36.100000Z"
+ },
+ "J856": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T03:49:33.597000Z",
+  "completed_at": "2026-12-08T10:53:30.743000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T10:53:30.743000Z"
+ },
+ "J883": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-08T11:00:02.352000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T11:00:02.352000Z"
+ },
+ "J884": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T11:00:08.864000Z",
+  "completed_at": "2026-12-08T11:13:37.516000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T11:13:37.516000Z"
+ },
+ "J885": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T11:19:22.381000Z",
+  "completed_at": "2026-12-08T14:24:08.551000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T14:24:08.551000Z"
+ },
+ "J895": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T14:27:30.192000Z",
+  "completed_at": "2026-12-08T16:28:26.975000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T16:28:26.975000Z"
+ },
+ "J901": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T17:04:47.562000Z",
+  "completed_at": "2026-12-08T18:51:19.038000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:51:19.038000Z"
+ },
+ "J938": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T18:54:43.090000Z",
+  "completed_at": "2026-12-08T18:55:35.251000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T18:55:35.251000Z"
+ },
+ "J941": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T18:59:38.231000Z",
+  "completed_at": "2026-12-08T20:14:33.271000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T20:14:33.271000Z"
+ },
+ "J953": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T20:17:01.070000Z",
+  "completed_at": "2026-12-08T21:20:10.534000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:20:10.534000Z"
+ },
+ "J972": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T21:30:35.554000Z",
+  "completed_at": "2026-12-08T21:30:47.337000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:30:47.337000Z"
+ },
+ "J973": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T21:31:04.161000Z",
+  "completed_at": "2026-12-08T21:32:16.842000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:32:16.842000Z"
+ },
+ "J991": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T21:34:48.456000Z",
+  "completed_at": "2026-12-08T21:35:33.226000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:33.226000Z"
+ },
+ "J1005": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T21:44:52.823000Z",
+  "completed_at": "2026-12-08T21:45:27.804000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:45:27.804000Z"
+ },
+ "J1006": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T21:47:17.698000Z",
+  "completed_at": "2026-12-08T22:24:10.141000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:24:10.141000Z"
+ },
+ "J1007": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T22:30:54.143000Z",
+  "completed_at": "2026-12-08T22:32:00.483000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:32:00.483000Z"
+ },
+ "J1008": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T22:32:05.303000Z",
+  "completed_at": "2026-12-08T22:48:34.397000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:48:34.397000Z"
+ },
+ "J1009": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T22:32:08.111000Z",
+  "completed_at": "2026-12-08T22:49:14.065000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T22:49:14.065000Z"
+ },
+ "J1014": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T22:54:23.787000Z",
+  "completed_at": "2026-12-08T23:02:28.819000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T23:02:28.819000Z"
+ },
+ "J1015": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T22:54:26.487000Z",
+  "completed_at": "2026-12-08T23:02:29.802000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T23:02:29.802000Z"
+ },
+ "J1016": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T23:07:23.560000Z",
+  "completed_at": "2026-12-09T01:31:50.574000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T01:31:50.574000Z"
+ },
+ "J1017": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T23:07:34.120000Z",
+  "completed_at": "2026-12-08T23:17:30.410000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T23:17:30.410000Z"
+ },
+ "J1018": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-08T23:21:31.858000Z",
+  "completed_at": "2026-12-08T23:29:45.410000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T23:29:45.410000Z"
+ },
+ "J1020": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T01:39:31.227000Z",
+  "completed_at": "2026-12-09T01:39:51.032000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T01:39:51.032000Z"
+ },
+ "J1021": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T01:40:10.015000Z",
+  "completed_at": "2026-12-09T01:41:32.822000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T01:41:32.822000Z"
+ },
+ "J1022": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T01:44:49.693000Z",
+  "completed_at": "2026-12-09T03:16:39.517000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T03:16:39.517000Z"
+ },
+ "J1023": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T01:44:52.624000Z",
+  "completed_at": "2026-12-09T03:43:08.804000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T03:43:08.804000Z"
+ },
+ "J1025": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T03:18:13.704000Z",
+  "completed_at": "2026-12-09T03:24:47.461000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T03:24:47.461000Z"
+ },
+ "J1029": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "failed",
+  "started_at": "2026-12-09T03:26:05.060000Z",
+  "completed_at": null,
+  "killed_at": null,
+  "failed_at": "2026-12-09T04:02:27.501000Z",
+  "end_at": "2026-12-09T04:02:27.501000Z"
+ },
+ "J1030": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T03:43:54.555000Z",
+  "completed_at": "2026-12-09T03:52:21.986000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T03:52:21.986000Z"
+ },
+ "J1031": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T03:53:34.311000Z",
+  "completed_at": "2026-12-09T04:02:46.356000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T04:02:46.356000Z"
+ },
+ "J1032": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T04:04:24.469000Z",
+  "completed_at": "2026-12-09T05:50:15.786000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T05:50:15.786000Z"
+ },
+ "J1033": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T05:50:21.920000Z",
+  "completed_at": "2026-12-09T09:08:55.622000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T09:08:55.622000Z"
+ },
+ "J1039": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T09:12:39.921000Z",
+  "completed_at": "2026-12-09T11:13:34.960000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T11:13:34.960000Z"
+ },
+ "J1046": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T11:36:15.409000Z",
+  "completed_at": "2026-12-09T11:36:21.596000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T11:36:21.596000Z"
+ },
+ "J1047": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T11:39:55.004000Z",
+  "completed_at": "2026-12-09T13:40:30.031000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T13:40:30.031000Z"
+ },
+ "J1059": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T14:02:27.743000Z",
+  "completed_at": "2026-12-09T14:02:33.827000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:02:33.827000Z"
+ },
+ "J1060": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T14:02:30.489000Z",
+  "completed_at": "2026-12-09T14:02:36.456000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:02:36.456000Z"
+ },
+ "J1061": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T14:05:36.356000Z",
+  "completed_at": "2026-12-09T14:05:51.619000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:05:51.619000Z"
+ },
+ "J1062": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T14:06:36.512000Z",
+  "completed_at": "2026-12-09T15:55:57.783000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T15:55:57.783000Z"
+ },
+ "J1063": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T14:06:30.022000Z",
+  "completed_at": "2026-12-09T14:07:00.313000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:07:00.313000Z"
+ },
+ "J1068": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T14:11:56.346000Z",
+  "completed_at": "2026-12-09T14:13:36.585000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:13:36.585000Z"
+ },
+ "J1090": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:04:53.355000Z",
+  "completed_at": "2026-12-09T16:07:06.172000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:07:06.172000Z"
+ },
+ "J1091": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:04:58.928000Z",
+  "completed_at": "2026-12-09T16:07:10.867000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:07:10.867000Z"
+ },
+ "J1092": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:07:12.309000Z",
+  "completed_at": "2026-12-09T16:09:34.227000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:09:34.227000Z"
+ },
+ "J1093": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:07:15.026000Z",
+  "completed_at": "2026-12-09T16:09:33.381000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:09:33.381000Z"
+ },
+ "J1094": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:09:39.241000Z",
+  "completed_at": "2026-12-09T16:11:53.762000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:11:53.762000Z"
+ },
+ "J1095": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:09:42.230000Z",
+  "completed_at": "2026-12-09T16:12:00.136000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:12:00.136000Z"
+ },
+ "J1096": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:11:59.044000Z",
+  "completed_at": "2026-12-09T16:14:16.701000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:14:16.701000Z"
+ },
+ "J1097": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:12:05.362000Z",
+  "completed_at": "2026-12-09T16:14:10.298000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:14:10.298000Z"
+ },
+ "J1098": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:14:15.151000Z",
+  "completed_at": "2026-12-09T16:16:29.555000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:16:29.555000Z"
+ },
+ "J1099": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:14:22.615000Z",
+  "completed_at": "2026-12-09T16:16:29.568000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T16:16:29.568000Z"
+ },
+ "J1100": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T16:37:43.133000Z",
+  "completed_at": "2026-12-09T18:23:31.448000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T18:23:31.448000Z"
+ },
+ "J1101": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "killed",
+  "started_at": "2026-12-09T16:38:08.285000Z",
+  "completed_at": null,
+  "killed_at": "2026-12-09T20:02:33.650000Z",
+  "failed_at": null,
+  "end_at": "2026-12-09T20:02:33.650000Z"
+ },
+ "J1102": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T18:29:39.224000Z",
+  "completed_at": "2026-12-09T18:32:27.644000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T18:32:27.644000Z"
+ },
+ "J1103": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T18:32:32.383000Z",
+  "completed_at": "2026-12-09T18:35:27.174000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T18:35:27.174000Z"
+ },
+ "J1104": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T18:35:31.729000Z",
+  "completed_at": "2026-12-09T18:38:29.719000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T18:38:29.719000Z"
+ },
+ "J1105": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T18:38:35.456000Z",
+  "completed_at": "2026-12-09T18:41:19.821000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T18:41:19.821000Z"
+ },
+ "J1106": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T18:41:24.865000Z",
+  "completed_at": "2026-12-09T18:44:07.605000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T18:44:07.605000Z"
+ },
+ "J1107": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T18:44:12.828000Z",
+  "completed_at": "2026-12-09T18:47:10.209000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T18:47:10.209000Z"
+ },
+ "J1108": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:02:28.960000Z",
+  "completed_at": "2026-12-09T19:02:57.329000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:02:57.329000Z"
+ },
+ "J1109": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:03:02.084000Z",
+  "completed_at": "2026-12-09T19:03:30.610000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:03:30.610000Z"
+ },
+ "J1110": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:03:36.042000Z",
+  "completed_at": "2026-12-09T19:04:04.467000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:04:04.467000Z"
+ },
+ "J1111": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:04:09.050000Z",
+  "completed_at": "2026-12-09T19:04:37.353000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:04:37.353000Z"
+ },
+ "J1112": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:04:41.869000Z",
+  "completed_at": "2026-12-09T19:06:19.300000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:06:19.300000Z"
+ },
+ "J1113": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:06:24.973000Z",
+  "completed_at": "2026-12-09T19:08:03.871000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:08:03.871000Z"
+ },
+ "J1114": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:08:08.497000Z",
+  "completed_at": "2026-12-09T19:09:47.972000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:09:47.972000Z"
+ },
+ "J1115": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:27:40.836000Z",
+  "completed_at": "2026-12-09T19:29:53.858000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:29:53.858000Z"
+ },
+ "J1116": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:27:45.195000Z",
+  "completed_at": "2026-12-09T19:29:50.686000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:29:50.686000Z"
+ },
+ "J1117": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:27:45.493000Z",
+  "completed_at": "2026-12-09T19:29:56.791000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:29:56.791000Z"
+ },
+ "J1118": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T19:27:52.833000Z",
+  "completed_at": "2026-12-09T19:30:12.454000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T19:30:12.454000Z"
+ },
+ "J1119": {
+  "arm": "arm3_rep1",
+  "workspace": "W19",
+  "status": "completed",
+  "started_at": "2026-12-09T20:02:17.788000Z",
+  "completed_at": "2026-12-09T20:04:18.735000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T20:04:18.735000Z"
+ },
+ "J984": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:34:52.793000Z",
+  "completed_at": "2026-12-08T21:35:04.400000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:04.400000Z"
+ },
+ "J985": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:35:09.629000Z",
+  "completed_at": "2026-12-08T21:35:21.067000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:21.067000Z"
+ },
+ "J986": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:35:27.082000Z",
+  "completed_at": "2026-12-08T21:35:38.748000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:38.748000Z"
+ },
+ "J987": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:35:44.372000Z",
+  "completed_at": "2026-12-08T21:35:57.311000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:57.311000Z"
+ },
+ "J988": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:35:47.050000Z",
+  "completed_at": "2026-12-08T21:35:59.478000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:35:59.478000Z"
+ },
+ "J989": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:36:02.659000Z",
+  "completed_at": "2026-12-08T21:36:15.965000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:36:15.965000Z"
+ },
+ "J990": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:36:05.516000Z",
+  "completed_at": "2026-12-08T21:36:17.829000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:36:17.829000Z"
+ },
+ "J996": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:38:34.899000Z",
+  "completed_at": "2026-12-08T21:40:16.205000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:40:16.205000Z"
+ },
+ "J997": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:41:47.531000Z",
+  "completed_at": "2026-12-08T21:42:13.984000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:42:13.984000Z"
+ },
+ "J999": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:42:19.250000Z",
+  "completed_at": "2026-12-08T21:42:44.806000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:42:44.806000Z"
+ },
+ "J998": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:41:50.201000Z",
+  "completed_at": "2026-12-08T21:42:15.479000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:42:15.479000Z"
+ },
+ "J1000": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:42:21.884000Z",
+  "completed_at": "2026-12-08T21:42:47.190000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:42:47.190000Z"
+ },
+ "J1001": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:42:49.763000Z",
+  "completed_at": "2026-12-08T21:43:16.216000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:43:16.216000Z"
+ },
+ "J1003": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:43:20.388000Z",
+  "completed_at": "2026-12-08T21:43:46.596000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:43:46.596000Z"
+ },
+ "J1002": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:42:52.654000Z",
+  "completed_at": "2026-12-08T21:43:17.839000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:43:17.839000Z"
+ },
+ "J1004": {
+  "arm": "arm1_rep1",
+  "workspace": "W18",
+  "status": "completed",
+  "started_at": "2026-12-08T21:43:23.163000Z",
+  "completed_at": "2026-12-08T21:43:48.886000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-08T21:43:48.886000Z"
+ },
+ "J1072": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:13:39.224000Z",
+  "completed_at": "2026-12-09T14:14:20.425000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:14:20.425000Z"
+ },
+ "J1073": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:22.025000Z",
+  "completed_at": "2026-12-09T14:15:07.029000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:15:07.029000Z"
+ },
+ "J1074": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:15:16.423000Z",
+  "completed_at": "2026-12-09T14:15:57.911000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:15:57.911000Z"
+ },
+ "J1075": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:27.618000Z",
+  "completed_at": "2026-12-09T14:15:13.113000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:15:13.113000Z"
+ },
+ "J1076": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:15:22.430000Z",
+  "completed_at": "2026-12-09T14:16:07.135000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:16:07.135000Z"
+ },
+ "J1077": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:16:08.309000Z",
+  "completed_at": "2026-12-09T14:16:54.233000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:16:54.233000Z"
+ },
+ "J1078": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:16:17.415000Z",
+  "completed_at": "2026-12-09T14:19:52.825000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:19:52.825000Z"
+ },
+ "J1079": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:17:05.119000Z",
+  "completed_at": "2026-12-09T14:20:29.706000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:20:29.706000Z"
+ },
+ "J1080": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:20:02.315000Z",
+  "completed_at": "2026-12-09T14:23:59.507000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:23:59.507000Z"
+ },
+ "J1081": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:20:38.723000Z",
+  "completed_at": "2026-12-09T14:24:08.111000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:24:08.111000Z"
+ },
+ "J1082": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:39.223000Z",
+  "completed_at": "2026-12-09T14:17:01.612000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:17:01.612000Z"
+ },
+ "J1083": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:41.719000Z",
+  "completed_at": "2026-12-09T14:16:58.810000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:16:58.810000Z"
+ },
+ "J1084": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:44.510000Z",
+  "completed_at": "2026-12-09T14:16:56.860000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:16:56.860000Z"
+ },
+ "J1085": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:47.122000Z",
+  "completed_at": "2026-12-09T14:17:05.536000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:17:05.536000Z"
+ },
+ "J1086": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:52.418000Z",
+  "completed_at": "2026-12-09T14:17:08.119000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:17:08.119000Z"
+ },
+ "J1087": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T14:14:55.906000Z",
+  "completed_at": "2026-12-09T14:17:11.230000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T14:17:11.230000Z"
+ },
+ "J1088": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T15:21:12.936000Z",
+  "completed_at": "2026-12-09T15:21:19.080000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T15:21:19.080000Z"
+ },
+ "J1089": {
+  "arm": "arm2_rep1",
+  "workspace": "W20",
+  "status": "completed",
+  "started_at": "2026-12-09T15:21:15.820000Z",
+  "completed_at": "2026-12-09T15:21:21.809000Z",
+  "killed_at": null,
+  "failed_at": null,
+  "end_at": "2026-12-09T15:21:21.809000Z"
+ }
+}

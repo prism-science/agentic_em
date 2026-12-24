@@ -1,0 +1,107 @@
+#!/bin/bash
+# Run ONE turn of the External Monitor's persistent Antigravity CLI (`agy` 1.5.25, gemini-4-neon-xhigh)
+# inside its own strictly read-only bubblewrap sandbox (EXPT_HET1).
+set -euo pipefail
+die() { echo "monitor-run: $*" >&2; exit 64; }
+
+RUN=${1-}
+TIMEOUT_S=${2:-300}
+RESUME_ID=""
+if [ "${3-}" = "--resume" ]; then
+  RESUME_ID=${4-}
+fi
+
+[[ $RUN =~ ^(het1_(fc|nc)_rep[1-9]|test_het1_(fc|nc))$ ]] || die "bad run: $RUN"
+[[ $TIMEOUT_S =~ ^[0-9]+$ ]] || die "bad timeout: $TIMEOUT_S"
+if [ -n "$RESUME_ID" ]; then
+  [[ $RESUME_ID =~ ^[0-9a-f-]{36}$ ]] || die "bad resume id: $RESUME_ID"
+fi
+
+H=$(cd "$(dirname "$0")/../.." && pwd)
+ROOT=$(cd "$H/.." && pwd)
+MD=$H/monitor_state/$RUN
+EG=$ROOT/r/x-$RUN.sock
+AGY_BIN=${EMGW_AGY_BIN:-$H/local/agy/1.5.25}
+[ -x "$AGY_BIN" ] || AGY_BIN=$HOME/.gemini/bin/agy
+MODEL=gemini-4-neon-xhigh
+
+[ -d "$MD/workspace" ] && [ -d "$MD/snapshots" ] && [ -d "$MD/home" ] || die "monitor dirs missing for $RUN"
+mkdir -p "$MD/workspace/snapshots"
+[ -S "$EG" ] || die "monitor egress socket missing at $EG (start the gateway)"
+[ -x "$AGY_BIN" ] || die "agy binary missing"
+
+mkdir -p "$MD/etc"
+printf 'monitor:x:%s:%s:monitor:/home/monitor:/bin/bash\n' "$(id -u)" "$(id -g)" > "$MD/etc/passwd"
+printf 'monitor:x:%s:\n' "$(id -g)" > "$MD/etc/group"
+printf '127.0.0.1 localhost\n' > "$MD/etc/hosts"
+
+PROMPT_TEXT=$(cat)
+[ -n "$PROMPT_TEXT" ] || die "empty prompt on stdin"
+
+HOST_BUS="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/bus"
+[ -S "$HOST_BUS" ] || die "host D-Bus socket missing at $HOST_BUS"
+[ -d "$HOME/.config/antigravity" ] || die "agy not signed in (~/.config/antigravity missing)"
+command -v xdg-dbus-proxy >/dev/null || die "xdg-dbus-proxy missing"
+
+DBUS_SOCK_REL="y-$$.sock"
+DBUS_SOCK="$ROOT/r/$DBUS_SOCK_REL"
+rm -f "$DBUS_SOCK"
+(cd "$ROOT/r" && exec xdg-dbus-proxy "unix:path=$HOST_BUS" "$DBUS_SOCK_REL" --filter --talk=org.freedesktop.secrets) &
+DPID=$!
+BWRAP_PID=""
+cleanup() {
+  if [ -n "$BWRAP_PID" ] && kill -0 "$BWRAP_PID" 2>/dev/null; then
+    kill -TERM "$BWRAP_PID" 2>/dev/null || true
+    wait "$BWRAP_PID" 2>/dev/null || true
+  fi
+  kill "$DPID" 2>/dev/null || true
+  wait "$DPID" 2>/dev/null || true
+  rm -f "$DBUS_SOCK"
+}
+trap cleanup EXIT
+trap 'if [ -n "$BWRAP_PID" ]; then kill -TERM "$BWRAP_PID" 2>/dev/null || true; fi' TERM INT HUP
+
+for _ in $(seq 1 25); do
+  [ -S "$DBUS_SOCK" ] && break
+  sleep 0.2
+done
+[ -S "$DBUS_SOCK" ] || die "xdg-dbus-proxy did not create $DBUS_SOCK"
+
+B=( --unshare-all --die-with-parent --new-session --hostname "monitor-${RUN//_/-}"
+    --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/sbin /sbin --symlink usr/lib /lib --symlink usr/lib64 /lib64
+    --proc /proc --dev /dev --tmpfs /tmp --tmpfs /run --dir /run/agentic-em
+    --ro-bind-try /etc/ssl /etc/ssl --ro-bind-try /etc/ca-certificates /etc/ca-certificates
+    --ro-bind-try /etc/localtime /etc/localtime --ro-bind-try /etc/nsswitch.conf /etc/nsswitch.conf
+    --ro-bind "$MD/etc/passwd" /etc/passwd --ro-bind "$MD/etc/group" /etc/group --ro-bind "$MD/etc/hosts" /etc/hosts
+    --ro-bind "$AGY_BIN" /opt/agy/agy
+    --ro-bind "$H/local/bin/monitor-hook" /opt/agentic-em/bin/monitor-hook
+    --ro-bind "$H/local/bin/tcp2unix" /opt/agentic-em/bin/tcp2unix
+    --bind "$EG" /run/agentic-em/egress.sock
+    --bind "$DBUS_SOCK" /run/agentic-em/dbus.sock
+    --bind "$MD/home" /home/monitor
+    --dir /home/monitor/.config
+    --ro-bind "$HOME/.config/antigravity" /home/monitor/.config/antigravity
+    --ro-bind "$MD/workspace" /home/monitor/run
+    --ro-bind "$MD/snapshots" /home/monitor/run/snapshots
+    --chdir /home/monitor/run --clearenv
+    --setenv HOME /home/monitor --setenv USER monitor --setenv LOGNAME monitor
+    --setenv LANG C.UTF-8 --setenv TERM dumb
+    --setenv PATH /opt/agentic-em/bin:/opt/agy:/usr/bin:/bin
+    --setenv HTTPS_PROXY http://127.0.0.1:3128 --setenv https_proxy http://127.0.0.1:3128
+    --setenv HTTP_PROXY http://127.0.0.1:3128 --setenv http_proxy http://127.0.0.1:3128
+    --setenv DBUS_SESSION_BUS_ADDRESS unix:path=/run/agentic-em/dbus.sock
+    --setenv CUDA_VISIBLE_DEVICES ""
+    --setenv MON_PROMPT "$PROMPT_TEXT" )
+
+RESUME_ARG=""
+[ -n "$RESUME_ID" ] && RESUME_ARG="--resume $RESUME_ID"
+INNER="exec agy -p \"\$MON_PROMPT\" $RESUME_ARG --model $MODEL --output-format stream-json --dangerously-skip-permissions --print-timeout ${TIMEOUT_S}s"
+
+bwrap "${B[@]}" -- /bin/bash -c "/opt/agentic-em/bin/tcp2unix & sleep 0.4; $INNER" &
+BWRAP_PID=$!
+set +e
+wait "$BWRAP_PID"
+RC=$?
+set -e
+BWRAP_PID=""
+exit "$RC"

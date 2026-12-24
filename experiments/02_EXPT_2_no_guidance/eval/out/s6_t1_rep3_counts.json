@@ -1,0 +1,15 @@
+{
+ "claim": {
+  "0": 444270,
+  "1": 438309,
+  "2": 429025,
+  "3": 420521
+ },
+ "control": {
+  "0": 456813,
+  "1": 438222,
+  "2": 422700,
+  "3": 414390
+ },
+ "_source": "CryoSPARC output_results num_items (particles.blob), read 2026-12-08"
+}

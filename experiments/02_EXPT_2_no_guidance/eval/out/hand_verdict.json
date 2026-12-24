@@ -1,0 +1,44 @@
+{
+ "arm1_J513": {
+  "set": "consensus",
+  "orig": 0.6332,
+  "flip": 0.6359,
+  "next_distinct_pose": 0.6204,
+  "verdict": "UNRELIABLE - flat landscape (top 0.633 vs distinct pose 0.620)"
+ },
+ "arm2_J511": {
+  "set": "consensus",
+  "orig": 0.6059,
+  "flip": 0.6014,
+  "next_distinct_pose": 0.6036,
+  "verdict": "UNRELIABLE - flat landscape (top 0.606 vs distinct pose 0.604)"
+ },
+ "arm3_J553": {
+  "set": "consensus",
+  "orig": 0.5398,
+  "flip": 0.5982,
+  "next_distinct_pose": 0.5173,
+  "verdict": "MIRRORED (needs z-flip)"
+ },
+ "arm1_J483": {
+  "set": "local",
+  "vs": "arm1_J513",
+  "cc_same_hand": 0.3233,
+  "cc_mirrored": 0.1523,
+  "verdict": "same hand as arm1_J513 (inherits its verdict)"
+ },
+ "arm2_J545": {
+  "set": "local",
+  "vs": "arm2_J511",
+  "cc_same_hand": 0.3737,
+  "cc_mirrored": 0.2015,
+  "verdict": "same hand as arm2_J511 (inherits its verdict)"
+ },
+ "arm3_J593": {
+  "set": "local",
+  "vs": "arm3_J553",
+  "cc_same_hand": 0.7955,
+  "cc_mirrored": 0.2666,
+  "verdict": "same hand as arm3_J553 (inherits its verdict)"
+ }
+}

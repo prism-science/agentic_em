@@ -1,0 +1,9 @@
+# Generated per run / per experiment; never commit
+runs/
+runs_dry/
+results/
+reports/*.log
+__pycache__/
+# Secrets must never live in this repo; listed here as a safety net
+*.credentials*
+secrets/

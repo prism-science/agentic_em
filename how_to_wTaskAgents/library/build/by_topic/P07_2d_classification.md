@@ -1,0 +1,4 @@
+# 2D classification
+
+- EXAMPLE OF A SAMPLE-SPECIFIC UNIT - REPLACE THIS WITH YOURS. Good 2D classes of a detergent-solubilised GPCR-G-protein complex show an ovoid micelle with an asymmetric protein domain (G protein + scFv16) protruding from one side. Top views show the micelle as a distorted ellipse with little visible protrusion; they are real and rare. Classes showing the G protein and scFv16 without a receptor or micelle are dissociated complexes. Write the equivalent paragraph for your own particle: what a good class looks like, what a rare-but-real view looks like, and what the common junk class is.
+- Views need not be equally represented, but a selection must stay diverse enough to support a reliable 3D reconstruction. 2D class selection is one of the places rare views are lost, which is a reason to do the bulk of junk removal in 3D instead.

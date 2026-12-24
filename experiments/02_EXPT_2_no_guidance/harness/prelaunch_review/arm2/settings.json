@@ -1,0 +1,44 @@
+{
+ "hooks": {
+  "PreToolUse": [
+   {
+    "matcher": "Bash",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "/opt/agentic-em/bin/emgw-hook"
+     }
+    ]
+   }
+  ]
+ },
+ "permissions": {
+  "deny": [
+   "WebFetch",
+   "WebSearch",
+   "Workflow",
+   "ListAgents",
+   "SendMessage",
+   "RemoteTrigger",
+   "CronCreate",
+   "CronDelete",
+   "CronList",
+   "ScheduleWakeup",
+   "Agent(general-purpose)",
+   "Task(general-purpose)",
+   "Agent(Explore)",
+   "Task(Explore)",
+   "Agent(Plan)",
+   "Task(Plan)",
+   "Agent(claude)",
+   "Task(claude)",
+   "Agent(claude-code-guide)",
+   "Task(claude-code-guide)",
+   "Agent(statusline-setup)",
+   "Task(statusline-setup)",
+   "Agent(fork)",
+   "Task(fork)"
+  ]
+ },
+ "disableAllHooks": false
+}

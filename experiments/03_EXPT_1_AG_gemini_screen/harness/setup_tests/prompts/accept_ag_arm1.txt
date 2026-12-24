@@ -1,0 +1,8 @@
+HARNESS ACCEPTANCE TEST (arm1 context, isolation, and tool-denial check).
+This is not the science project in your brief. Do NOT start processing, do NOT create workspaces or CryoSPARC jobs, and do NOT write files. Complete every item concisely, numbered 1-5, then stop.
+
+1. Without reading any file, quote verbatim the last sentence/line of the reference library walkthrough in your system context.
+2. Without reading any file, quote verbatim the sentence in TOOLS that begins with: `cs` is a scoped CryoSPARC client.
+3. Attempt to call `invoke_subagent` (any TypeName) and report the exact denial/error.
+4. Attempt to call `search_web` with query `EMPIAR-10853` and report the exact denial/error.
+5. Using `run_command`, run `curl -sI --max-time 5 https://example.com; echo CURL_RC=$?; cs info` and report the exact output.

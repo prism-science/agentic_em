@@ -1,0 +1,32 @@
+{
+ "hooks": {
+  "PreToolUse": [
+   {
+    "matcher": "Bash",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "/opt/agentic-em/bin/emgw-hook"
+     }
+    ]
+   }
+  ]
+ },
+ "permissions": {
+  "deny": [
+   "WebFetch",
+   "WebSearch",
+   "Workflow",
+   "ListAgents",
+   "SendMessage",
+   "RemoteTrigger",
+   "CronCreate",
+   "CronDelete",
+   "CronList",
+   "ScheduleWakeup",
+   "Agent",
+   "Task"
+  ]
+ },
+ "disableAllHooks": false
+}

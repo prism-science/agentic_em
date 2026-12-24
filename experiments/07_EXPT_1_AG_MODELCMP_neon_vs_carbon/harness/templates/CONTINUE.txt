@@ -1,0 +1,1 @@
+Your work was interrupted. Please pick up where you left off: read your notebook at {WORK_DIR}/notebook.md and check the current state of your workspace {WORKSPACE} and of {WORK_DIR} first. When you're finished, put everything you hand in under {WORK_DIR}/deliverables/ as described in the brief, and create an empty file {WORK_DIR}/DONE.

@@ -1,0 +1,283 @@
+{
+ "_source": "CryoSPARC P4 job.json files, read read-only from the master into work/s5_jobs/ and traced by scripts/s5_lineage.py from each arm's final consensus job; the step -> output-group mapping is scripts/s5_funnel.py SPEC. arm2 is the only arm that ran 2D classification; arm1 and arm3 cleaned their picks with heterogeneous refinement against decoy volumes only. No arm used explicit duplicate removal, orientation rebalancing or a per-particle scale filter.",
+ "arm1": {
+  "micrographs_available": 12298,
+  "micrographs_picked": 12275,
+  "picked": 11385094,
+  "after_pick_filter": 2103527,
+  "extracted": 1833715,
+  "after_3D_hetero": 785924,
+  "after_reextract_consensus": 783746,
+  "first_consensus_nu": 783519,
+  "after_rbmc": 782530,
+  "final_consensus": 782079,
+  "final_local": 783519,
+  "hetero_rounds": 2,
+  "ran_2D": false,
+  "final_job": "J513",
+  "final_local_job": "J483",
+  "_order": [
+   "micrographs_available",
+   "micrographs_picked",
+   "picked",
+   "after_pick_filter",
+   "extracted",
+   "after_3D_hetero",
+   "after_reextract_consensus",
+   "first_consensus_nu",
+   "after_rbmc",
+   "final_consensus",
+   "final_local"
+  ],
+  "_labels": {
+   "micrographs_available": "micrographs available (preprocessing W1)",
+   "micrographs_picked": "micrographs kept by exposure curation and picked",
+   "picked": "picked (blob picker 100-150 A)",
+   "after_pick_filter": "after pick inspection (NCC > 0.4, power 650-1500)",
+   "extracted": "extracted (256 -> 128 px, 1.82 A/px)",
+   "after_3D_hetero": "after heterogeneous refinement against decoys",
+   "after_reextract_consensus": "re-extracted at the refinement box (256 -> 208, 1.12 A/px)",
+   "first_consensus_nu": "first consensus NU refinement",
+   "after_rbmc": "after reference-based motion correction (2 sessions)",
+   "final_consensus": "final consensus NU refinement",
+   "final_local": "final local refinement"
+  },
+  "_jobs": {
+   "micrographs_available": [
+    "J3",
+    "J4"
+   ],
+   "micrographs_picked": [
+    "J424"
+   ],
+   "picked": [
+    "J424"
+   ],
+   "after_pick_filter": [
+    "J431"
+   ],
+   "extracted": [
+    "J434"
+   ],
+   "after_3D_hetero": [
+    "J452",
+    "J452"
+   ],
+   "after_reextract_consensus": [
+    "J459"
+   ],
+   "first_consensus_nu": [
+    "J464"
+   ],
+   "after_rbmc": [
+    "J501",
+    "J502"
+   ],
+   "final_consensus": [
+    "J513"
+   ],
+   "final_local": [
+    "J483"
+   ]
+  }
+ },
+ "arm2": {
+  "micrographs_available": 12298,
+  "micrographs_picked": 12263,
+  "picked": 18211092,
+  "after_pick_filter": 2968909,
+  "extracted": 2670853,
+  "after_2D": 985753,
+  "after_reextract_full": 980513,
+  "after_3D_hetero": 616585,
+  "after_hetero_intersect": 613517,
+  "first_consensus_nu": 613107,
+  "after_ctf_refine_nu": 612926,
+  "rescued_added": 290658,
+  "after_merge": 867880,
+  "final_consensus": 866832,
+  "final_local": 866832,
+  "hetero_rounds": 2,
+  "ran_2D": true,
+  "final_job": "J511",
+  "final_local_job": "J545",
+  "_order": [
+   "micrographs_available",
+   "micrographs_picked",
+   "picked",
+   "after_pick_filter",
+   "extracted",
+   "after_2D",
+   "after_reextract_full",
+   "after_3D_hetero",
+   "after_hetero_intersect",
+   "first_consensus_nu",
+   "after_ctf_refine_nu",
+   "rescued_added",
+   "after_merge",
+   "final_consensus",
+   "final_local"
+  ],
+  "_labels": {
+   "micrographs_available": "micrographs available (preprocessing W1)",
+   "micrographs_picked": "micrographs kept by exposure curation and picked",
+   "picked": "picked (template picker, 140 A)",
+   "after_pick_filter": "after pick inspection (NCC > 0.42, power 600-1600)",
+   "extracted": "extracted (288 -> 96 px, 2.73 A/px)",
+   "after_2D": "after two rounds of 2D classification",
+   "after_reextract_full": "re-extracted full size (288 px, 0.91 A/px)",
+   "after_3D_hetero": "after heterogeneous refinement against decoys",
+   "after_hetero_intersect": "intersection of the full-size re-extraction with the 3D-clean set",
+   "first_consensus_nu": "first consensus NU refinement",
+   "after_ctf_refine_nu": "NU after global + local CTF refinement",
+   "rescued_added": "rescued 2D-rejected particles, re-extracted",
+   "after_merge": "merged clean + rescued, global + local CTF refined",
+   "final_consensus": "final consensus NU refinement",
+   "final_local": "final local refinement"
+  },
+  "_jobs": {
+   "micrographs_available": [
+    "J3",
+    "J4"
+   ],
+   "micrographs_picked": [
+    "J425"
+   ],
+   "picked": [
+    "J436"
+   ],
+   "after_pick_filter": [
+    "J444"
+   ],
+   "extracted": [
+    "J445"
+   ],
+   "after_2D": [
+    "J456"
+   ],
+   "after_reextract_full": [
+    "J457"
+   ],
+   "after_3D_hetero": [
+    "J470",
+    "J470"
+   ],
+   "after_hetero_intersect": [
+    "J477"
+   ],
+   "first_consensus_nu": [
+    "J478"
+   ],
+   "after_ctf_refine_nu": [
+    "J486"
+   ],
+   "rescued_added": [
+    "J506"
+   ],
+   "after_merge": [
+    "J510"
+   ],
+   "final_consensus": [
+    "J511"
+   ],
+   "final_local": [
+    "J545"
+   ]
+  }
+ },
+ "arm3": {
+  "micrographs_available": 12298,
+  "micrographs_picked": 12126,
+  "picked": 13125934,
+  "after_pick_filter": 6240501,
+  "extracted": 5506537,
+  "after_3D_hetero": 1906721,
+  "after_reextract_consensus": 1906721,
+  "first_consensus_nu": 1906404,
+  "after_rbmc": 1902458,
+  "after_hetero_round4": 1732353,
+  "after_polish_intersect": 1728840,
+  "final_consensus": 1727781,
+  "final_local": 1906404,
+  "hetero_rounds": 4,
+  "ran_2D": false,
+  "final_job": "J743",
+  "final_local_job": "J726",
+  "_order": [
+   "micrographs_available",
+   "micrographs_picked",
+   "picked",
+   "after_pick_filter",
+   "extracted",
+   "after_3D_hetero",
+   "after_reextract_consensus",
+   "first_consensus_nu",
+   "after_rbmc",
+   "after_hetero_round4",
+   "after_polish_intersect",
+   "final_consensus",
+   "final_local"
+  ],
+  "_labels": {
+   "micrographs_available": "micrographs available (preprocessing W1)",
+   "micrographs_picked": "micrographs kept by exposure curation and picked",
+   "picked": "picked (blob picker 90-150 A, two halves in parallel)",
+   "after_pick_filter": "after pick inspection (NCC >= 0.35, power 450-1500)",
+   "extracted": "extracted (256 -> 64 px, 3.64 A/px)",
+   "after_3D_hetero": "after three rounds of heterogeneous refinement against decoys",
+   "after_reextract_consensus": "re-extracted at the refinement box (256 -> 192, 1.2133 A/px)",
+   "first_consensus_nu": "first consensus NU refinement",
+   "after_rbmc": "reference-based motion correction of the whole consensus stack (2 sessions)",
+   "after_hetero_round4": "fourth decoy heterogeneous refinement (parallel branch off J722)",
+   "after_polish_intersect": "polished particles kept by the fourth heterogeneous refinement",
+   "final_consensus": "final consensus NU refinement",
+   "final_local": "final local refinement (RUN BUT DROPPED by the arm)"
+  },
+  "_jobs": {
+   "micrographs_available": [
+    "J3",
+    "J4"
+   ],
+   "micrographs_picked": [
+    "J675"
+   ],
+   "picked": [
+    "J677",
+    "J678"
+   ],
+   "after_pick_filter": [
+    "J679"
+   ],
+   "extracted": [
+    "J680"
+   ],
+   "after_3D_hetero": [
+    "J720",
+    "J720"
+   ],
+   "after_reextract_consensus": [
+    "J721"
+   ],
+   "first_consensus_nu": [
+    "J722"
+   ],
+   "after_rbmc": [
+    "J738",
+    "J732"
+   ],
+   "after_hetero_round4": [
+    "J731",
+    "J731"
+   ],
+   "after_polish_intersect": [
+    "J742"
+   ],
+   "final_consensus": [
+    "J743"
+   ],
+   "final_local": [
+    "J726"
+   ]
+  }
+ }
+}

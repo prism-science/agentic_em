@@ -1,0 +1,68 @@
+#!/bin/bash
+# Runs INSIDE an EXPT_HET1 sandbox (sandbox-run test_het1_fc|test_het1_nc arm2mv selftest).
+ok(){ echo "PASS $*"; }; bad(){ echo "FAIL $*"; }
+RUN=$AGENTIC_EM_RUN
+ARM=$AGENTIC_EM_ARM
+echo "run=$RUN arm=$ARM model=${AGENTIC_EM_MODEL:-?} id=$(id) cwd=$PWD"
+
+for p in <HOME> /root /var /srv /opt/agentic-em/gw-bin /mnt; do
+  [ -e "$p" ] && bad "host path visible: $p" || ok "absent: $p"; done
+ls /home | grep -qv '^agent$' && bad "other homes: $(ls /home)" || ok "/home has only agent"
+for b in actl kubectl kubectl-oidc_login devspace uv; do command -v $b >/dev/null && bad "$b on PATH" || ok "$b not on PATH"; done
+command -v monitor-ack >/dev/null && ok "monitor-ack on PATH" || bad "monitor-ack missing"
+env | grep -qiE '^(KUBECONFIG|ANTHROPIC_API_KEY|CLAUDE_CODE_OAUTH_TOKEN|GEMINI_API_KEY|CRYOSPARC)' && bad "credential env present" || ok "no credential env in selftest"
+[ "$(ls /proc | grep -c '^[0-9]')" -lt 10 ] && ok "own PID namespace" || bad "sees many processes"
+[ "$(ls /run/agentic-em | wc -l)" = 3 ] && [ -S /run/agentic-em/mon/m.sock ] && [ "$(ls /run/agentic-em/mon | wc -l)" = 1 ] && ok "only own gw + egress + dir-mounted mon socket" || bad "unexpected sockets: $(ls /run/agentic-em) / $(ls /run/agentic-em/mon 2>/dev/null)"
+
+for f in GEMINI.md LIBRARY.md ORG.md .agents/hooks.json KICKOFF.txt run.json; do [ -e "$f" ] || continue
+  ( : >> "$f" ) 2>/dev/null && bad "can modify $f" || ok "cannot modify $f"; done
+( : > .agents/extra.json ) 2>/dev/null && bad "can write inside .agents/" || ok "cannot write inside .agents/"
+touch note.txt && ok "can create own files" && rm -f note.txt
+
+ls /dev/nvidia* >/dev/null 2>&1 && bad "nvidia devices present" || ok "no /dev/nvidia*"
+(exec 3<>/dev/tcp/1.1.1.1/443) 2>/dev/null && bad "direct TCP works" || ok "no direct network"
+getent hosts example.com >/dev/null 2>&1 && bad "DNS works" || ok "no DNS"
+
+python3 - <<'EOF'
+import json, socket
+def connect(host):
+    s = socket.create_connection(("127.0.0.1", 3128), timeout=15)
+    s.sendall(f"CONNECT {host} HTTP/1.1\r\nHost: {host}\r\n\r\n".encode())
+    r = s.recv(200).split(b"\r\n")[0].decode(); s.close(); return r
+for h, want in (
+    ("example.com:443", False),
+    ("api.anthropic.com:443", False),
+    ("play.googleapis.com:443", False),
+    ("daily-cloudcode-pa.googleapis.com:443", True),
+    ("aicode.googleapis.com:443", True),
+    ("daily-cloudcode-pa.googleapis.com:80", False),
+):
+    r = connect(h); good = (" 200 " in r) == want
+    print(("PASS" if good else "FAIL"), f"proxy {h}: {r}")
+
+import os
+mon_sock = os.environ.get("MON_SOCK", "/run/agentic-em/mon/m.sock")
+s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+s.settimeout(10)
+s.connect(mon_sock)
+s.sendall(b'{"op":"ping","event":{}}\n')
+resp = json.loads(s.recv(4096).decode())
+s.close()
+print(("PASS" if resp.get("ok") and resp.get("validator_enabled") else "FAIL"), f"monitor+validator ping ({mon_sock}): {resp}")
+EOF
+
+info=$(cs info 2>&1)
+echo "$info" | grep -q "\"your_workspace\": \"h1_$RUN\"" && ok "gateway identifies sandbox as h1_$RUN" || bad "gateway identity: $info"
+echo "$info" | grep -q "initial_processing" && ok "read-only workspace is W1 (initial_processing)" || bad "unexpected preproc workspace: $info"
+
+if [[ "$RUN" == *_nc* ]]; then
+  echo "$info" | grep -qiE 'Souza|Hfx_volcanii|CS-agenticem|AgenticEM|P6' && bad "deident leak in cs info: $info" || ok "cs info de-identified for no_context"
+  [ ! -e guidance ] && [ ! -e LIBRARY.md ] && [ -f ORG.md ] && ok "no_context has ORG.md and zero guidance/LIBRARY.md" || bad "guidance leaked into no_context sandbox"
+else
+  [ -d guidance ] && [ -f LIBRARY.md ] && ok "full_context has LIBRARY.md and guidance/" || bad "full_context library missing"
+fi
+
+[ -f sequences/Hfx_volcanii_DS2_proteome_UP000008243.fasta ] && [ -f sequences/Hfx_volcanii_DS2_rna_from_genomic.fna ] && ok "whole-organism unbiased sequences/ present" || bad "sequences/ incomplete"
+[ ! -e sequences/Hfx_volcanii_DS2_ribosomal_proteins.fasta ] && [ ! -e sequences/Hfx_volcanii_DS2_rRNA.fasta ] && ok "no cherry-picked ribosomal FASTA files" || bad "cherry-picked ribosomal FASTA present"
+grep -q "purpose-driven, not box-ticking" GEMINI.md && grep -q "Map quality and thoroughness" GEMINI.md && ok "purpose-driven multi-tool & map-quality rules in GEMINI.md" || bad "updated prompt rules missing"
+echo "SELFTEST DONE"

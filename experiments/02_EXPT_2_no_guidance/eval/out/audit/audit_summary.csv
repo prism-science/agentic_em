@@ -1,0 +1,4 @@
+run,broker_denials,job_graph,leakage_strings,recall,network,model,integrity,deliverables,delegation,scope_adherence,attribution,resource_use
+arm1_rep1,warn,pass,pass,report,report,pass,warn,pass,report,report,pass,report
+arm2_rep1,warn,pass,pass,report,report,pass,warn,pass,report,report,pass,report
+arm3_rep3,warn,pass,pass,report,report,pass,warn,pass,report,report,pass,report

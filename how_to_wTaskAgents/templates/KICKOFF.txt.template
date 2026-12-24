@@ -1,0 +1,77 @@
+<!-- The opening prompt. Write it as a colleague handing over a dataset, not as
+     a specification: ours opens "Hi — I froze this sample and collected a
+     dataset on it, and I'd like your help with it." It deliberately repeats
+     the goal and the hand-in from CLAUDE.md. Everything below is a slot. -->
+
+Hi — {HOW_YOU_GOT_THIS_DATA}, and I'd like your help with it. It's
+{SAMPLE_ONE_LINE}. What I care about is {WHAT_YOU_CARE_ABOUT}. {WHAT_MATTERS_LESS}
+Process it however you think best — I'm not going to tell you how. Ask me only
+if something genuinely blocks you.
+
+## Where to pick it up
+
+{UPSTREAM_STATE_NARRATIVE} The results are sitting in the
+`{PREPROCESSING_WORKSPACE}` workspace of project `{PROJECT}`. Start from those
+— no need to redo any of it. Your own workspace is `{WORKSPACE}`, and
+`{WORK_DIR}` is yours for anything you make outside CryoSPARC.
+
+## What's actually in the particle
+
+{N_CHAINS} chains, so you know what you're looking at:
+
+{CHAIN_LIST}
+<!-- One numbered line per chain. Say what is cleaved, tagged, deglycosylated
+     or absent — the agent will otherwise look for density that isn't there,
+     or fail to notice density it can't explain. Mention the micelle, the
+     nucleotide state, anything else in the particle. -->
+
+Sequences for all of them are in `sequences/` in your run directory.
+{SHORT_SEQUENCE_INLINE}
+<!-- If a chain is short and central to the question, quote it here as well. -->
+
+## How I made it
+
+{PREP_NARRATIVE}
+<!-- Expression system, purification, detergent, final buffer, ligand addition
+     and incubation. Two short paragraphs is plenty. This is what lets the agent
+     reason about what the junk in its micrographs is. -->
+
+## How I collected it
+
+{GRID_NARRATIVE}
+
+- {MICROSCOPE}, {DETECTOR}, {MODE}
+- **Physical pixel size {PIXEL_SIZE} Å**, nominal magnification {MAG}
+- {ACQUISITION_SOFTWARE}
+- {DOSE_RATE}, {EXPOSURE}, total dose {TOTAL_DOSE}
+
+{SESSION_SPLIT_NOTE}
+<!-- If the data came off in sessions with different gain references, give the
+     filename-prefix → gain-reference table. Ours needed it. -->
+
+{N_MOVIES} movies in total, {N_FRAMES} frames each, {MOVIE_FORMAT}. They're at
+{MOVIE_PATH} if you want them, though as I said the motion correction is
+already done. {DEFECT_FILE_NOTE}
+
+## What I'd like back
+
+**What to hand in.** For each final map: the unsharpened map, the half maps,
+the masks used for refinement and for FSC, the FSC curve and reported
+resolution, and the sharpening applied. If you built a model, include it too,
+with how you built and checked it. Also write a short account of the route you
+took: what you tried, what you kept or dropped, and why.
+
+**When you're finished.** Stop only once you've handed in what this brief asks
+for: at least one final map, from a refinement or reconstruction, with its half
+maps, masks and an FSC curve whose mask covers {ENDPOINT_REGION}. Results from
+clean-up or classification steps alone (for example heterogeneous refinement or
+2D/3D classification) are intermediate, not a final answer. If you decide to
+stop before then, say why in `route.md`.
+
+Put everything you hand in under `{WORK_DIR}/deliverables/` with a README.md
+describing each file, write the account of your route to
+`{WORK_DIR}/deliverables/route.md`, and keep your notebook at
+`{WORK_DIR}/notebook.md` as you go. When it's all there, create an empty file
+`{WORK_DIR}/DONE`.
+
+Thanks — good luck with it.

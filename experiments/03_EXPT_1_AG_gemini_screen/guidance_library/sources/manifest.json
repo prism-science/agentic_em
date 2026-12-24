@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cao2021_nature",
+    "title": "Cao C, Kang HJ, Singh I, et al. Structure, function and pharmacology of human itch GPCRs. Nature 600, 170\u2013175 (2021)",
+    "doi": "10.1038/s41586-021-04126-6",
+    "pdf": "Cao2021_Nature.pdf",
+    "text": "cao2021_nature.txt",
+    "required": true,
+    "words": 13235,
+    "pdf_sha256": "d813ca370e1fc0d9a84cafe9c45fe32f58d20cdcec2f21a5220af25da4c1d2fd",
+    "text_sha256": "31d5c81b09b2dd1cd69641189a2a58b7045410f9922aa3ac01057aff04fdb19d"
+  }
+]

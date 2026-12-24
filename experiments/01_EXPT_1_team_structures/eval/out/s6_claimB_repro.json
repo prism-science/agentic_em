@@ -1,0 +1,151 @@
+{
+ "B_J278_vs_J279": {
+  "n_common": 2257395,
+  "spearman_twist": 0.3973939579488888,
+  "twist_axis_ref": [
+   -0.306,
+   -0.373,
+   0.876
+  ],
+  "twist_axis_new": [
+   -0.301,
+   -0.345,
+   0.889
+  ],
+  "axis_angle_deg": 1.7873303562319223,
+  "class_twist_ref_deg": [
+   -1.44,
+   -7.64,
+   7.11,
+   1.97
+  ],
+  "class_twist_new_deg": [
+   -9.32,
+   -1.1,
+   11.04,
+   3.07,
+   5.97,
+   -4.22,
+   -3.89,
+   -1.55
+  ],
+  "range_new_deg_on_own_axis": 20.395460820987545,
+  "range_ref_deg": 14.752577430596853
+ },
+ "B_half0_J407": {
+  "n_common": 1128634,
+  "spearman_twist": 0.5607347355978266,
+  "twist_axis_ref": [
+   -0.306,
+   -0.373,
+   0.876
+  ],
+  "twist_axis_new": [
+   -0.458,
+   -0.417,
+   0.785
+  ],
+  "axis_angle_deg": 10.450235540258253,
+  "class_twist_ref_deg": [
+   -1.44,
+   -7.64,
+   7.11,
+   1.97
+  ],
+  "class_twist_new_deg": [
+   -7.16,
+   3.76,
+   -0.12,
+   3.52
+  ],
+  "range_new_deg_on_own_axis": 11.041778395294692,
+  "range_ref_deg": 14.752577430596853
+ },
+ "B_half1_J408": {
+  "n_common": 1128636,
+  "spearman_twist": 0.5170943591668792,
+  "twist_axis_ref": [
+   -0.306,
+   -0.373,
+   0.876
+  ],
+  "twist_axis_new": [
+   -0.363,
+   -0.366,
+   0.857
+  ],
+  "axis_angle_deg": 3.4842227528022063,
+  "class_twist_ref_deg": [
+   -1.44,
+   -7.64,
+   7.11,
+   1.97
+  ],
+  "class_twist_new_deg": [
+   -2.68,
+   6.84,
+   1.41,
+   -5.57
+  ],
+  "range_new_deg_on_own_axis": 12.377015914257253,
+  "range_ref_deg": 14.752577430596853
+ },
+ "B_x_arm2_J418": {
+  "n_common": 1349095,
+  "spearman_twist": 0.5339209560505187,
+  "twist_axis_ref": [
+   -0.306,
+   -0.373,
+   0.876
+  ],
+  "twist_axis_new": [
+   -0.196,
+   -0.301,
+   0.933
+  ],
+  "axis_angle_deg": 8.234472794043135,
+  "class_twist_ref_deg": [
+   -1.44,
+   -7.64,
+   7.11,
+   1.97
+  ],
+  "class_twist_new_deg": [
+   -3.18,
+   3.84,
+   -6.2,
+   5.53
+  ],
+  "range_new_deg_on_own_axis": 11.988161831721765,
+  "range_ref_deg": 14.752577430596853
+ },
+ "B_x_arm1_J417": {
+  "n_common": 1279646,
+  "spearman_twist": 0.36165757039808805,
+  "twist_axis_ref": [
+   -0.306,
+   -0.373,
+   0.876
+  ],
+  "twist_axis_new": [
+   -0.305,
+   -0.42,
+   0.855
+  ],
+  "axis_angle_deg": 2.9403745678491062,
+  "class_twist_ref_deg": [
+   -1.44,
+   -7.64,
+   7.11,
+   1.97
+  ],
+  "class_twist_new_deg": [
+   -2.96,
+   4.92,
+   3.52,
+   -5.47
+  ],
+  "range_new_deg_on_own_axis": 10.46369645973804,
+  "range_ref_deg": 14.752577430596853
+ }
+}

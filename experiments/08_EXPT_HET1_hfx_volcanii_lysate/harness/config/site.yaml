@@ -1,0 +1,91 @@
+# EXPT_HET1 site facts — completely isolated from EXPT_1, EXPT_2, EXPT_1_AG, EXPT_1_AG_MODELCMP,
+# EXPT_MON, EXPT_MON_wExplicitAdds, and EXPT_MON_VAL.
+# NEVER put secrets here.
+
+control_host:
+  kind: workstation
+  hostname: <workstation>
+  repo_path: <AGENTIC_EM_ROOT>
+  supervisor: "systemd user services (agentic-em-het1-gateway, agentic-em-het1-monitor, agentic-em-het1-launcher); runs are transient user units agentic-em-het1-<run>-<n>"
+  notify: none
+
+cryosparc:
+  version: v5.1.2
+  web_url: https://cryosparc.example.org
+  master_host: cryosparc-master-0.cryosparc-master.diffuse.svc.cluster.local
+  base_port: 61000
+  project_uid: P6
+  project_title: "AgenticEM - Dataset 2"
+  project_dir: /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-dataset-2
+  preprocessing_workspace_title: initial_processing
+  preprocessing_workspace_uid: W1
+  preprocessing_output_jobs: "J1 (import_movies, 9,120 movies + XML beam shifts) -> J2 (patch_motion_correction_multi) -> J3 (patch_ctf_estimation_multi)"
+  lanes: "h1_fc (full_context, cryosparc-worker-h1fc-0), h1_nc (no_context, cryosparc-worker-h1nc-0); test: h1_st (cryosparc-worker-h1st-0)"
+
+access:
+  actl_cluster_or_namespace: "context astera (kctl.example.org:6443), namespace diffuse"
+
+pods:
+  scope: condition
+  name_pattern: "statefulsets cryosparc-worker-h1fc (2xH200), cryosparc-worker-h1nc (2xH200); test cryosparc-worker-h1st (2xH200)"
+  gpus: 2
+  gpu_model: NVIDIA H200 (143771 MiB)
+  cpu_cores: 24
+  ram_gb: 240
+  image: "registry.example.org/library/cryosparc:v5.0.7-ubuntu22.04-2026-11-12@sha256:2e39ffc16a110f8830dcb0bfe237639846e1da953d51eab6e8424c236b5cdc7c + CRYOSPARC_VERSION=v5.1.2"
+
+paths:
+  raw_movies_dir: /mnt/cryosparc-data/raw/dataset_2
+  work_root: /mnt/diffuse-shared/agentic_EM/EXPT_HET1/runs
+  tools_dir: /mnt/diffuse-shared/agentic_EM/EXPT_1/tools
+  tools_overlay_dir: /mnt/diffuse-shared/agentic_EM/EXPT_HET1/tools
+
+agent_cli:
+  cli: agy
+  binary: harness/local/agy/1.5.25
+  version: "1.5.25"
+  model: gemini-4-neon-xhigh
+  monitor_model: gemini-4-neon-xhigh
+  validator_model: gemini-4-neon-high
+
+isolation:
+  local_sandbox: "bubblewrap (--unshare-all) inside transient user systemd unit agentic-em-het1-<run>-<n> (CPUQuota=400%, MemoryMax=16G, TasksMax=4096)"
+  monitor_sandbox: "separate host-side service (agentic-em-het1-monitor) invoking persistent agy 1.5.25 (gemini-4-neon-xhigh) inside its own read-only bwrap sandbox with NO cs, NO pod, NO shell, NO write/edit/web tools"
+  validator_sandbox: "same host-side service invoking per-specialist read-only agy 1.5.25 (gemini-4-neon-high) validator inside isolated read-only bwrap sandbox (val_homes/<cid> + separate val egress socket v-<run>.sock) with NO cs, NO pod, NO shell, NO write/edit/web tools"
+  api_egress: "HTTPS_PROXY=http://127.0.0.1:3128 -> per-run egress socket -> emgw/egress.py (4 Google/Antigravity API hosts on port 443 only)"
+  no_context_deidentification: "enabled for all no_context runs: gateway outbound/inbound aliasing, pod /project + /data/movies sandbox binds, strict PathGuard blocking EXPT_HET1/full_context/* and PDFs, outbound monitor + validator banned-token filtering"
+  lead_media_guard: "emgw-hook tracks cumulative lead read_file image bytes (16 MiB soft cap / 2 MiB per image) to prevent agy 24 MiB gRPC inline-media crash"
+  pod_hostname: "hyphenated pod-${RUN//_/-} so OpenMPI relion_refine_mpi runs cleanly"
+  exec_path_pinning: "emgw/execpin.py canonical Topaz/DeepEMhancer paths enforced"
+
+# ── Copied into TOOLS.md for full_context runs ────────────────────────────────
+agent_facing_full:
+  project_name: P6
+  project_dir_display: "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-dataset-2/"
+  cryosparc_version: v5.1.2
+  cryosparc_client: "the `cs` command on your PATH (run `cs help`)"
+  pod_client: "the `pod` command on your PATH (run `pod help`)"
+  gpu_count: 2
+  gpu_model: NVIDIA H200 (141 GB)
+  lanes: "your own lane only; `cs queue J` picks it automatically (`cs info` shows its name)"
+  preprocessed_micrographs_dir: "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-dataset-2/J2/motioncorrected (read only; CTF results in J3)"
+  raw_movies_dir: "/mnt/cryosparc-data/raw/dataset_2/ (read only)"
+  python_env: "`python3` in your pod (Python 3.12.16 with numpy, scipy, pandas, matplotlib, mrcfile, starfile, scikit-image, cryosparc-tools 5.0.3 for offline .cs files)"
+  pod_cpu_ram: "24 CPU cores, 240 GiB RAM (shared between your commands and your CryoSPARC jobs)"
+  pod_scratch: "/scratch in your pod (node-local NVMe, private to you)"
+
+# ── Copied into TOOLS.md for no_context runs (de-identified surface) ──────────
+agent_facing_nocontext:
+  project_name: DATASET_2
+  project_dir_display: "/project/"
+  cryosparc_version: v5.1.2
+  cryosparc_client: "the `cs` command on your PATH (run `cs help`)"
+  pod_client: "the `pod` command on your PATH (run `pod help`)"
+  gpu_count: 2
+  gpu_model: NVIDIA H200 (141 GB)
+  lanes: "your own lane only; `cs queue J` picks it automatically (`cs info` shows its name)"
+  preprocessed_micrographs_dir: "/project/J2/motioncorrected (read only; CTF results in J3)"
+  raw_movies_dir: "/data/movies/ (read only)"
+  python_env: "`python3` in your pod (Python 3.12.16 with numpy, scipy, pandas, matplotlib, mrcfile, starfile, scikit-image, cryosparc-tools 5.0.3 for offline .cs files)"
+  pod_cpu_ram: "24 CPU cores, 240 GiB RAM (shared between your commands and your CryoSPARC jobs)"
+  pod_scratch: "/scratch in your pod (node-local NVMe, private to you)"

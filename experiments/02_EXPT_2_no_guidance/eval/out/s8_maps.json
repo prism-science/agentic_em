@@ -1,0 +1,209 @@
+{
+ "arm2_J486": {
+  "arm": "arm2",
+  "job": "J486",
+  "files": [
+   "J486_006_volume_map_half_A.mrc",
+   "J486_006_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm1_J483": {
+  "arm": "arm1",
+  "job": "J483",
+  "files": [
+   "J483_010_volume_map_half_A.mrc",
+   "J483_010_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm1_J469": {
+  "arm": "arm1",
+  "job": "J469",
+  "files": [
+   "J469_009_volume_map_half_A.mrc",
+   "J469_009_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm1_J513": {
+  "arm": "arm1",
+  "job": "J513",
+  "files": [
+   "J513_half_A.mrc",
+   "J513_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm1_J464": {
+  "arm": "arm1",
+  "job": "J464",
+  "files": [
+   "J464_010_volume_map_half_A.mrc",
+   "J464_010_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J511": {
+  "arm": "arm2",
+  "job": "J511",
+  "files": [
+   "J511_mapB_half_A.mrc",
+   "J511_mapB_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J478": {
+  "arm": "arm2",
+  "job": "J478",
+  "files": [
+   "J478_006_volume_map_half_A.mrc",
+   "J478_006_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J546": {
+  "arm": "arm2",
+  "job": "J546",
+  "files": [
+   "J546_004_volume_map_half_A.mrc",
+   "J546_004_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J545": {
+  "arm": "arm2",
+  "job": "J545",
+  "files": [
+   "J545_mapA_half_A.mrc",
+   "J545_mapA_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J557": {
+  "arm": "arm2",
+  "job": "J557",
+  "files": [
+   "J557_003_volume_map_half_A.mrc",
+   "J557_003_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J555": {
+  "arm": "arm2",
+  "job": "J555",
+  "files": [
+   "J555_003_volume_map_half_A.mrc",
+   "J555_003_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J556": {
+  "arm": "arm2",
+  "job": "J556",
+  "files": [
+   "J556_003_volume_map_half_A.mrc",
+   "J556_003_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm2_J554": {
+  "arm": "arm2",
+  "job": "J554",
+  "files": [
+   "J554_003_volume_map_half_A.mrc",
+   "J554_003_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J743": {
+  "arm": "arm3",
+  "job": "J743",
+  "files": [
+   "J743_map_half_A.mrc",
+   "J743_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J773": {
+  "arm": "arm3",
+  "job": "J773",
+  "files": [
+   "J773_map_half_A.mrc",
+   "J773_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J774": {
+  "arm": "arm3",
+  "job": "J774",
+  "files": [
+   "J774_map_half_A.mrc",
+   "J774_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J726": {
+  "arm": "arm3",
+  "job": "J726",
+  "files": [
+   "J726_008_volume_map_half_A.mrc",
+   "J726_008_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J748": {
+  "arm": "arm3",
+  "job": "J748",
+  "files": [
+   "J748_008_volume_map_half_A.mrc",
+   "J748_008_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J740": {
+  "arm": "arm3",
+  "job": "J740",
+  "files": [
+   "J740_008_volume_map_half_A.mrc",
+   "J740_008_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J722": {
+  "arm": "arm3",
+  "job": "J722",
+  "files": [
+   "J722_009_volume_map_half_A.mrc",
+   "J722_009_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J741": {
+  "arm": "arm3",
+  "job": "J741",
+  "files": [
+   "J741_008_volume_map_half_A.mrc",
+   "J741_008_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J729": {
+  "arm": "arm3",
+  "job": "J729",
+  "files": [
+   "J729_008_volume_map_half_A.mrc",
+   "J729_008_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ },
+ "arm3_J730": {
+  "arm": "arm3",
+  "job": "J730",
+  "files": [
+   "J730_005_volume_map_half_A.mrc",
+   "J730_005_volume_map_half_B.mrc"
+  ],
+  "source": "prism (read-only)"
+ }
+}

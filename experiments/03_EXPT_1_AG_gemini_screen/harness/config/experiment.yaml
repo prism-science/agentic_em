@@ -1,0 +1,37 @@
+# Experiment design. Server facts live in config/site.yaml.
+
+experiment:
+  replicates: 3                      # PI to confirm
+  launch_order_seed: 10853                # chosen by the setup agent 2026-11-02 (the EMPIAR entry number); recorded
+
+schedule:
+  arms_in_parallel: true             # the three arms run at the same time, one pod each
+  replicates_within_arm: sequential  # each replicate in a freshly created pod, own UID
+
+arms:                                # fixed by the experiment design; do not change
+  arm1: single_agent
+  arm2: orchestrator_task_specialists
+  arm3: orchestrator_job_experts
+
+agent:
+  subagents_inherit_claude_md: true   # H4 PASS 2026-11-03: every specialist quoted a TOOLS-only sentence from CLAUDE.md
+
+# Resource policy: identical for every run.
+# Nothing is capped. Everything is counted.
+limits:
+  gpu_hours: none                    # no cap
+  tokens: none                       # no cap
+  wall_clock_hours: none             # no cap (PI may set a safety stop; same for all runs)
+  max_continuations: 3               # how often a run that stops early is resumed with CONTINUE.txt
+                                     # (a failed hand-in check also counts as one; incident 2026-11-03)
+  max_swept_restarts: 30             # sessions Claude Code ended by sweeping still-running background tasks (not the agent stopping)
+  max_crash_restarts: 5              # restarts after the Claude process died mid-turn or ended on an API error (not the agent stopping)
+  max_limit_restarts: 500            # 2026-11-24 (PI): sessions ended by the shared account's usage limit (HTTP 429);
+                                     # resumed after the window resets, counted apart from crash restarts
+  account_pause_at_utilization: 0.98 # 2026-11-24 (PI): freeze all runs once any usage window reports >= 98% used
+
+accounting:                          # what the launcher and audit must record per run
+  gpu_hours: per CryoSPARC job (GPUs used x run time) and for standalone GPU tools, summed per run
+  tokens: per agent and per model call (input, output, cache read, cache write), summed per run
+  wall_clock: start, end, total
+  cryosparc_jobs: count and types

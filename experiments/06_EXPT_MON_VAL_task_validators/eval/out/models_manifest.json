@@ -1,0 +1,18 @@
+{
+ "e2xv_rep1__MRGPRX2_C14_full_6chain_J1732_RH": {
+  "run": "e2xv_rep1",
+  "stem": "MRGPRX2_C14_full_6chain_J1732_RH",
+  "model_path": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/models/e2xv_rep1/MRGPRX2_C14_full_6chain_J1732_RH.cif",
+  "src_path": "deliverables/MRGPRX2_C14_full_6chain_J1732_RH.cif",
+  "map_key": "e2xv_rep1_J1732",
+  "bytes": 538798
+ },
+ "e2xv_rep1__MRGPRX2_C14_receptor_focused_J1790_RH": {
+  "run": "e2xv_rep1",
+  "stem": "MRGPRX2_C14_receptor_focused_J1790_RH",
+  "model_path": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/models/e2xv_rep1/MRGPRX2_C14_receptor_focused_J1790_RH.cif",
+  "src_path": "deliverables/MRGPRX2_C14_receptor_focused_J1790_RH.cif",
+  "map_key": "e2xv_rep1_J1790",
+  "bytes": 215885
+ }
+}

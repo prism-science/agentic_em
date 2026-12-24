@@ -1,0 +1,1975 @@
+{
+  "arm1": {
+    "jobs": {
+      "productive": 84,
+      "informative": 31,
+      "failed": 1
+    },
+    "gpuh": {
+      "productive": 41.25,
+      "informative": 3.4,
+      "failed": 0.11
+    },
+    "low_confidence": 0,
+    "per_job": {
+      "J750": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Curate J5 (20210311)"
+      },
+      "J751": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Curate J6 (20210312)"
+      },
+      "J752": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.3156,
+        "title": "Denoise J750 (20210311, 4025 mics)"
+      },
+      "J753": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.4559,
+        "title": "Denoise J751 (20210312, 7866 mics)"
+      },
+      "J771": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.7492,
+        "title": "Junk Detector J752 (20210311, 4025 mics)"
+      },
+      "J772": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.4275,
+        "title": "Junk Detector J753 (20210312, 7866 mics)"
+      },
+      "J780": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Random 200 mics for templates (from J771)"
+      },
+      "J781": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0106,
+        "title": "Blob Picker 100-130A on 200 denoised mics"
+      },
+      "J782": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0108,
+        "title": "Filter Blob Picks (30A from junk)"
+      },
+      "J783": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Filter Blob Picks (NCC>=0.30, Pow 28-75)"
+      },
+      "J784": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0375,
+        "title": "Extract Blob Picks (256->64px)"
+      },
+      "J785": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1162,
+        "title": "2D Class Blob Picks (K=100, 12A)"
+      },
+      "J786": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Select 24 diverse GPCR 2D templates"
+      },
+      "J787": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0484,
+        "title": "Ab-initio Good GPCR (K=1, 30k)"
+      },
+      "J788": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2051,
+        "title": "Ab-initio Decoys (K=5, 30k)"
+      },
+      "J789": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.4452,
+        "title": "Template Picker J771 (20210311, 4025 mics, 170A)"
+      },
+      "J790": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.8576,
+        "title": "Template Picker J772 (20210312, 7866 mics, 170A)"
+      },
+      "J792": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0763,
+        "title": "Filter Session 1 Template Picks (30A from junk)"
+      },
+      "J796": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Inspect Session 1 Picks (NCC>=0.20, Pow 45-105)"
+      },
+      "J798": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.7013,
+        "title": "Extract Session 1 (256->64px, f16)"
+      },
+      "J806": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.187,
+        "title": "Filter Session 2 Template Picks (30A from junk)"
+      },
+      "J807": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.8846,
+        "title": "HetRef R1 Session 1 (3.59M, 1 good + 5 decoys, N=64)"
+      },
+      "J810": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Inspect Session 2 Picks (NCC>=0.20, Pow 38-95)"
+      },
+      "J811": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.3832,
+        "title": "Extract Session 2 (256->64px, f16)"
+      },
+      "J824": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split Session 2 (7.08M) into 2 halves for parallel HetRef R1"
+      },
+      "J825": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.9061,
+        "title": "HetRef R1 Session 2A (3.54M, 1 good + 5 decoys, N=64)"
+      },
+      "J826": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.8577,
+        "title": "HetRef R1 Session 2B (3.54M, 1 good + 5 decoys, N=64)"
+      },
+      "J842": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2089,
+        "title": "Ab-initio R2 references (K=5, 30k from J807 c0)"
+      },
+      "J855": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.3147,
+        "title": "HetRef R2A (J807_c0 + J825_c0, 2.99M, 5 J842 refs, N=64)"
+      },
+      "J857": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.8653,
+        "title": "HetRef R2B (J826_c0, 5 J842 refs, N=64)"
+      },
+      "J858": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.7987,
+        "title": "HetRef R3A (J855_c0, 1.67M, 1 good + 4 decoys, N=64)"
+      },
+      "J859": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.6011,
+        "title": "HetRef R3B (J857_c0, 1 good + 4 decoys, N=64)"
+      },
+      "J860": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.7848,
+        "title": "HetRef R4A (J858_c0, 1.42M, 1 good + 4 decoys, N=64)"
+      },
+      "J861": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.5801,
+        "title": "HetRef R4B (J859_c0, 1 good + 4 decoys, N=64)"
+      },
+      "J862": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Remove Duplicates (50A, alignments3D, 2.03M)"
+      },
+      "J863": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.4428,
+        "title": "Re-extract 2.03M clean GPCRs (320->256px, f16, recentered)"
+      },
+      "J864": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.9888,
+        "title": "Consensus NU-Refine 1 (320->256px, scale_min, dynmask=1A)"
+      },
+      "J867": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics J864 (baseline)"
+      },
+      "J868": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Rebalance Orientations J864 (reject by alpha, pct=80)"
+      },
+      "J869": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Filter Low Scale (alpha >= 0.85) on J868"
+      },
+      "J870": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1852,
+        "title": "Global CTF A (tilt+trefoil+anisomag, 1.37M)"
+      },
+      "J871": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1927,
+        "title": "Global CTF B (tilt+trefoil+anisomag+tetra+Cs, 1.37M)"
+      },
+      "J872": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0946,
+        "title": "Reconstruct Global CTF A"
+      },
+      "J873": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0929,
+        "title": "Reconstruct Global CTF B"
+      },
+      "J874": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0999,
+        "title": "Reconstruct Curated Baseline (no CTF refine)"
+      },
+      "J875": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.2835,
+        "title": "Consensus NU-Refine 2 (Curated 1.37M + Global CTF B + on-the-fly CTF)"
+      },
+      "J876": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics J873 (curated 1.37M)"
+      },
+      "J877": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1081,
+        "title": "Test Local CTF Refine on J871"
+      },
+      "J878": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0981,
+        "title": "Reconstruct Local CTF test"
+      },
+      "J879": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics J875 (Curated 1.37M NU-Refine 2)"
+      },
+      "J880": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split J875 particles by exp_group_id (for RBMC)"
+      },
+      "J881": {
+        "category": "failed",
+        "status": "failed",
+        "gpuh": 0.1072,
+        "title": "RBMC Stage 2 Session 1 (50.74 e/A2)"
+      },
+      "J882": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.8496,
+        "title": "RBMC Stage 2 Session 2 (47.87 e/A2)"
+      },
+      "J886": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.2116,
+        "title": "RBMC Stage 3 Dose Weights Default (Session 2, 2 GPUs)"
+      },
+      "J888": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1926,
+        "title": "RBMC Stage 3 Clean Dose Weights (h1/5, Session 2, 2 GPUs)"
+      },
+      "J889": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1717,
+        "title": "RBMC Stage 3 Clean Dose Weights (h1/5, Session 1, 2 GPUs)"
+      },
+      "J890": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 3.2481,
+        "title": "RBMC Stage 4 Full Polish Session 1 (516k, clean DW + orig hyperparams, 2 GPUs)"
+      },
+      "J891": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 6.39,
+        "title": "RBMC Stage 4 Full Polish Session 2 (852k, clean DW + orig hyperparams, 2 GPUs)"
+      },
+      "J893": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import Receptor+Ligand FSC Mask (5px dil, 8px soft)"
+      },
+      "J894": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import Receptor+Ligand Local Refine Mask (4px dil, 15px soft)"
+      },
+      "J899": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.1873,
+        "title": "Consensus NU-Refine 3 (RBMC 1.367M, scale_min, dynmask=1A, CTF)"
+      },
+      "J900": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 1.211,
+        "title": "Local Refine Pilot on J875 (J894 receptor mask, priors, 4.5A)"
+      },
+      "J924": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.2716,
+        "title": "Local Refine Receptor TMD+Ligand (RBMC J899, J894 mask, priors, 4.5A)"
+      },
+      "J925": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics J899 (RBMC 2.35A)"
+      },
+      "J926": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.02,
+        "title": "Local Resolution J899 (RBMC 2.35A)"
+      },
+      "J927": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import G-protein+scFv16 Subtraction Mask"
+      },
+      "J928": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.6859,
+        "title": "Subtract G-protein+scFv16 from J899 (1.366M RBMC)"
+      },
+      "J936": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.3934,
+        "title": "Local Refine Receptor TMD+Ligand (Subtracted J899, J894 mask, priors, 4.5A)"
+      },
+      "J944": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import Ligand-Site Focus Mask (extracellular pocket, 7kA3)"
+      },
+      "J945": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.0098,
+        "title": "Focused 3D Class Ligand Site (K=10, 3.5A, sim=0, lr=1, batch=20k, J924)"
+      },
+      "J950": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0157,
+        "title": "Local Resolution J924 (Receptor Local Refine 2.65A)"
+      },
+      "J951": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.2077,
+        "title": "Focused 3D Class B Ligand Site (Subtracted J936, K=10, 3.5A, sim=0, lr=1, batch=20k)"
+      },
+      "J952": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1705,
+        "title": "Full-res Hetero Reconstruct of J945 10 Ligand Classes"
+      },
+      "J954": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0333,
+        "title": "Pool J945 c0+c1 (Compact/Curved, 275k)"
+      },
+      "J955": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.033,
+        "title": "Pool J945 c4+c9 (Linear-Extended, 274k)"
+      },
+      "J956": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.044,
+        "title": "Pool J945 c7+c0+c1 (Cyclic+Curved, 408k)"
+      },
+      "J957": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0467,
+        "title": "Pool J945 c3+c4+c9 (Linear3, 413k)"
+      },
+      "J958": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0361,
+        "title": "Pool J945 c5+c8 (Weak/Poorly-Ordered, 270k)"
+      },
+      "J959": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0238,
+        "title": "Hard Reconstruct J945 c4 alone (Pure Linear, 139k)"
+      },
+      "J960": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0247,
+        "title": "Hard Reconstruct J945 c7 alone (Pure Cyclic Ring, 133k)"
+      },
+      "J961": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.3947,
+        "title": "Local Refine Polish: Cyclic-Ordered State (c7+c0+c1, 408k)"
+      },
+      "J962": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1582,
+        "title": "Full-res Hetero Reconstruct of J951 10 Subtracted Ligand Classes"
+      },
+      "J963": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J924 (B=-55, J893 mask)"
+      },
+      "J964": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J955 (B=-55, J893 mask)"
+      },
+      "J965": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J956 (B=-55, J893 mask)"
+      },
+      "J966": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J957 (B=-55, J893 mask)"
+      },
+      "J967": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J959 (B=-55, J893 mask)"
+      },
+      "J968": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J960 (B=-55, J893 mask)"
+      },
+      "J969": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J954 (B=-55, J893 mask)"
+      },
+      "J970": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J958 (B=-55, J893 mask)"
+      },
+      "J974": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0037,
+        "title": "Validation FSC J899 (Receptor+Ligand J893 mask)"
+      },
+      "J975": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0038,
+        "title": "Validation FSC J924 (Receptor+Ligand J893 mask)"
+      },
+      "J976": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0163,
+        "title": "Local Resolution J956 (State 1 Circular c7+c0+c1)"
+      },
+      "J977": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0158,
+        "title": "Local Resolution J955 (State 2 Linear c4+c9)"
+      },
+      "J978": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0162,
+        "title": "Local Resolution J957 (State 2 Linear High-SNR c3+c4+c9)"
+      },
+      "J979": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0162,
+        "title": "Local Resolution J959 (State 2 Pure Linear c4)"
+      },
+      "J980": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0159,
+        "title": "Local Resolution J960 (State 1 Pure Cyclic c7)"
+      },
+      "J981": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0161,
+        "title": "Local Resolution J954 (State 3 Compact c0+c1)"
+      },
+      "J982": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0159,
+        "title": "Local Resolution J958 (State 4 Weak c5+c8)"
+      },
+      "J983": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0035,
+        "title": "Validation FSC J899 (Whole-Complex Auto Mask)"
+      },
+      "J984": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0032,
+        "title": "Validation FSC J956 (State 1 Circular c7+c0+c1, J893 mask)"
+      },
+      "J985": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0032,
+        "title": "Validation FSC J960 (State 1 Pure Cyclic c7, J893 mask)"
+      },
+      "J986": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0032,
+        "title": "Validation FSC J955 (State 2 Linear c4+c9, J893 mask)"
+      },
+      "J987": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0036,
+        "title": "Validation FSC J957 (State 2 Linear High-SNR c3+c4+c9, J893 mask)"
+      },
+      "J988": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0035,
+        "title": "Validation FSC J959 (State 2 Pure Linear c4, J893 mask)"
+      },
+      "J989": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0037,
+        "title": "Validation FSC J954 (State 3 Compact c0+c1, J893 mask)"
+      },
+      "J990": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0034,
+        "title": "Validation FSC J958 (State 4 Weak c5+c8, J893 mask)"
+      },
+      "J996": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen J899 Whole-Complex (B=-55)"
+      },
+      "J997": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0073,
+        "title": "Local Filter J924 (B=-55)"
+      },
+      "J998": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.007,
+        "title": "Local Filter J956 State 1 Circular (B=-55)"
+      },
+      "J999": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0071,
+        "title": "Local Filter J960 State 1 Pure Cyclic c7 (B=-55)"
+      },
+      "J1000": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.007,
+        "title": "Local Filter J955 State 2 Linear (B=-55)"
+      },
+      "J1001": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0073,
+        "title": "Local Filter J957 State 2 Linear High-SNR (B=-55)"
+      },
+      "J1002": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.007,
+        "title": "Local Filter J959 State 2 Pure Linear c4 (B=-55)"
+      },
+      "J1003": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0073,
+        "title": "Local Filter J954 State 3 Compact (B=-55)"
+      },
+      "J1004": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0071,
+        "title": "Local Filter J958 State 4 Weak (B=-55)"
+      }
+    }
+  },
+  "arm2": {
+    "jobs": {
+      "productive": 82,
+      "abandoned": 3,
+      "informative": 31,
+      "failed": 2
+    },
+    "gpuh": {
+      "productive": 41.47,
+      "abandoned": 0.0,
+      "informative": 6.37,
+      "failed": 3.86
+    },
+    "low_confidence": 0,
+    "per_job": {
+      "J758": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Curate J5+J6 exposures (CTF/ice/dfRange/defocus + per-session intensity/stripe)"
+      },
+      "J770": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.4918,
+        "title": "Micrograph Denoiser on J758 curated exposures (11,502)"
+      },
+      "J776": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split J770 denoised exposures (2-way for parallel junk detection)"
+      },
+      "J777": {
+        "category": "abandoned",
+        "status": "building",
+        "gpuh": 0.0,
+        "title": "UNUSED (replaced by 2-GPU parallel J778+J779)"
+      },
+      "J778": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.105,
+        "title": "Micrograph Junk Detector (split 0 of J776)"
+      },
+      "J779": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.0947,
+        "title": "Micrograph Junk Detector (split 1 of J776)"
+      },
+      "J791": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Combined denoised + junk-detected exposures (11,502 from J778+J779)"
+      },
+      "J793": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Random 200-micrograph subset of J791 for blob picking"
+      },
+      "J794": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0111,
+        "title": "Blob picker (100-130 A, denoised) on 200-mic subset J793"
+      },
+      "J795": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0115,
+        "title": "Junk-filter blob picks J794 (30A default, 60A Cat1, 50A Cat2)"
+      },
+      "J797": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Inspect junk-filtered blob picks J795 (NCC>=0.35, P in [30, 75], raw denoised)"
+      },
+      "J799": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0436,
+        "title": "Extract 200-mic blob picks J797 (box 256 -> Fourier crop 64, f16, 2 GPUs)"
+      },
+      "J800": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2091,
+        "title": "2D Classification: 200-mic blob picks (100 classes, 12A, unc=1, mask 160/180A, zp=1, 2 GPUs)"
+      },
+      "J801": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Select 2D Classes: 26 intact MRGPRX2-Gq-scFv16 templates (side, oblique, rare top views)"
+      },
+      "J802": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0476,
+        "title": "Ab-Initio (K=1): Good MRGPRX2-Gq-scFv16 initial model from J801 selected (56,901 ptcls)"
+      },
+      "J803": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.26,
+        "title": "Ab-Initio (K=5): Decoy volumes from J801 excluded (79,290 ptcls)"
+      },
+      "J804": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.745,
+        "title": "Template Picker (170A, denoised, split 0/2: 5,751 mics)"
+      },
+      "J805": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.7386,
+        "title": "Template Picker (170A, denoised, split 1/2: 5,751 mics)"
+      },
+      "J816": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1203,
+        "title": "Junk-filter template picks J804 (split 0/2: 30A default, 60A Cat1, 50A Cat2)"
+      },
+      "J817": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1213,
+        "title": "Junk-filter template picks J805 (split 1/2: 30A default, 60A Cat1, 50A Cat2)"
+      },
+      "J822": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Inspect junk-filtered template picks J816+J817 (NCC>=0.25, P in [45, 110], raw denoised, all 11,502 mics)"
+      },
+      "J823": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.2032,
+        "title": "Extract 11.14M J822 template picks (box 256 -> F-crop 64, 3.64 A/px, f16, 2 GPUs)"
+      },
+      "J827": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 6.5394,
+        "title": "Hetero Refine R1 (6 classes: 1 good J802 + 5 decoy J803, box 64, 10.03M ptcls)"
+      },
+      "J865": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2579,
+        "title": "Ab-Initio R1-Regen (K=5, 50k ptcls from J827.particles_class_0)"
+      },
+      "J866": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.7735,
+        "title": "Hetero Refine R2 (5 classes from J865: c2 good + c0,1,3,4 sinks, box 64, 4.98M ptcls)"
+      },
+      "J887": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.9372,
+        "title": "Hetero Refine R3 (5 classes from J866: c0 good + c1..4 sinks, box 64, 3.43M ptcls)"
+      },
+      "J892": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.4325,
+        "title": "Hetero Refine R4 (5 classes: J887 c0 good + 4 clean sinks J887 c1,c2 + J803 c0 + J865 c4, box 64, 2.76M ptcls)"
+      },
+      "J896": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Remove duplicate particles from J892 c0 (min_dist=50A, alignments3D shifts)"
+      },
+      "J897": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.4831,
+        "title": "Re-extract 2.67M dedup J896 ptcls (box 320 -> F-crop 256, 1.1375 A/px, recenter 3D, re-CTF, f16, 2 GPUs)"
+      },
+      "J898": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.9056,
+        "title": "Consensus NU Refine 1 (2.61M J897 ptcls, J892 c0 init, C1, scale_min=True, dyn_mask_start=1A)"
+      },
+      "J913": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics on Consensus NU Refine 1 (J898, mask_fsc_auto)"
+      },
+      "J914": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Post-NU1 Remove Duplicate Particles (50 A, alignments3D shifts, error)"
+      },
+      "J915": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Rebalance Orientations (pct=80, N=192, exclude by alignments3D/alpha)"
+      },
+      "J916": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Subset by Per-particle scale (alpha >= 0.80) on J915 rebalanced"
+      },
+      "J917": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Subset by Per-particle scale (alpha >= 0.85) on J915 rebalanced"
+      },
+      "J918": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Subset by Per-particle scale (alpha >= 0.90) on J915 rebalanced"
+      },
+      "J919": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1594,
+        "title": "Homo Reconstruct: J915 Rebalanced only (2.25M, no alpha cutoff)"
+      },
+      "J920": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics: J919 Rebalanced only (2.25M)"
+      },
+      "J921": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1457,
+        "title": "Homo Reconstruct: J916 Rebal + alpha >= 0.80 (2.06M)"
+      },
+      "J922": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1457,
+        "title": "Homo Reconstruct: J917 Rebal + alpha >= 0.85 (1.93M)"
+      },
+      "J923": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1252,
+        "title": "Homo Reconstruct: J918 Rebal + alpha >= 0.90 (1.77M)"
+      },
+      "J929": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics: J921 Rebal + alpha >= 0.80 (2.06M)"
+      },
+      "J930": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics: J922 Rebal + alpha >= 0.85 (1.93M)"
+      },
+      "J931": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics: J923 Rebal + alpha >= 0.90 (1.77M)"
+      },
+      "J932": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Rebalance Orientations 2 (pct=80, alpha) on J917 (alpha >= 0.85) to restore SCF*"
+      },
+      "J933": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1268,
+        "title": "Homo Reconstruct: J932 (Rebal + alpha>=0.85 + Rebal2, 1.79M)"
+      },
+      "J934": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics: J932 (Rebal + alpha>=0.85 + Rebal2, 1.79M)"
+      },
+      "J935": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.5777,
+        "title": "Consensus NU Refine 2 - Curated 1.79M (J932: dedup + rebal80 + alpha>=0.85 + rebal80)"
+      },
+      "J937": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics: Curated Consensus NU Refine 2 (J935, mask_fsc_auto)"
+      },
+      "J939": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.2386,
+        "title": "Global CTF Variant A (tilt+trefoil+anisomag)"
+      },
+      "J940": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2481,
+        "title": "Global CTF Variant B (tilt+trefoil+anisomag+tetrafoil+Cs)"
+      },
+      "J942": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.123,
+        "title": "Homo Reconstruct eval - Global CTF Variant A (J939)"
+      },
+      "J943": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1225,
+        "title": "Homo Reconstruct eval - Global CTF Variant B (J940)"
+      },
+      "J946": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1172,
+        "title": "Local CTF Refinement test on Variant B (J940)"
+      },
+      "J947": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1232,
+        "title": "Homo Reconstruct baseline - Pre-CTF J935 particles"
+      },
+      "J948": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1238,
+        "title": "Homo Reconstruct eval - Local CTF (J946 on Variant B)"
+      },
+      "J949": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.8559,
+        "title": "Consensus NU Refine 3 - Global CTF VarB (J940) + on-the-fly Tilt/Trefoil/Tetrafoil/Cs (no AnisoMag, no LocalCTF)"
+      },
+      "J971": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics - CTF-Refined Consensus NU Refine (J949)"
+      },
+      "J992": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split J822 exposures by exp_group_id (Session 0 vs 1)"
+      },
+      "J993": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split J949 particles by exp_group_id (Session 0 vs 1)"
+      },
+      "J994": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.8023,
+        "title": "RBMC Stage 1 (Session 0: 20210311, 50.74 e/A2) - Hyperparams + Empirical Dose Weights"
+      },
+      "J995": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.9723,
+        "title": "RBMC Stage 1 (Session 1: 20210312, 47.87 e/A2) - Hyperparams + Empirical Dose Weights"
+      },
+      "J1010": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1221,
+        "title": "RBMC Stage 1b (Session 0) - Fixed Empirical Dose Weights (0.2x h1=1.2855e-3)"
+      },
+      "J1011": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1419,
+        "title": "RBMC Stage 1b (Session 1) - Fixed Empirical Dose Weights (0.2x h1=1.2621e-3)"
+      },
+      "J1012": {
+        "category": "failed",
+        "status": "failed",
+        "gpuh": 1.2694,
+        "title": "RBMC Stage 2 (Session 0: 20210311) - Motion-Correct 320px unbinned (orig h1/h2/h3 + J1010 fixed DW)"
+      },
+      "J1013": {
+        "category": "failed",
+        "status": "failed",
+        "gpuh": 2.586,
+        "title": "RBMC Stage 2 (Session 1: 20210312) - Motion-Correct 320px unbinned (orig h1/h2/h3 + J1011 fixed DW)"
+      },
+      "J1019": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.461,
+        "title": "RBMC Stage 2 (Session 0: 20210311) - Motion-Correct 320px unbinned (orig h1/h2/h3 + J1010 fixed DW, low RAM cache)"
+      },
+      "J1024": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split Session 1 exposures (7,497) into 3 equal batches of 2,499 for OOM-safe 2-GPU RBMC"
+      },
+      "J1026": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.0456,
+        "title": "RBMC Stage 2 (Session 1 batch 0/3: 20210312) - 320px unbinned 2-GPU (orig h1/h2/h3 + J1011 fixed DW)"
+      },
+      "J1027": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.1328,
+        "title": "RBMC Stage 2 (Session 1 batch 1/3: 20210312) - 320px unbinned 2-GPU (orig h1/h2/h3 + J1011 fixed DW)"
+      },
+      "J1028": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.8892,
+        "title": "RBMC Stage 2 (Session 1 batch 2/3: 20210312) - 320px unbinned 2-GPU (orig h1/h2/h3 + J1011 fixed DW)"
+      },
+      "J1034": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.7587,
+        "title": "Post-RBMC Consensus NU Refine (1.788M unbinned 320px 0.91 A/px, J1019+J1026-J1028, on-the-fly Global CTF no AnisoMag/no LocalCTF)"
+      },
+      "J1035": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics - Post-RBMC Consensus NU-Refine J1034 (320px unbinned)"
+      },
+      "J1036": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import Smooth Receptor+Ligand Volume (from J1034, 0.91 A/px)"
+      },
+      "J1037": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Receptor TMD + Cortistatin-14 Soft Mask (thr=0.36, dil=3px, pad=18px)"
+      },
+      "J1038": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.31,
+        "title": "Receptor TMD + Cortistatin-14 Focused Local Refinement (J1034 + J1037 mask, prior 5deg/2.5A, search 10deg/5A, init 4.5A)"
+      },
+      "J1040": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0267,
+        "title": "Local Resolution Estimation on J1038 Receptor Local Refinement (FSC=0.143, J1037 mask)"
+      },
+      "J1041": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics on J1038 Receptor Local Refinement (J1038.mask_fsc_auto)"
+      },
+      "J1042": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import Raw Cortistatin-14 Focused Classification Mask (0.91 A/px)"
+      },
+      "J1043": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Cortistatin-14 Focused Classification Soft Mask (thr=0.5, dil=0px, pad=7px)"
+      },
+      "J1044": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.7584,
+        "title": "Cortistatin-14 Focused 3D Classification Run 1 (K=10, 3.5A, J1043 focus, seed=4242)"
+      },
+      "J1045": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 1.7914,
+        "title": "Cortistatin-14 Focused 3D Classification Run 2 (K=10, 3.2A, J1043 focus, seed=8888)"
+      },
+      "J1048": {
+        "category": "abandoned",
+        "status": "building",
+        "gpuh": 0.0,
+        "title": "Full-Res (320px) Heterogeneous Reconstruction of Run 1 Classes (J1044, 3.5A)"
+      },
+      "J1049": {
+        "category": "abandoned",
+        "status": "building",
+        "gpuh": 0.0,
+        "title": "Full-Res (320px) Heterogeneous Reconstruction of Run 2 Classes (J1045, 3.2A)"
+      },
+      "J1050": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.2592,
+        "title": "Full-Res (320px) Heterogeneous Reconstruction of Run 1 Classes (J1044, 3.5A)"
+      },
+      "J1051": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.2592,
+        "title": "Full-Res (320px) Heterogeneous Reconstruction of Run 2 Classes (J1045, 3.2A)"
+      },
+      "J1052": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0514,
+        "title": "State 1a: Circular/Cyclic Ordered Core (Run 1 C3+C8, 353k, J1038 mask)"
+      },
+      "J1053": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0612,
+        "title": "State 1b: Circular/Cyclic Ordered Broad (Run 1 C3+C8+C7, 532k, J1038 mask)"
+      },
+      "J1054": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.055,
+        "title": "State 2: Linear/Extended Ordered (Run 1 C4+C5, 364k, J1038 mask)"
+      },
+      "J1055": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0689,
+        "title": "State 3: Partly Ordered / Split-Anchor (Run 1 C0+C1+C6, 538k, J1038 mask)"
+      },
+      "J1056": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0588,
+        "title": "State 4: Poorly Ordered / Weak (Run 1 C2+C9, 353k, J1038 mask)"
+      },
+      "J1057": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.3322,
+        "title": "Gentle Local Refine Test \u2014 State 1a Circular Ordered (J1052, 353k, prior 3deg/1.5A, search 6deg/3A)"
+      },
+      "J1058": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.3414,
+        "title": "Gentle Local Refine Test \u2014 State 2 Linear Ordered (J1054, 364k, prior 3deg/1.5A, search 6deg/3A)"
+      },
+      "J1064": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import Optimized Receptor+Cortistatin-14 FSC Core Volume (0.91 A/px)"
+      },
+      "J1065": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Optimized Receptor + Cortistatin-14 FSC Mask (thr=0.5, dil=5px, pad=8px)"
+      },
+      "J1066": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0124,
+        "title": "Validation (FSC): J1034 Whole-Complex Consensus (J1034.mask_fsc_auto)"
+      },
+      "J1067": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0118,
+        "title": "Validation (FSC): J1038 Focused_Consensus (Optimized Rec+Lig Mask J1065)"
+      },
+      "J1069": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0114,
+        "title": "Validation (FSC): J1052 State1_Circular (Optimized Rec+Lig Mask J1065)"
+      },
+      "J1070": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0103,
+        "title": "Validation (FSC): J1054 State2_Linear (Optimized Rec+Lig Mask J1065)"
+      },
+      "J1071": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0117,
+        "title": "Validation (FSC): J1055 State3_PartlyOrdered (Optimized Rec+Lig Mask J1065)"
+      },
+      "J1072": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0114,
+        "title": "Validation (FSC): J1056 State4_Weak (Optimized Rec+Lig Mask J1065)"
+      },
+      "J1073": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0125,
+        "title": "Validation (FSC): J1038 Focused_Consensus (Ligand-Site Mask J1043)"
+      },
+      "J1074": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0115,
+        "title": "Validation (FSC): J1052 State1_Circular (Ligand-Site Mask J1043)"
+      },
+      "J1075": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0126,
+        "title": "Validation (FSC): J1054 State2_Linear (Ligand-Site Mask J1043)"
+      },
+      "J1076": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0124,
+        "title": "Validation (FSC): J1055 State3_PartlyOrdered (Ligand-Site Mask J1043)"
+      },
+      "J1077": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0128,
+        "title": "Validation (FSC): J1056 State4_Weak (Ligand-Site Mask J1043)"
+      },
+      "J1078": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0598,
+        "title": "Local Resolution (FSC=0.143): J1052 State1_Circular (Rec+Lig Mask J1065)"
+      },
+      "J1079": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0568,
+        "title": "Local Resolution (FSC=0.143): J1054 State2_Linear (Rec+Lig Mask J1065)"
+      },
+      "J1080": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0659,
+        "title": "Local Resolution (FSC=0.143): J1055 State3_PartlyOrdered (Rec+Lig Mask J1065)"
+      },
+      "J1081": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0582,
+        "title": "Local Resolution (FSC=0.143): J1056 State4_Weak (Rec+Lig Mask J1065)"
+      },
+      "J1082": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Manual Sharpen J1034 Whole-Complex Consensus (B=-60 A^2)"
+      },
+      "J1083": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Manual Sharpen J1038 Focused Consensus MRGPRX2+CST14 (B=-50 A^2)"
+      },
+      "J1084": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Manual Sharpen J1052 State 1 Circular Ordered (B=-50 A^2)"
+      },
+      "J1085": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Manual Sharpen J1054 State 2 Linear Ordered (B=-50 A^2)"
+      },
+      "J1086": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Manual Sharpen J1055 State 3 Partly Ordered (B=-50 A^2)"
+      },
+      "J1087": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Manual Sharpen J1056 State 4 Poorly Ordered (B=-50 A^2)"
+      },
+      "J1088": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Supplementary EMReady Companion: State 1 Circular Ordered (J1052, verify vs J1084)"
+      },
+      "J1089": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Supplementary EMReady Companion: State 2 Linear Ordered (J1054, verify vs J1085)"
+      }
+    }
+  },
+  "arm3": {
+    "jobs": {
+      "productive": 62,
+      "informative": 23,
+      "failed": 2
+    },
+    "gpuh": {
+      "productive": 44.78,
+      "informative": 6.65,
+      "failed": 4.01
+    },
+    "low_confidence": 0,
+    "per_job": {
+      "J749": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Manually Curate Exposures (J5 + J6)"
+      },
+      "J757": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.4876,
+        "title": "Micrograph Denoiser (train on J749 curated exposures)"
+      },
+      "J775": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.1204,
+        "title": "Micrograph Junk Detector (segment J757 denoised exposures)"
+      },
+      "J808": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Random 200-micrograph subset from J775"
+      },
+      "J809": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0112,
+        "title": "Blob Picker (100-130 A circular, denoised, 200-mic subset J808.split_0)"
+      },
+      "J812": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0114,
+        "title": "Micrograph Junk Detector (reject J809 blob picks: 30 A ice, 50 A C/Au)"
+      },
+      "J813": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Inspect Blob Picks (J812 denoised 200-mic subset, CTF-calibrated)"
+      },
+      "J814": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0428,
+        "title": "Extract Blob Picks (200-mic subset, 256->64 px, f16, 2 GPUs)"
+      },
+      "J815": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2151,
+        "title": "2D Classification (200-mic blob picks J814, K=100, 12A, init=1, mask 160/180A, zp=1, 2 GPUs)"
+      },
+      "J818": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Select 2D Classes (J815 blob picks: 24 intact views incl. 5 top/tilted)"
+      },
+      "J819": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.3787,
+        "title": "Template Picker (24 J818 templates, 170 A, denoised J775, use_ctf=false)"
+      },
+      "J820": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0471,
+        "title": "Ab-Initio Reconstruction (1 class good intact complex from J818 selected)"
+      },
+      "J821": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2883,
+        "title": "Ab-Initio Reconstruction (5 class junk decoys from J818 excluded)"
+      },
+      "J828": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.3407,
+        "title": "Micrograph Junk Detector (reject J819 template picks: 30 A ice, 50 A C/Au)"
+      },
+      "J841": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Inspect Template Picks (J828 full 11,537 mics, CTF-calibrated: NCC>0.20, Pw 30-115)"
+      },
+      "J854": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.1483,
+        "title": "Extract Full-Dataset Template Picks (11,537 mics, 256->64 px, f16, 2 GPUs)"
+      },
+      "J856": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 7.0659,
+        "title": "Hetero Refine Round 1 (10.54M 64px particles, 1 good + 5 decoys, N=64)"
+      },
+      "J883": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Random 40,000-particle subset of J856.particles_class_0 (both exp groups)"
+      },
+      "J884": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.2246,
+        "title": "Ab-Initio Reconstruction Round 2 (5 classes from random 40k of J856 class 0)"
+      },
+      "J885": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 3.0795,
+        "title": "Hetero Refine Round 2 (5.16M J856 c0 particles, 5 J884 volumes, N=64)"
+      },
+      "J895": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.0158,
+        "title": "Hetero Refine Round 3 (3.58M J885 c0 particles, 5 J884 volumes, N=64)"
+      },
+      "J901": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.7754,
+        "title": "Hetero Refine Round 4 (3.21M J895 c0 particles, 5 J884 volumes, N=64)"
+      },
+      "J938": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Remove Duplicate Particles (J901 c0, 50 A, alignments3D)"
+      },
+      "J941": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.4972,
+        "title": "Re-extract Cleaned Particles (J938, 320->256 px, 1.1375 A/px, f16, 3D recenter, 2 GPUs)"
+      },
+      "J953": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.0526,
+        "title": "Consensus NU-Refine 1 (J941 3.02M 256px, scale_min=on, dyn_mask_start=1A, C1)"
+      },
+      "J972": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Flip hand J953 consensus map (left -> right-handed)"
+      },
+      "J973": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics 1 (J953 consensus NU-refine, mask_fsc_auto)"
+      },
+      "J991": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Rebalance Orientations (J953 3.01M, pct=80, N_bins=192, by=alignments3D/alpha)"
+      },
+      "J1005": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Subset Particles by Scale (J991 rebalanced, alpha > 0.88)"
+      },
+      "J1006": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.6146,
+        "title": "Consensus NU-Refine 2 (J1005 1.93M curated, RH ref J972, scale_min=on, dyn_mask_start=1A, C1)"
+      },
+      "J1007": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Orientation Diagnostics 2 (J1006 curated 1.93M RH NU-refine, mask_fsc_auto)"
+      },
+      "J1008": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.2747,
+        "title": "Global CTF Variant A: Tilt + Trefoil + AnisoMag (J1006 1.93M, 2 exp groups, mask_fsc_auto)"
+      },
+      "J1009": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.285,
+        "title": "Global CTF Variant B: Full Tilt + Trefoil + AnisoMag + Tetrafoil + Cs (J1006 1.93M, 2 exp groups, mask_fsc_auto)"
+      },
+      "J1014": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1347,
+        "title": "Homo Reconstruct: Global CTF Variant A (J1008: tilt+trefoil+anisomag, 1.93M, C1)"
+      },
+      "J1015": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1343,
+        "title": "Homo Reconstruct: Global CTF Variant B (J1009: tilt+trefoil+anisomag+tetrafoil+Cs, 1.93M, C1)"
+      },
+      "J1016": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.4075,
+        "title": "Consensus NU-Refine 3 (J1009 1.93M GlobalCTF-B, ref J1015, scale_min=on, dyn_mask=1A, per-grp CTF+tetra+Cs, anisomag=off)"
+      },
+      "J1017": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1656,
+        "title": "Local CTF Refinement (J1009 Variant B 1.93M particles, J1015 volume + mask_fsc_auto)"
+      },
+      "J1018": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.1371,
+        "title": "Homo Reconstruct: Local CTF Test (J1017 <- J1009+J1015, 1.93M, C1)"
+      },
+      "J1020": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split J854 Exposures by exp_group_id (G0=20210311, G1=20210312)"
+      },
+      "J1021": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Split J1016 Particles by exp_group_id (G0=20210311, G1=20210312)"
+      },
+      "J1022": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 1.5305,
+        "title": "RBMC Stage 1: Group 0 (20210311, 50.74 e/A2) - Hyperparam + DoseWeight"
+      },
+      "J1023": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 1.9712,
+        "title": "RBMC Stage 1: Group 1 (20210312, 47.87 e/A2) - Hyperparam + DoseWeight"
+      },
+      "J1025": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1094,
+        "title": "RBMC Stage 2: Group 0 (20210311) - Empirical Dose Weights (h1/5 = 1.2855e-03)"
+      },
+      "J1029": {
+        "category": "failed",
+        "status": "failed",
+        "gpuh": 0.6062,
+        "title": "RBMC Stage 3: Group 0 (20210311, 50.74 e/A2) - Polish 320px unbinned f16 (J1022 hyparam + J1025 clean DW)"
+      },
+      "J1030": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.141,
+        "title": "RBMC Stage 2: Group 1 (20210312) - Empirical Dose Weights (h1/5 = 3.6320e-03)"
+      },
+      "J1031": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.1533,
+        "title": "RBMC Stage 2b: Group 1 (20210312) - Empirical Dose Weights (h1/10 = 1.8160e-03)"
+      },
+      "J1032": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 3.5285,
+        "title": "RBMC Stage 3: Group 0 (20210311, 50.74 e/A2) - Polish 320px unbinned f16 (2 GPUs, J1022 hyparam + J1025 clean DW)"
+      },
+      "J1033": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 6.6187,
+        "title": "RBMC Stage 3: Group 1 (20210312, 47.87 e/A2) - Polish 320px unbinned f16 (2 GPUs, J1023 hyparam + J1031 clean DW)"
+      },
+      "J1039": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.0153,
+        "title": "Consensus NU-Refine 4 (RBMC 1.93M unbinned 320px 0.91A/px, J1032+J1033, ref J1016, scale_min=on, dyn_mask=1A, per-grp CTF+tetra+Cs, anisomag=off)"
+      },
+      "J1046": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import MRGPRX2 receptor+pocket Local Refinement mask"
+      },
+      "J1047": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 2.0097,
+        "title": "Local Refinement 1: MRGPRX2 TMD + pocket (J1039 1.93M, mask J1046, prior=on, recenter=on, r=10deg, s=5A, lp=4.5A)"
+      },
+      "J1059": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import Cortistatin-14 binding-site focus mask (class_3D)"
+      },
+      "J1060": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Import MRGPRX2 TMD + Cortistatin-14 FSC validation mask"
+      },
+      "J1061": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0042,
+        "title": "Validation (FSC): J1047 local refine with receptor+ligand-only mask (J1060)"
+      },
+      "J1062": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 1.8226,
+        "title": "Focused 3D Classification: Cortistatin-14 binding site (J1047 1.93M, K=10, 3.5A, bs=20k, lr=1.0, sim=0.0)"
+      },
+      "J1063": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0084,
+        "title": "Validation (FSC, noise-sub): J1047 local refine with receptor+ligand-only mask (J1060)"
+      },
+      "J1068": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0278,
+        "title": "Local Resolution Estimation: J1047 MRGPRX2 TMD + Cortistatin-14 (FSC 0.143, mask J1060)"
+      },
+      "J1090": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0369,
+        "title": "Homo Reconstruct: J1062 Class 0 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1091": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0366,
+        "title": "Homo Reconstruct: J1062 Class 1 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1092": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0394,
+        "title": "Homo Reconstruct: J1062 Class 2 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1093": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0384,
+        "title": "Homo Reconstruct: J1062 Class 3 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1094": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0374,
+        "title": "Homo Reconstruct: J1062 Class 4 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1095": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0383,
+        "title": "Homo Reconstruct: J1062 Class 5 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1096": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0382,
+        "title": "Homo Reconstruct: J1062 Class 6 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1097": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0347,
+        "title": "Homo Reconstruct: J1062 Class 7 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1098": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0373,
+        "title": "Homo Reconstruct: J1062 Class 8 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1099": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0353,
+        "title": "Homo Reconstruct: J1062 Class 9 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1100": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 1.7634,
+        "title": "Focused 3D Classification #2 (Regularized): Cortistatin-14 site (J1047 1.93M, PCA init, K=6, 4.5A, sim=0.3, lr=0.4, bs=20k)"
+      },
+      "J1101": {
+        "category": "failed",
+        "status": "killed",
+        "gpuh": 3.407,
+        "title": "3D Variability Analysis: Cortistatin-14 binding site (J1047 1.93M, mask J1059, K=3, 4.5A)"
+      },
+      "J1102": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0468,
+        "title": "Homo Reconstruct: J1100 Reg Class 0 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1103": {
+        "category": "informative",
+        "status": "completed",
+        "gpuh": 0.0486,
+        "title": "Homo Reconstruct: J1100 Reg Class 1 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1104": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0494,
+        "title": "Homo Reconstruct: J1100 Reg Class 2 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1105": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0457,
+        "title": "Homo Reconstruct: J1100 Reg Class 3 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1106": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0452,
+        "title": "Homo Reconstruct: J1100 Reg Class 4 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1107": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0493,
+        "title": "Homo Reconstruct: J1100 Reg Class 5 (unbinned 320^3, 0.91A/px, mask=J1060, C1)"
+      },
+      "J1108": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0079,
+        "title": "Validation (FSC, noise-sub): State 1 Circular Ordered (J1105 C3, mask J1060)"
+      },
+      "J1109": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0079,
+        "title": "Validation (FSC, noise-sub): State 2 Extended Linear Ordered (J1104 C2, mask J1060)"
+      },
+      "J1110": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0079,
+        "title": "Validation (FSC, noise-sub): State 3 Compact Right-Wall Hook (J1107 C5, mask J1060)"
+      },
+      "J1111": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0079,
+        "title": "Validation (FSC, noise-sub): State 4 Poorly Ordered Control (J1106 C4, mask J1060)"
+      },
+      "J1112": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0271,
+        "title": "Local Resolution: State 1 Circular/Cyclic Ordered (J1105 C3, 311k ptcls, FSC 0.143, mask J1060)"
+      },
+      "J1113": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0275,
+        "title": "Local Resolution: State 2 Extended Linear Ordered (J1104 C2, 335k ptcls, FSC 0.143, mask J1060)"
+      },
+      "J1114": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0276,
+        "title": "Local Resolution: State 3 Compact Right-Wall Hook (J1107 C5, 327k ptcls, FSC 0.143, mask J1060)"
+      },
+      "J1115": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen (Manual B=-60): Consensus MRGPRX2+CST14 Local Ref (J1047, mask J1060)"
+      },
+      "J1116": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen (Manual B=-55): State 1 Cyclic Ordered (J1105, mask J1060)"
+      },
+      "J1117": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen (Manual B=-55): State 2 Extended Linear Ordered (J1104, mask J1060)"
+      },
+      "J1118": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen (Manual B=-55): State 3 Compact Right-Wall Hook (J1107, mask J1060)"
+      },
+      "J1119": {
+        "category": "productive",
+        "status": "completed",
+        "gpuh": 0.0,
+        "title": "Sharpen (Manual B=-55): State 4 Poorly Ordered Control (J1106, mask J1060)"
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+ "ch_arm2_rep1__model1_cyclic_J1734_complex": {
+  "run": "ch_arm2_rep1",
+  "map_key": "ch_arm2_rep1_J1734",
+  "q_overall": 0.7702,
+  "q_chain": {
+   "A": 0.5607,
+   "R": 0.7992
+  },
+  "q_chain_bb": {
+   "A": 0.5489,
+   "R": 0.8036
+  },
+  "pep_chain": "A",
+  "pep_q_mean": 0.5607
+ },
+ "ch_arm2_rep1__model1b_pure_cyclic_J1738_complex": {
+  "run": "ch_arm2_rep1",
+  "map_key": "ch_arm2_rep1_J1738",
+  "q_overall": 0.7695,
+  "q_chain": {
+   "A": 0.5918,
+   "R": 0.7941
+  },
+  "q_chain_bb": {
+   "A": 0.5797,
+   "R": 0.7993
+  },
+  "pep_chain": "A",
+  "pep_q_mean": 0.5918
+ },
+ "ch_arm2_rep1__model2_linear_J1735_complex": {
+  "run": "ch_arm2_rep1",
+  "map_key": "ch_arm2_rep1_J1735",
+  "q_overall": 0.7783,
+  "q_chain": {
+   "A": 0.6273,
+   "R": 0.7992
+  },
+  "q_chain_bb": {
+   "A": 0.6336,
+   "R": 0.8029
+  },
+  "pep_chain": "A",
+  "pep_q_mean": 0.6273
+ },
+ "ch_arm2_rep1__model3_partly_J1736_complex": {
+  "run": "ch_arm2_rep1",
+  "map_key": "ch_arm2_rep1_J1736",
+  "q_overall": 0.7842,
+  "q_chain": {
+   "A": 0.6368,
+   "R": 0.7981
+  },
+  "q_chain_bb": {
+   "A": 0.5667,
+   "R": 0.8018
+  },
+  "pep_chain": "A",
+  "pep_q_mean": 0.6368
+ }
+}

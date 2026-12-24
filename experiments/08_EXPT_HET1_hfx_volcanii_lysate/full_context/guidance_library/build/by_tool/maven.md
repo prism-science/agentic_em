@@ -1,0 +1,4 @@
+# MAVEn
+
+- MAVEn (paired with cryoDRGN latent embeddings) quantifies fractional structural occupancy within user-defined 3D masks (built from docked atomic models via ChimeraX `molmap` and `relion_mask_create`) across hundreds to hundreds of thousands of cryoDRGN-generated maps, with binarization via SIREn or inspected thresholds. MAVEn operates in two modes: "on-the-fly" (generating a box-64 volume for every individual particle to gate particles directly by occupancy) and "k-means" (generating 200-1,000 box-128 volumes at k-means centroids for clustering, heatmaps, and dependency graphs).
+- Voxel PCA (vPCA) in MAVEn runs principal component analysis on voxels inside a targeted 3D mask across sampled cryoDRGN volumes (for example, masking 16S rRNA helices h6/h10/h17 to capture 30S body rotation relative to 50S, or masking P-site tRNA to separate open vs closed 30S initiation states), enabling quantitative particle partitioning along bimodal PC distributions.

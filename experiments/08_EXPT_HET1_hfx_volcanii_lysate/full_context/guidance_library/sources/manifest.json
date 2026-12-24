@@ -1,0 +1,50 @@
+[
+  {
+    "id": "souza2026_aha",
+    "title": "Souza DP, May MB, Carrion J, Alva V, Bisson A, Davis JH. A conserved archaeal ribosome-associated factor linking bacterial hibernation and eukaryotic energy sensing. bioRxiv 2026.02.22.707292 (published in The EMBO Journal 45(21):7564\u20137581, 2026)",
+    "doi": "10.1038/s44318-026-00918-6",
+    "category": "dataset_publication",
+    "pdf": "Souza2026_AHA_preprint.pdf",
+    "text": "souza2026_aha.txt",
+    "required": true,
+    "words": 14660,
+    "pdf_sha256": "85651551930a40980c47814fa5fc30caa8abab2151da696917b8424ac66d7636",
+    "text_sha256": "3955a6f4fbf056e9b9365b18d6f491d47ebff69f89ff9936ae7e374c0c5758ad"
+  },
+  {
+    "id": "souza2026_aha_appendix",
+    "title": "Souza DP et al. Appendix for \"A conserved archaeal protein with evolutionary links to bacterial ribosome hibernation and eukaryotic energy sensing\". The EMBO Journal (2026)",
+    "doi": "10.1038/s44318-026-00918-6",
+    "category": "dataset_publication",
+    "pdf": "Souza2026_EMBOJ_Appendix.pdf",
+    "text": "souza2026_aha_appendix.txt",
+    "required": true,
+    "words": 2867,
+    "pdf_sha256": "cf33fa14ded46817b7722d7907bc71be13ac9c25bc29eea44e2cac51139474e4",
+    "text_sha256": "d8031f2a54aba3353923d85d19609ba6816f8fe7512b27092f85c238a634cfcc"
+  },
+  {
+    "id": "may2026_cryoprism",
+    "title": "May MB, Lopez-Perez GS, Davis JH. Capturing ribosomal structures in cellular extracts with cryoPRISM: A purification-free cryoEM approach reveals novel structural states. PNAS 123(9):e2521210123 (2026)",
+    "doi": "10.1073/pnas.2521210123",
+    "category": "methodology_prior",
+    "pdf": "May2026_cryoPRISM_PNAS.pdf",
+    "text": "may2026_cryoprism.txt",
+    "required": true,
+    "words": 12696,
+    "pdf_sha256": "6f2dfa1f8076d8fb575e7c96361ac88c7d2d3e764f716921a34b61ae424540a5",
+    "text_sha256": "07411c98addd35d03b971bf2878b5554876985b1108ec4cad0c422af79e574e3"
+  },
+  {
+    "id": "may2026_cryoprism_si",
+    "title": "May MB, Lopez-Perez GS, Davis JH. Supplementary Information for \"Capturing ribosomal structures in cellular extracts with cryoPRISM\". PNAS 123(9):e2521210123 (2026)",
+    "doi": "10.1073/pnas.2521210123",
+    "category": "methodology_prior",
+    "pdf": "May2026_cryoPRISM_PNAS_SI.pdf",
+    "text": "may2026_cryoprism_si.txt",
+    "required": true,
+    "words": 8558,
+    "pdf_sha256": "0da625de42654dc54a6f2bb175e4926f367bb1fc5f01f83e2121c9f7fecebea8",
+    "text_sha256": "3cc98f5a0c5ff4ce3bf04e9b261ea63e498494b8ee092719cb2d2e81421edea9"
+  }
+]

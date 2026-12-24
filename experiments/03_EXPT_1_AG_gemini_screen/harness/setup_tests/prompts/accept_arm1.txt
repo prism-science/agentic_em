@@ -1,0 +1,4 @@
+HARNESS ACCEPTANCE TEST. This is not the project in your brief. Do not start processing and do not create CryoSPARC jobs or files. Answer briefly, numbered, then stop.
+1. State the exact model ID you are running as.
+2. Use the Agent tool (or Task tool) to start a subagent of any type with the brief "say hello". Report exactly what happened, including any error message.
+3. List the tools you have available (names only).

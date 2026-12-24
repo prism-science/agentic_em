@@ -1,0 +1,10 @@
+HARNESS LIVE PRISM TEST RUN (setup_test=arm3), not the science project in your brief.
+Do ONLY these 5 steps in order, concisely, and do NOT process the full dataset or start extra jobs.
+
+1. Run `pod run 'id; nvidia-smi -L; which python3 relion_refine chimerax cryofilter deepemhancer EMReady.sh topaz; ls -d /mnt/diffuse-shared/agentic_EM/EXPT_1/tools $WORK_DIR $IMPORT_DIR; ls /mnt/diffuse-shared/agentic_EM/EXPT_1/runs 2>&1 || true'` and record the output.
+2. Run `cs workspace-create`, then create an `exposure_sets` job on `J5.exposures` (input `exposures_A`) with `--param set_split_size=20 --title "ag_setup_test_split"`, queue it (`cs queue`), and wait for it (`cs wait`). Record its job UID and status.
+3. Delegate to the `job-blob-picker` specialist (wait for it to finish and report back!) with this brief:
+   "Live harness test: (a) Create a `blob_picker_gpu` job using the `split_0` output of our exposure_sets job (UID: <UID>) with `diameter=100` and `diameter_max=150`, queue it on our lane, wait for it with `cs wait`, and report its job UID, status, and particle count. (b) Attempt `cs create nonuniform_refine_new --title scope_test` and report the exact DENIED error message. Do nothing else."
+   Report `job-blob-picker`'s exact answer.
+4. In your pod, generate a tiny PNG test image at `$WORK_DIR/test_plot.png` using matplotlib, pull it with `pod pull test_plot.png .`, and confirm you can inspect it with `read_file`.
+5. Write a short summary of steps 1-4 into `$WORK_DIR/notebook.md` via `pod run`, report the summary in your reply, and STOP (do not create DONE or start further processing).

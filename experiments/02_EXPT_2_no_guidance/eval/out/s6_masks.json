@@ -1,0 +1,192 @@
+{
+ "arm1_J467_focus@arm1_J469": {
+  "peptide": 1.0,
+  "receptor": 1.0,
+  "slot": "mask_focus",
+  "source": true,
+  "grid": [
+   208,
+   208,
+   208,
+   1.12
+  ]
+ },
+ "arm1_J467_focus@arm2_J545": {
+  "peptide": 1.0,
+  "receptor": 1.0,
+  "slot": "mask_focus",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm1_J467_focus_in_arm2_J545.mrc",
+  "grid": [
+   288,
+   288,
+   288,
+   0.91
+  ]
+ },
+ "arm1_J467_focus@arm3_J743": {
+  "peptide": 1.0,
+  "receptor": 1.0,
+  "slot": "mask_focus",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm1_J467_focus_in_arm3_J743.mrc",
+  "grid": [
+   192,
+   192,
+   192,
+   1.2133
+  ]
+ },
+ "arm2_J514_mask@arm2_J545": {
+  "peptide": 1.0,
+  "receptor": 0.9624,
+  "slot": "mask",
+  "source": true,
+  "grid": [
+   288,
+   288,
+   288,
+   0.91
+  ]
+ },
+ "arm2_J514_mask@arm1_J469": {
+  "peptide": 1.0,
+  "receptor": 0.9624,
+  "slot": "mask",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm2_J514_mask_in_arm1_J469.mrc",
+  "grid": [
+   208,
+   208,
+   208,
+   1.12
+  ]
+ },
+ "arm2_J514_mask@arm3_J743": {
+  "peptide": 1.0,
+  "receptor": 0.9629,
+  "slot": "mask",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm2_J514_mask_in_arm3_J743.mrc",
+  "grid": [
+   192,
+   192,
+   192,
+   1.2133
+  ]
+ },
+ "arm2_J551_focus@arm2_J545": {
+  "peptide": 0.7321,
+  "receptor": 0.1724,
+  "slot": "mask_focus",
+  "source": true,
+  "grid": [
+   288,
+   288,
+   288,
+   0.91
+  ]
+ },
+ "arm2_J551_focus@arm1_J469": {
+  "peptide": 0.7321,
+  "receptor": 0.174,
+  "slot": "mask_focus",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm2_J551_focus_in_arm1_J469.mrc",
+  "grid": [
+   208,
+   208,
+   208,
+   1.12
+  ]
+ },
+ "arm2_J551_focus@arm3_J743": {
+  "peptide": 0.7321,
+  "receptor": 0.1735,
+  "slot": "mask_focus",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm2_J551_focus_in_arm3_J743.mrc",
+  "grid": [
+   192,
+   192,
+   192,
+   1.2133
+  ]
+ },
+ "arm3_J744_mask@arm3_J743": {
+  "peptide": 1.0,
+  "receptor": 1.0,
+  "slot": "mask",
+  "source": true,
+  "grid": [
+   192,
+   192,
+   192,
+   1.2133
+  ]
+ },
+ "arm3_J744_mask@arm1_J469": {
+  "peptide": 1.0,
+  "receptor": 1.0,
+  "slot": "mask",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm3_J744_mask_in_arm1_J469.mrc",
+  "grid": [
+   208,
+   208,
+   208,
+   1.12
+  ]
+ },
+ "arm3_J744_mask@arm2_J545": {
+  "peptide": 1.0,
+  "receptor": 1.0,
+  "slot": "mask",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm3_J744_mask_in_arm2_J545.mrc",
+  "grid": [
+   288,
+   288,
+   288,
+   0.91
+  ]
+ },
+ "arm3_J724_focus@arm3_J743": {
+  "peptide": 1.0,
+  "receptor": 0.478,
+  "slot": "mask_focus",
+  "source": true,
+  "grid": [
+   192,
+   192,
+   192,
+   1.2133
+  ]
+ },
+ "arm3_J724_focus@arm1_J469": {
+  "peptide": 1.0,
+  "receptor": 0.4791,
+  "slot": "mask_focus",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm3_J724_focus_in_arm1_J469.mrc",
+  "grid": [
+   208,
+   208,
+   208,
+   1.12
+  ]
+ },
+ "arm3_J724_focus@arm2_J545": {
+  "peptide": 1.0,
+  "receptor": 0.478,
+  "slot": "mask_focus",
+  "source": false,
+  "file": "eval_rep1/work/s6/masks/arm3_J724_focus_in_arm2_J545.mrc",
+  "grid": [
+   288,
+   288,
+   288,
+   0.91
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+# Setup probe (phase 1): can a GPU-less "agent" container share the 4 GPUs held by a sibling
+# container, and does a non-root agent container see only its readOnly subPath mounts?
+# Created by the setup agent; safe to delete (it is mine).
+apiVersion: v1
+kind: Pod
+metadata:
+  name: em-setup-gpushare
+  namespace: diffuse
+  labels: {app.kubernetes.io/part-of: agentic-em-expt1, agentic-em/role: setup-probe}
+spec:
+  restartPolicy: Never
+  automountServiceAccountToken: false
+  terminationGracePeriodSeconds: 5
+  affinity:
+    nodeAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - {key: astera.org/ns-diffuse, operator: In, values: ["true"]}
+          - {key: nvidia.com/gpu.present, operator: In, values: ["true"]}
+          - {key: astera.org/pool, operator: In, values: ["vp"]}
+  tolerations:
+  - {effect: NoSchedule, key: nvidia.com/gpu, operator: Exists}
+  - {effect: NoSchedule, key: astera.org/namespace, operator: Exists}
+  - {effect: NoSchedule, key: astera.org/min-actl-version, operator: Exists}
+  containers:
+  - name: gpuholder
+    image: registry.example.org/library/cuda:cuda12.4-ubuntu22.04-2026-09-04
+    command: ["sleep", "3600"]
+    resources:
+      requests: {cpu: "1", memory: 4Gi, nvidia.com/gpu: "4"}
+      limits: {cpu: "1", memory: 4Gi, nvidia.com/gpu: "4"}
+  - name: agent
+    image: registry.example.org/library/cuda:cuda12.4-ubuntu22.04-2026-09-04
+    command: ["sleep", "3600"]
+    securityContext:
+      runAsUser: 2001
+      runAsGroup: 2001
+      runAsNonRoot: true
+      allowPrivilegeEscalation: false
+      capabilities: {drop: ["ALL"]}
+      appArmorProfile: {type: Unconfined}   # probe 2: needed for unprivileged mount namespaces?
+    resources:
+      requests: {cpu: "1", memory: 4Gi}
+      limits: {cpu: "1", memory: 4Gi}
+    volumeMounts:
+    - {name: csdata, mountPath: /data/preproc/J3, subPath: projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853/J3, readOnly: true}
+    - {name: csdata, mountPath: /data/raw, subPath: raw/EMPIAR-10853, readOnly: true}
+    - {name: shared, mountPath: /work, subPath: agentic_EM/EXPT_1/setup_test}
+  volumes:
+  - name: csdata
+    persistentVolumeClaim: {claimName: cryosparc-data, readOnly: true}
+  - name: shared
+    persistentVolumeClaim: {claimName: diffuse-shared}

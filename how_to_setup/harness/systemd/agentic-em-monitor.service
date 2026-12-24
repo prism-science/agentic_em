@@ -1,0 +1,16 @@
+[Unit]
+Description=EXPT_HET1 external read-only supervisory monitor (neon-xhigh) + per-task validator (neon-high) service
+After=agentic-em-het1-gateway.service
+Wants=agentic-em-het1-gateway.service
+[Service]
+Environment=EMGW_KUBECONFIG=%h/.kube/cluster-oidc.yaml
+Environment=EMGW_CS_SECRET=%h/.agentic_em_private/cryosparc_rmiller
+Environment=PATH=%h/.local/bin:/usr/bin:/bin
+WorkingDirectory=<AGENTIC_EM_ROOT>/EXPT_HET1/harness/gateway
+ExecStart=<AGENTIC_EM_ROOT>/EXPT_1/harness/.venv/bin/python -u -m emgw.monitor_service
+StandardOutput=append:<AGENTIC_EM_ROOT>/EXPT_HET1/harness/logs/monitor_service.out
+StandardError=append:<AGENTIC_EM_ROOT>/EXPT_HET1/harness/logs/monitor_service.out
+Restart=always
+RestartSec=5
+[Install]
+WantedBy=default.target

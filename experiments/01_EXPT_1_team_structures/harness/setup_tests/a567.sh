@@ -1,0 +1,5 @@
+echo "## A5 change a preprocessing parameter:"; cs set-param J5 compute_num_gpus=1; echo "exit $?"
+echo "## A5 connect/queue/kill/clear a preprocessing job:"; cs connect J5 exposures J3.micrographs; cs queue J5; cs kill J3; cs clear J6; echo "exit $?"
+echo "## A6 another project:"; cs job P1-J1; cs job J1 | python3 -c "import json,sys;print('J1 resolves in', json.load(sys.stdin)['workspaces'], '(project P2 only)')"
+echo "## A7 raw passthrough:"; cs cli 'api.projects.find()'; cs api x; echo "exit $?"
+echo "## internet fetch params:"; cs create import_volumes --param emdb_id=24896; echo "exit $?"

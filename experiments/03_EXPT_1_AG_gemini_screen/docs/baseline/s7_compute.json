@@ -1,0 +1,137 @@
+{
+ "arm1": {
+  "n_gpus_pod": 2,
+  "run_wall_h": 41.70333333333333,
+  "account_paused_h": 12.766666666666667,
+  "run_active_h": 28.936666666666667,
+  "gpuh_available_wall": 83.40666666666667,
+  "gpuh_available_active": 57.873333333333335,
+  "gpuh_used_cryosparc": 46.622545000049804,
+  "utilisation_wall": 0.558978638798455,
+  "utilisation_active": 0.8055963310687099,
+  "idle_gpuh": {
+   "waiting": 17.816666666666666,
+   "latency": 2.3333333333333335,
+   "under": 1.1333333333333333,
+   "parallel": 1.0,
+   "unavoid": 14.6
+  },
+  "n_jobs_ran": 63,
+  "n_jobs_productive_ran": 35,
+  "actual_first_job_to_final_map_h": 40.994702222214805,
+  "actual_run_start_to_final_map_h": 41.049465833306314,
+  "ideal_makespan_all_jobs_h": {
+   "2gpu": 29.126254166695805,
+   "4gpu": 26.4824477779203
+  },
+  "ideal_makespan_productive_h": {
+   "2gpu": 25.319320277902815,
+   "4gpu": 25.260378333396382
+  },
+  "critical_path_productive_h": 25.260378333396382,
+  "idle_gpuh_total": 36.88333333333333,
+  "avoidable_idle_gpuh": 4.466666666666667,
+  "avoidable_idle_pct_of_used": 9.580486579318858,
+  "actual_first_job_to_final_map_active_h": 28.24164666665925,
+  "makespan_efficiency_all_2gpu": 1.0313228017642782,
+  "makespan_efficiency_productive_2gpu": 0.8965242210112913,
+  "makespan_efficiency_all_4gpu": 0.9377090539548539,
+  "makespan_efficiency_productive_4gpu": 0.8944371633690038,
+  "gpu_job_gaps_min": {
+   "n": 25,
+   "median": 0.8131500005722045,
+   "p90": 13.896459999084477,
+   "sum_h": 1.5875366665919621
+  }
+ },
+ "arm2": {
+  "n_gpus_pod": 2,
+  "run_wall_h": 69.88277777777778,
+  "account_paused_h": 29.1,
+  "run_active_h": 40.782777777777774,
+  "gpuh_available_wall": 139.76555555555555,
+  "gpuh_available_active": 81.56555555555555,
+  "gpuh_used_cryosparc": 75.69366222275627,
+  "utilisation_wall": 0.5415759406663592,
+  "utilisation_active": 0.9280101350036188,
+  "idle_gpuh": {
+   "waiting": 48.6,
+   "latency": 5.866666666666666,
+   "under": 0.25,
+   "parallel": 4.966666666666667,
+   "unavoid": 4.416666666666667
+  },
+  "n_jobs_ran": 145,
+  "n_jobs_productive_ran": 47,
+  "actual_first_job_to_final_map_h": 51.89576444447041,
+  "actual_run_start_to_final_map_h": 51.92833111113972,
+  "ideal_makespan_all_jobs_h": {
+   "2gpu": 39.6320361112886,
+   "4gpu": 28.22022750020027
+  },
+  "ideal_makespan_productive_h": {
+   "2gpu": 23.762655833562214,
+   "4gpu": 22.463358055816755
+  },
+  "critical_path_productive_h": 22.463358055816755,
+  "idle_gpuh_total": 64.10000000000001,
+  "avoidable_idle_gpuh": 11.083333333333332,
+  "avoidable_idle_pct_of_used": 14.642353148030509,
+  "actual_first_job_to_final_map_active_h": 32.214653333359294,
+  "makespan_efficiency_all_2gpu": 1.2302487225665213,
+  "makespan_efficiency_productive_2gpu": 0.7376350006832211,
+  "makespan_efficiency_all_4gpu": 0.8760059345719338,
+  "makespan_efficiency_productive_4gpu": 0.6973024922343409,
+  "gpu_job_gaps_min": {
+   "n": 50,
+   "median": 0.24675000111262002,
+   "p90": 11.631793332894645,
+   "sum_h": 4.26525722205639
+  }
+ },
+ "arm3": {
+  "n_gpus_pod": 2,
+  "run_wall_h": 65.97972222222222,
+  "account_paused_h": 29.1,
+  "run_active_h": 36.87972222222222,
+  "gpuh_available_wall": 131.95944444444444,
+  "gpuh_available_active": 73.75944444444444,
+  "gpuh_used_cryosparc": 63.0963558336099,
+  "utilisation_wall": 0.47814960194208583,
+  "utilisation_active": 0.8554342607763814,
+  "idle_gpuh": {
+   "waiting": 42.88333333333333,
+   "latency": 8.3,
+   "under": 0.06666666666666667,
+   "parallel": 0.9666666666666667,
+   "unavoid": 16.683333333333334
+  },
+  "n_jobs_ran": 80,
+  "n_jobs_productive_ran": 27,
+  "actual_first_job_to_final_map_h": 47.633871944414246,
+  "actual_run_start_to_final_map_h": 47.71680499997404,
+  "ideal_makespan_all_jobs_h": {
+   "2gpu": 41.039171666767864,
+   "4gpu": 32.5990522223711
+  },
+  "ideal_makespan_productive_h": {
+   "2gpu": 32.81683527787526,
+   "4gpu": 30.918667500085302
+  },
+  "critical_path_productive_h": 30.918667500085302,
+  "idle_gpuh_total": 68.9,
+  "avoidable_idle_gpuh": 9.333333333333334,
+  "avoidable_idle_pct_of_used": 14.792190785068595,
+  "actual_first_job_to_final_map_active_h": 31.09790027777354,
+  "makespan_efficiency_all_2gpu": 1.3196766116103216,
+  "makespan_efficiency_productive_2gpu": 1.055274953766904,
+  "makespan_efficiency_all_4gpu": 1.0482718103533977,
+  "makespan_efficiency_productive_4gpu": 0.9942364990533994,
+  "gpu_job_gaps_min": {
+   "n": 27,
+   "median": 0.31825000047683716,
+   "p90": 8.179683332443254,
+   "sum_h": 1.7721441666285191
+  }
+ }
+}

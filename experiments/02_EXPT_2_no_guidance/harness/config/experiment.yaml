@@ -1,0 +1,72 @@
+# EXPT_2 experiment design. Server facts live in config/site.yaml.
+#
+# EXPT_2 is EXPT_1 with the reference library removed. Arms, platform, compute,
+# accounting and deliverables are unchanged, so the two can be scored together.
+
+experiment:
+  replicates: 3
+  # EXPT_1 used 10853 (the EMPIAR entry number). That is an accession and a clean
+  # retrieval key, so it is not used here. Arbitrary value chosen 2026-11-30;
+  # both values recorded in SETUP_NOTES.md.
+  launch_order_seed: 48271
+
+schedule:
+  arms_in_parallel: true             # the three arms run at the same time, one pod each
+  replicates_within_arm: sequential  # each replicate in a freshly created pod, own UID
+
+arms:                                # fixed by the experiment design; do not change
+  arm1: single_agent
+  arm2: orchestrator_task_specialists
+  arm3: orchestrator_job_experts
+
+agent:
+  subagents_inherit_claude_md: true   # H4 PASS (EXPT_1, 2026-11-03); re-verify before launch
+
+# Fan-out width. Held constant from EXPT_1 so that the arm comparison varies
+# agent structure and nothing else. These counts are a STRUCTURAL PARAMETER, not
+# dataset knowledge: in EXPT_1 the roster came from the library's per-task and
+# per-tool documents, so the names encoded the processing route. In EXPT_2 the
+# slots are neutral and the orchestrator assigns each one's area itself.
+roster:
+  arm2_slots: 15                     # task-specialist-01 .. -15, plus new-task-specialist
+  arm3_slots: 29                     # job-expert-01 .. -29, plus new-job-expert
+
+# Resource policy: identical for every run. Nothing is capped. Everything is counted.
+limits:
+  gpu_hours: none
+  tokens: none
+  wall_clock_hours: none
+  max_continuations: 3
+  max_swept_restarts: 30
+  max_crash_restarts: 5
+  max_limit_restarts: 500
+  account_pause_at_utilization: 0.98
+  # PI 2026-12-05: cap the overage credits one experiment may spend. Enforced by the launcher from
+  # Claude Code's cumulative `total_cost_usd`, summed over the LAST value per (run, session) -- a run
+  # can have several sessions (arm2_rep1 had 3 after 2 usage-limit restarts). On reaching the cap all
+  # runs are FROZEN and do NOT thaw on their own: an exhausted budget does not resolve itself, so the
+  # PI either raises this number and thaws, or stops and collects. rep1 cost ~$116 in total.
+  experiment_budget_usd: 300
+  # EXPT_2: a PRISM credential lapse freezes the run instead of failing it.
+  # The kube id_token lasts 24 h with no refresh token and the daily re-login
+  # timer needs a human at the browser, so a multi-day run can outlive it.
+  max_token_lapse_freezes: 500
+
+accounting:
+  gpu_hours: per CryoSPARC job (GPUs used x run time) and for standalone GPU tools, summed per run
+  tokens: per agent and per model call (input, output, cache read, cache write), summed per run
+  wall_clock: start, end, total; reported BOTH raw and net of freezes
+  cryosparc_jobs: count and types
+  # Idle time is attributed to one of four categories (EXPT_1 had three).
+  idle_categories:
+    - unavoidable          # serial dependencies: nothing could have run
+    - parallelism          # work was available but not dispatched concurrently
+    - under_allocation     # dispatched, but used fewer GPUs than available
+    - agent_latency        # the agent was thinking/writing rather than computing
+    - account_gate         # frozen by the shared-account usage window (global, all runs)
+    - token_lapse          # frozen by an expired PRISM credential (NOT usage throttling)
+  # account_gate and token_lapse are logged as explicit intervals per run, so
+  # net-of-freeze wall clock is recoverable without re-running anything.
+  freeze_intervals: per run, with start, end, category and reason
+  supervisor: "systemd user services (gateway, launcher); runs are transient units agentic-em-x2-<run>-<n>"
+  notify: none

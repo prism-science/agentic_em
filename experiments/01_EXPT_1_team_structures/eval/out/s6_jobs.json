@@ -1,0 +1,503 @@
+{
+ "project": "P4",
+ "workspace": "W8",
+ "jobs": {
+  "imp_ctrl_focus": {
+   "uid": "J389",
+   "type": "import_volumes",
+   "title": "eval s6 import arm1_focus_solvent_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/arm1_focus_solvent_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 0.91
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "imp_ctrl_mask": {
+   "uid": "J390",
+   "type": "import_volumes",
+   "title": "eval s6 import arm1_mask_J199_plus_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/arm1_mask_J199_plus_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 0.91
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "A_ctrl_class": {
+   "uid": "J391",
+   "type": "class_3D",
+   "title": "eval s6 A test1 CONTROL: J225 params, focus mask in solvent",
+   "params": {
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_gen_solvent": false,
+    "class3D_class_anneal_beta": 0.0,
+    "compute_use_ssd": false,
+    "random_seed": 1623375573
+   },
+   "inputs": {
+    "particles": "J203.particles",
+    "mask": "imp_ctrl_mask.imported_mask_1",
+    "mask_focus": "imp_ctrl_focus.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "A_ctrl_hrec": {
+   "uid": "J392",
+   "type": "hetero_reconstruct_new",
+   "title": "eval s6 A test1 CONTROL per-class reconstruction (as J231)",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "A_ctrl_class.particles_all_classes",
+    "mask": "J199.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "A_eqN_split_A": {
+   "uid": "J393",
+   "type": "particle_sets",
+   "title": "eval s6 A test3 pool A random 479,966",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 479966,
+    "set_split_random": true
+   },
+   "inputs": {
+    "particles_A": "J239.particles"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "A_eqN_rec_A": {
+   "uid": "J394",
+   "type": "homo_reconstruct",
+   "title": "eval s6 A test3 pool A equal-N reconstruction (as J239)",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "A_eqN_split_A.split_0",
+    "mask": "J199.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "A_eqN_split_C": {
+   "uid": "J395",
+   "type": "particle_sets",
+   "title": "eval s6 A test3 pool C random 479,966",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 479966,
+    "set_split_random": true
+   },
+   "inputs": {
+    "particles_A": "J241.particles"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "A_eqN_rec_C": {
+   "uid": "J396",
+   "type": "homo_reconstruct",
+   "title": "eval s6 A test3 pool C equal-N reconstruction (as J241)",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "A_eqN_split_C.split_0",
+    "mask": "J199.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "A_seed1": {
+   "uid": "J397",
+   "type": "class_3D",
+   "title": "eval s6 A test5 J225 params seed 1",
+   "params": {
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_gen_solvent": false,
+    "class3D_class_anneal_beta": 0.0,
+    "compute_use_ssd": false,
+    "random_seed": 1
+   },
+   "inputs": {
+    "particles": "J203.particles",
+    "mask": "J199.imported_mask_1",
+    "mask_focus": "J201.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "A_seed2": {
+   "uid": "J398",
+   "type": "class_3D",
+   "title": "eval s6 A test5 J225 params seed 2",
+   "params": {
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_gen_solvent": false,
+    "class3D_class_anneal_beta": 0.0,
+    "compute_use_ssd": false,
+    "random_seed": 2
+   },
+   "inputs": {
+    "particles": "J203.particles",
+    "mask": "J199.imported_mask_1",
+    "mask_focus": "J201.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "A_half_split": {
+   "uid": "J399",
+   "type": "particle_sets",
+   "title": "eval s6 A test5 J203 two random halves",
+   "params": {
+    "set_split_num": 2,
+    "set_split_size": 801548,
+    "set_split_random": true
+   },
+   "inputs": {
+    "particles_A": "J203.particles"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "A_half0": {
+   "uid": "J400",
+   "type": "class_3D",
+   "title": "eval s6 A test5 J225 params on half 0",
+   "params": {
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_gen_solvent": false,
+    "class3D_class_anneal_beta": 0.0,
+    "compute_use_ssd": false,
+    "random_seed": 1623375573
+   },
+   "inputs": {
+    "particles": "A_half_split.split_0",
+    "mask": "J199.imported_mask_1",
+    "mask_focus": "J201.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "A_half1": {
+   "uid": "J401",
+   "type": "class_3D",
+   "title": "eval s6 A test5 J225 params on half 1",
+   "params": {
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_gen_solvent": false,
+    "class3D_class_anneal_beta": 0.0,
+    "compute_use_ssd": false,
+    "random_seed": 1623375573
+   },
+   "inputs": {
+    "particles": "A_half_split.split_1",
+    "mask": "J199.imported_mask_1",
+    "mask_focus": "J201.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "B_rec_c0": {
+   "uid": "J402",
+   "type": "homo_reconstruct",
+   "title": "eval s6 B test1 J278 class 0 reconstruction (half maps)",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J278.particles_class_0"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "B_rec_c1": {
+   "uid": "J403",
+   "type": "homo_reconstruct",
+   "title": "eval s6 B test1 J278 class 1 reconstruction (half maps)",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J278.particles_class_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "B_rec_c2": {
+   "uid": "J404",
+   "type": "homo_reconstruct",
+   "title": "eval s6 B test1 J278 class 2 reconstruction (half maps)",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J278.particles_class_2"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "B_rec_c3": {
+   "uid": "J405",
+   "type": "homo_reconstruct",
+   "title": "eval s6 B test1 J278 class 3 reconstruction (half maps)",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J278.particles_class_3"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "B_half_split": {
+   "uid": "J406",
+   "type": "particle_sets",
+   "title": "eval s6 B test5 J188 two random halves",
+   "params": {
+    "set_split_num": 2,
+    "set_split_size": 1128700,
+    "set_split_random": true
+   },
+   "inputs": {
+    "particles_A": "J188.particles"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "B_half0": {
+   "uid": "J407",
+   "type": "class_3D",
+   "title": "eval s6 B test5 J278 params on half 0",
+   "params": {
+    "class3D_N_K": 4,
+    "class3D_target_res": 6.0,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_reorder_classes": true,
+    "compute_use_ssd": false,
+    "random_seed": 1548772338
+   },
+   "inputs": {
+    "particles": "B_half_split.split_0",
+    "mask_focus": "J168.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "B_half1": {
+   "uid": "J408",
+   "type": "class_3D",
+   "title": "eval s6 B test5 J278 params on half 1",
+   "params": {
+    "class3D_N_K": 4,
+    "class3D_target_res": 6.0,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_reorder_classes": true,
+    "compute_use_ssd": false,
+    "random_seed": 1548772338
+   },
+   "inputs": {
+    "particles": "B_half_split.split_1",
+    "mask_focus": "J168.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "imp_J201_arm2_J285": {
+   "uid": "J409",
+   "type": "import_volumes",
+   "title": "eval s6 import J201_focus_in_arm2_J285.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/J201_focus_in_arm2_J285.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 1.1375
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "imp_J199_arm2_J285": {
+   "uid": "J410",
+   "type": "import_volumes",
+   "title": "eval s6 import J199_mask_in_arm2_J285.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/J199_mask_in_arm2_J285.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 1.1375
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "imp_J201_arm3_J265": {
+   "uid": "J411",
+   "type": "import_volumes",
+   "title": "eval s6 import J201_focus_in_arm3_J265.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/J201_focus_in_arm3_J265.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 1.1375
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "imp_J199_arm3_J265": {
+   "uid": "J412",
+   "type": "import_volumes",
+   "title": "eval s6 import J199_mask_in_arm3_J265.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/J199_mask_in_arm3_J265.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 1.1375
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "imp_J168_arm1_J189": {
+   "uid": "J413",
+   "type": "import_volumes",
+   "title": "eval s6 import J168_focus_in_arm1_J189.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/J168_focus_in_arm1_J189.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 0.91
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "imp_J168_arm2_J264": {
+   "uid": "J414",
+   "type": "import_volumes",
+   "title": "eval s6 import J168_focus_in_arm2_J264.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1/20261130T185403/J168_focus_in_arm2_J264.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 1.1375
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "A_x_arm2": {
+   "uid": "J415",
+   "type": "class_3D",
+   "title": "eval s6 A test6 J225 params on arm2 J285 particles",
+   "params": {
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_gen_solvent": false,
+    "class3D_class_anneal_beta": 0.0,
+    "compute_use_ssd": false,
+    "random_seed": 1623375573
+   },
+   "inputs": {
+    "particles": "J285.particles",
+    "mask": "imp_J199_arm2_J285.imported_mask_1",
+    "mask_focus": "imp_J201_arm2_J285.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "A_x_arm3": {
+   "uid": "J416",
+   "type": "class_3D",
+   "title": "eval s6 A test6 J225 params on arm3 J288 particles",
+   "params": {
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_gen_solvent": false,
+    "class3D_class_anneal_beta": 0.0,
+    "compute_use_ssd": false,
+    "random_seed": 1623375573
+   },
+   "inputs": {
+    "particles": "J288.particles",
+    "mask": "imp_J199_arm3_J265.imported_mask_1",
+    "mask_focus": "imp_J201_arm3_J265.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "B_x_arm1": {
+   "uid": "J417",
+   "type": "class_3D",
+   "title": "eval s6 B test6 J278 params on arm1 J189 particles",
+   "params": {
+    "class3D_N_K": 4,
+    "class3D_target_res": 6.0,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_reorder_classes": true,
+    "compute_use_ssd": false,
+    "random_seed": 1548772338
+   },
+   "inputs": {
+    "particles": "J189.particles",
+    "mask_focus": "imp_J168_arm1_J189.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "B_x_arm2": {
+   "uid": "J418",
+   "type": "class_3D",
+   "title": "eval s6 B test6 J278 params on arm2 J264 particles",
+   "params": {
+    "class3D_N_K": 4,
+    "class3D_target_res": 6.0,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_reorder_classes": true,
+    "compute_use_ssd": false,
+    "random_seed": 1548772338
+   },
+   "inputs": {
+    "particles": "J264.particles",
+    "mask_focus": "imp_J168_arm2_J264.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  }
+ },
+ "import_dir": "agentic_imports/eval_rep1/20261130T185403"
+}

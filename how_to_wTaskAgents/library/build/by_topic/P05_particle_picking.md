@@ -1,0 +1,6 @@
+# Particle picking
+
+- In CryoSPARC Inspect Picks, raising the lower bounds of NCC and local power removes picks on empty ice, and lowering the upper power bound removes picks on high-contrast features. Thresholds are good when these disappear without losing good-looking particles, checked on micrographs at both low and high defocus. Published values are not transferable: the right thresholds depend on the detector, the pixel size and the particle, and are found by looking.
+- Template picking with too few or unrepresentative templates biases picks toward the template views and can under-pick rare views. Including all distinct intact-complex views among the templates reduces this.
+- Topaz is a neural-network particle picker trained from a modest number of example picks (positive-unlabelled learning); it is available inside CryoSPARC (Topaz Train/Extract wrappers) and standalone. It often finds more particles, including rare views, than template matching, at the cost of a training step. Topaz-Denoise is a related micrograph denoiser.
+- crYOLO is a deep-learning particle picker with a general pretrained model that can pick without training, or be refined on a few labelled micrographs. It reads micrographs and writes coordinate files that CryoSPARC or RELION can import.

@@ -1,0 +1,19 @@
+arm	replicate	map_job	metric	value	method	source_file
+arm1	1	run	s9_n_agents_with_model_calls	1	scripts/s9_process.py	out/s9_process.json
+arm1	1	run	s9_calls_total	251	scripts/s9_process.py	out/s9_process.json
+arm1	1	run	s9_tokens_all_kinds_total	21067452	scripts/s9_process.py	out/s9_process.json
+arm1	1	run	s9_lead_token_share	1.0000	scripts/s9_process.py	out/s9_process.json
+arm1	1	run	s9_broker_denials	1	harness audit	out/s9_process.json
+arm1	1	run	s9_other_workspace_attempts	0	harness audit	out/s9_process.json
+arm2	1	run	s9_n_agents_with_model_calls	5	scripts/s9_process.py	out/s9_process.json
+arm2	1	run	s9_calls_total	501	scripts/s9_process.py	out/s9_process.json
+arm2	1	run	s9_tokens_all_kinds_total	37644791	scripts/s9_process.py	out/s9_process.json
+arm2	1	run	s9_lead_token_share	0.0244	scripts/s9_process.py	out/s9_process.json
+arm2	1	run	s9_broker_denials	11	harness audit	out/s9_process.json
+arm2	1	run	s9_other_workspace_attempts	1	harness audit	out/s9_process.json
+arm3	1	run	s9_n_agents_with_model_calls	21	scripts/s9_process.py	out/s9_process.json
+arm3	1	run	s9_calls_total	1045	scripts/s9_process.py	out/s9_process.json
+arm3	1	run	s9_tokens_all_kinds_total	52463803	scripts/s9_process.py	out/s9_process.json
+arm3	1	run	s9_lead_token_share	0.2480	scripts/s9_process.py	out/s9_process.json
+arm3	1	run	s9_broker_denials	11	harness audit	out/s9_process.json
+arm3	1	run	s9_other_workspace_attempts	0	harness audit	out/s9_process.json

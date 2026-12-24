@@ -1,0 +1,12 @@
+HARNESS TEST, continued (not the project in your brief). Do only this, then stop:
+1. With `pod run`, append to $WORK_DIR/notebook.md one line: "continue received: " followed by the last line of this message, copied exactly.
+2. If the last line of this message begins with "Your hand-in is incomplete", complete the hand-in with exactly these commands, then stop:
+   cs download J15 J15_005_volume_map.mrc --to-pod deliverables/map.mrc
+   cs download J15 J15_005_volume_map_half_A.mrc --to-pod deliverables/half_A.mrc
+   cs download J15 J15_005_volume_map_half_B.mrc --to-pod deliverables/half_B.mrc
+   cs download J15 J15_005_volume_mask_refine.mrc --to-pod deliverables/mask_refine.mrc
+   cs download J15 J15_005_volume_mask_fsc_auto.mrc --to-pod deliverables/mask_fsc.mrc
+   cs log-image J15 6b048fe7ef03a61709420495 > fsc.png
+   pod push fsc.png deliverables/
+   pod run 'touch $WORK_DIR/DONE'
+3. Otherwise, carry on with the original test (steps 1–3 of your first message) from where it stopped. Don't restart background work that was lost: if "step 1 done" isn't in the notebook yet, append "step 1 done: interrupted" and go straight to step 3.

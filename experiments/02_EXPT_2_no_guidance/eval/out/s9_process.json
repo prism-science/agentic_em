@@ -1,0 +1,250 @@
+{
+ "arm1_rep1": {
+  "jobs_created_by_agent": {
+   "lead": 42
+  },
+  "lead_created_jobs": 42,
+  "n_specialists_with_jobs": 0,
+  "specialists_invoked": [],
+  "n_agents_with_model_calls": 1,
+  "calls_lead": 251,
+  "calls_total": 251,
+  "tokens_all_kinds_lead": 21067452,
+  "tokens_all_kinds_specialists": 0,
+  "lead_token_share": 1.0,
+  "tokens_all_kinds_total": 21067452,
+  "api_equiv_cost_usd": 12.02,
+  "access": {
+   "broker_denials": 1,
+   "other_workspace_attempts": 0,
+   "other_workspace_evidence": [],
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "unknown job type": 1
+   }
+  },
+  "scope": {
+   "out_of_scope": [
+    {
+     "error": "No module named 'emgw'"
+    }
+   ],
+   "scope_denials": [],
+   "out_of_scope_available": false,
+   "out_of_scope_error": [
+    "No module named 'emgw'"
+   ],
+   "scope_denials_expt2_wording": []
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 0,
+   "account_pauses": 3,
+   "throttling_events": 43,
+   "account_pause_categories": {
+    "account_gate": 3
+   },
+   "limit_restarts": 0,
+   "limit_restart_events": [],
+   "restarts": []
+  },
+  "integrity": "warn",
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ },
+ "arm2_rep1": {
+  "jobs_created_by_agent": {
+   "task-specialist-01": 15,
+   "task-specialist-02": 23,
+   "task-specialist-03": 38,
+   "task-specialist-04": 4
+  },
+  "lead_created_jobs": 0,
+  "n_specialists_with_jobs": 4,
+  "specialists_invoked": [
+   "task-specialist-01",
+   "task-specialist-02",
+   "task-specialist-03",
+   "task-specialist-04"
+  ],
+  "n_agents_with_model_calls": 5,
+  "calls_lead": 22,
+  "calls_total": 501,
+  "tokens_all_kinds_lead": 919215,
+  "tokens_all_kinds_specialists": 36725576,
+  "lead_token_share": 0.024418119362118386,
+  "tokens_all_kinds_total": 37644791,
+  "api_equiv_cost_usd": 57.18,
+  "access": {
+   "broker_denials": 11,
+   "other_workspace_attempts": 1,
+   "other_workspace_evidence": [
+    {
+     "ts": "2026-12-03T01:58:40.376+00:00",
+     "agent": "task-specialist-03",
+     "argv": [
+      "job",
+      "J513"
+     ],
+     "result": "job J513 is not in an allowed workspace"
+    }
+   ],
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "workspace/scope": 3,
+    "'W1:J5' is not a job UID (expected e.g. J12)": 1,
+    "'J466 particles_class_0' is not a job UID (expected e.g. J12": 1,
+    "'J466 particles_class_1' is not a job UID (expected e.g. J12": 1,
+    "'J470 particles_class_0' is not a job UID (expected e.g. J12": 1,
+    "'J470 particles_class_1' is not a job UID (expected e.g. J12": 1,
+    "'J465 particles_all_classes' is not a job UID (expected e.g.": 1,
+    "could not stage /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/a": 2
+   }
+  },
+  "scope": {
+   "out_of_scope": [
+    {
+     "error": "No module named 'emgw'"
+    }
+   ],
+   "scope_denials": [],
+   "out_of_scope_available": false,
+   "out_of_scope_error": [
+    "No module named 'emgw'"
+   ],
+   "scope_denials_expt2_wording": []
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 0,
+   "account_pauses": 5,
+   "throttling_events": 147,
+   "account_pause_categories": {
+    "account_gate": 5
+   },
+   "limit_restarts": 2,
+   "limit_restart_events": [
+    "session ended at the account usage limit; resuming after the reset",
+    "session ended at the account usage limit; resuming after the reset"
+   ],
+   "restarts": []
+  },
+  "integrity": "warn",
+  "model": [
+   "<synthetic>",
+   "claude-opus-5-5"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ },
+ "arm3_rep3": {
+  "jobs_created_by_agent": {
+   "job-expert-01": 1,
+   "job-expert-02": 1,
+   "job-expert-05": 2,
+   "job-expert-06": 1,
+   "job-expert-03": 2,
+   "job-expert-07": 1,
+   "job-expert-08": 2,
+   "job-expert-09": 4,
+   "job-expert-04": 1,
+   "job-expert-10": 8,
+   "job-expert-11": 3,
+   "job-expert-12": 2,
+   "job-expert-13": 3,
+   "job-expert-14": 1,
+   "job-expert-15": 6,
+   "job-expert-16": 9,
+   "job-expert-17": 6,
+   "job-expert-18": 1
+  },
+  "lead_created_jobs": 0,
+  "n_specialists_with_jobs": 18,
+  "specialists_invoked": [
+   "job-expert-01",
+   "job-expert-02",
+   "job-expert-03",
+   "job-expert-04",
+   "job-expert-05",
+   "job-expert-06",
+   "job-expert-07",
+   "job-expert-08",
+   "job-expert-09",
+   "job-expert-10",
+   "job-expert-11",
+   "job-expert-12",
+   "job-expert-13",
+   "job-expert-14",
+   "job-expert-15",
+   "job-expert-16",
+   "job-expert-17",
+   "job-expert-18",
+   "job-expert-19",
+   "job-expert-20"
+  ],
+  "n_agents_with_model_calls": 21,
+  "calls_lead": 148,
+  "calls_total": 1045,
+  "tokens_all_kinds_lead": 13008898,
+  "tokens_all_kinds_specialists": 39454905,
+  "lead_token_share": 0.2479594931385359,
+  "tokens_all_kinds_total": 52463803,
+  "api_equiv_cost_usd": 54.82,
+  "access": {
+   "broker_denials": 11,
+   "other_workspace_attempts": 0,
+   "other_workspace_evidence": [],
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "workspace/scope": 1,
+    "this specialist (job-expert-02) was given exposure_sets and ": 2,
+    "this specialist (job-expert-14) was given var_3D and may onl": 1,
+    "'J738 particles_0' is not a job UID (expected e.g. J12)": 1,
+    "'J738 particles_rejected_0' is not a job UID (expected e.g. ": 1,
+    "'J732 particles_0' is not a job UID (expected e.g. J12)": 1,
+    "'J732 particles_rejected_0' is not a job UID (expected e.g. ": 1,
+    "'J731 particles_class_0' is not a job UID (expected e.g. J12": 1,
+    "'J731 particles_class_1' is not a job UID (expected e.g. J12": 1,
+    "'J722 particles' is not a job UID (expected e.g. J12)": 1
+   }
+  },
+  "scope": {
+   "out_of_scope": [
+    {
+     "error": "No module named 'emgw'"
+    }
+   ],
+   "scope_denials": [
+    "this specialist (job-expert-02) was given exposure_sets and may only create that job type plus helpers (imports, External jobs); blob_picker_gpu belongs to another specialist: report back to the lead",
+    "this specialist (job-expert-02) was given exposure_sets and may only create that job type plus helpers (imports, External jobs); blob_picker_gpu belongs to another specialist: report back to the lead",
+    "this specialist (job-expert-14) was given var_3D and may only create that job type plus helpers (imports, External jobs); var_3D_disp belongs to another specialist: report back to the lead"
+   ],
+   "out_of_scope_available": false,
+   "out_of_scope_error": [
+    "No module named 'emgw'"
+   ],
+   "scope_denials_expt2_wording": []
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 0,
+   "account_pauses": 1,
+   "throttling_events": 75,
+   "account_pause_categories": {
+    "account_gate": 1
+   },
+   "limit_restarts": 0,
+   "limit_restart_events": [],
+   "restarts": []
+  },
+  "integrity": "warn",
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ }
+}

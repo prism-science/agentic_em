@@ -1,0 +1,377 @@
+{
+ "arm1_J945": {
+  "arm": "arm1",
+  "job": "J945",
+  "n_total": 1366163,
+  "state_counts": {
+   "S1": 408301,
+   "S2": 413309,
+   "S3": 275070,
+   "S4": 270081
+  },
+  "state_to_classes": {
+   "S1": {
+    "7": 133231
+   },
+   "S2": {
+    "3": 139000,
+    "4": 138783,
+    "9": 135526
+   },
+   "S3": {
+    "0": 134936,
+    "1": 140134
+   },
+   "S4": {
+    "5": 133303,
+    "8": 136778
+   }
+  },
+  "state_level": {
+   "exp_group": {
+    "cramers_v": 0.00338,
+    "chi2": 12.46,
+    "n": 1091691,
+    "shape": [
+     4,
+     2
+    ]
+   },
+   "defocus_decile": {
+    "cramers_v": 0.00717,
+    "chi2": 168.53,
+    "n": 1091691,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "ctf_fit_decile": {
+    "cramers_v": 0.00282,
+    "chi2": 26.07,
+    "n": 1091691,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "ice_thickness_decile": {
+    "cramers_v": 0.0036,
+    "chi2": 42.43,
+    "n": 1091691,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "view_48bin": {
+    "cramers_v": 0.01273,
+    "chi2": 530.56,
+    "n": 1091691,
+    "shape": [
+     4,
+     48
+    ]
+   }
+  },
+  "raw_k_level": {
+   "exp_group": {
+    "cramers_v": 0.00471,
+    "chi2": 30.34,
+    "n": 1366163,
+    "shape": [
+     10,
+     2
+    ]
+   },
+   "defocus_decile": {
+    "cramers_v": 0.00925,
+    "chi2": 1052.56,
+    "n": 1366163,
+    "shape": [
+     10,
+     10
+    ]
+   },
+   "ctf_fit_decile": {
+    "cramers_v": 0.00288,
+    "chi2": 101.73,
+    "n": 1366163,
+    "shape": [
+     10,
+     10
+    ]
+   },
+   "ice_thickness_decile": {
+    "cramers_v": 0.00313,
+    "chi2": 120.36,
+    "n": 1366163,
+    "shape": [
+     10,
+     10
+    ]
+   },
+   "view_48bin": {
+    "cramers_v": 0.01197,
+    "chi2": 1760.89,
+    "n": 1366163,
+    "shape": [
+     10,
+     48
+    ]
+   }
+  },
+  "max_cramers_v_state": 0.01273,
+  "max_cramers_v_rawk": 0.01197,
+  "test4_pass": true
+ },
+ "arm2_J1044": {
+  "arm": "arm2",
+  "job": "J1044",
+  "n_total": 1786756,
+  "state_counts": {
+   "S1": 353146,
+   "S2": 364247,
+   "S3": 537868,
+   "S4": 352789
+  },
+  "state_to_classes": {
+   "S1": {
+    "3": 175222,
+    "8": 177924
+   },
+   "S2": {
+    "4": 179095,
+    "5": 185152
+   },
+   "S3": {
+    "0": 181849,
+    "1": 170383,
+    "6": 185636
+   },
+   "S4": {
+    "2": 179770,
+    "9": 173019
+   }
+  },
+  "state_level": {
+   "exp_group": {
+    "cramers_v": 0.00434,
+    "chi2": 30.26,
+    "n": 1608050,
+    "shape": [
+     4,
+     2
+    ]
+   },
+   "defocus_decile": {
+    "cramers_v": 0.01223,
+    "chi2": 721.67,
+    "n": 1608050,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "ctf_fit_decile": {
+    "cramers_v": 0.0021,
+    "chi2": 21.25,
+    "n": 1608050,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "ice_thickness_decile": {
+    "cramers_v": 0.00254,
+    "chi2": 31.24,
+    "n": 1608050,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "view_48bin": {
+    "cramers_v": 0.02056,
+    "chi2": 2038.76,
+    "n": 1608050,
+    "shape": [
+     4,
+     48
+    ]
+   }
+  },
+  "raw_k_level": {
+   "exp_group": {
+    "cramers_v": 0.00628,
+    "chi2": 70.36,
+    "n": 1786756,
+    "shape": [
+     10,
+     2
+    ]
+   },
+   "defocus_decile": {
+    "cramers_v": 0.0112,
+    "chi2": 2015.97,
+    "n": 1786756,
+    "shape": [
+     10,
+     10
+    ]
+   },
+   "ctf_fit_decile": {
+    "cramers_v": 0.00241,
+    "chi2": 93.06,
+    "n": 1786756,
+    "shape": [
+     10,
+     10
+    ]
+   },
+   "ice_thickness_decile": {
+    "cramers_v": 0.00225,
+    "chi2": 81.77,
+    "n": 1786756,
+    "shape": [
+     10,
+     10
+    ]
+   },
+   "view_48bin": {
+    "cramers_v": 0.01621,
+    "chi2": 4226.75,
+    "n": 1786756,
+    "shape": [
+     10,
+     48
+    ]
+   }
+  },
+  "max_cramers_v_state": 0.02056,
+  "max_cramers_v_rawk": 0.01621,
+  "test4_pass": true
+ },
+ "arm3_J1100": {
+  "arm": "arm3",
+  "job": "J1100",
+  "n_total": 1927724,
+  "state_counts": {
+   "S1": 311447,
+   "S2": 335027,
+   "S3": 327293,
+   "S4": 310545
+  },
+  "state_to_classes": {
+   "S1": {
+    "3": 311447
+   },
+   "S2": {
+    "2": 335027
+   },
+   "S3": {
+    "5": 327293
+   },
+   "S4": {
+    "4": 310545
+   }
+  },
+  "state_level": {
+   "exp_group": {
+    "cramers_v": 0.00884,
+    "chi2": 100.47,
+    "n": 1284312,
+    "shape": [
+     4,
+     2
+    ]
+   },
+   "defocus_decile": {
+    "cramers_v": 0.01097,
+    "chi2": 463.58,
+    "n": 1284312,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "ctf_fit_decile": {
+    "cramers_v": 0.0032,
+    "chi2": 39.43,
+    "n": 1284312,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "ice_thickness_decile": {
+    "cramers_v": 0.00465,
+    "chi2": 83.49,
+    "n": 1284312,
+    "shape": [
+     4,
+     10
+    ]
+   },
+   "view_48bin": {
+    "cramers_v": 0.04164,
+    "chi2": 6682.12,
+    "n": 1284312,
+    "shape": [
+     4,
+     48
+    ]
+   }
+  },
+  "raw_k_level": {
+   "exp_group": {
+    "cramers_v": 0.00831,
+    "chi2": 133.15,
+    "n": 1927724,
+    "shape": [
+     6,
+     2
+    ]
+   },
+   "defocus_decile": {
+    "cramers_v": 0.00943,
+    "chi2": 857.5,
+    "n": 1927724,
+    "shape": [
+     6,
+     10
+    ]
+   },
+   "ctf_fit_decile": {
+    "cramers_v": 0.00257,
+    "chi2": 63.87,
+    "n": 1927724,
+    "shape": [
+     6,
+     10
+    ]
+   },
+   "ice_thickness_decile": {
+    "cramers_v": 0.00373,
+    "chi2": 134.29,
+    "n": 1927724,
+    "shape": [
+     6,
+     10
+    ]
+   },
+   "view_48bin": {
+    "cramers_v": 0.03061,
+    "chi2": 9033.66,
+    "n": 1927724,
+    "shape": [
+     6,
+     48
+    ]
+   }
+  },
+  "max_cramers_v_state": 0.04164,
+  "max_cramers_v_rawk": 0.03061,
+  "test4_pass": true
+ }
+}

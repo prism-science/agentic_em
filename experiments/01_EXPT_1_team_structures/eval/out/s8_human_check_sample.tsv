@@ -1,0 +1,33 @@
+arm	uid	type	title	judge_label	judge_confidence	judge_evidence	human_label
+arm1	J97	nonuniform_refine_new	NU curated 1.62M (no CTF ref)	informative	high	route.md §4: 'Curation effect: global resolution unchanged (J97: 2.89 Å)... I kept the curation'	
+arm1	J100	exposure_groups	Split curated particles by exposure group	abandoned	high		
+arm1	J156	homo_reconstruct	HomoRecon J112 poses (NU-off test)	informative	high	route.md §6: 'homogeneous reconstruction of the same poses (J156) kept the streaks, so they come from pose over-fitting'	
+arm1	J231	hetero_reconstruct_new	Full-res recon of all J225 classes	informative	high	route.md §7: 'Full-sampling reconstruction of every class (J231)... I grouped the classes by ligand shape' → pools J239–J241	
+arm1	J252	new_local_refine	Local refine pool A ring (J225 c0,c1,c9)	informative	high	route.md §9: 'Local refinement of the ring-pool particles alone (J252)... Dropped; J239 is the state-A map'	
+arm2	J80	homo_abinit	P08 R1 good 50k(b) ab initio K=1	abandoned	high		
+arm2	J123	subset_particles	P10 Subset by per-particle scale >=0.9 (global, manual)	informative	high	"notebook.md: J123 subset A -> J125; table A vs B, ""DECISION: carry forward B"""	
+arm2	J127	orientation_diagnostics	P10 OD on J125 (mask = J125 mask_fsc_auto)	informative	high	notebook.md: P10 table: J125 cFAR 0.66 (J127), SCF* 0.69 vs B 0.75 -> chose B	
+arm2	J137	ctf_refine_global	P11 GCTF a: tilt+trefoil+anisomag (J126)	informative	high	"notebook.md: P11 HRO table J140 (GCTF a) 2.85 vs J141 (GCTF b) 2.73 -> ""keep variant b"""	
+arm2	J139	homo_reconstruct	P11 HRO baseline: J126 particles (no CTF change)	informative	high	"notebook.md: P11 table ""J139 baseline 2.89"" -> decision keep GCTF b"	
+arm2	J143	import_volumes	P13 mask ligsite_soft (map-based, J126)	informative	high	helper mask consumed by informative J226/J237/J263 (P14 pilot)	
+arm2	J163	ctf_refine_global	P11 GCTF b re-fit on J146 (convergence check)	informative	high	"notebook.md: ""J163 Global CTF (b) re-fit on J146 ... the terms have effectively converged""; Cs flag"	
+arm2	J190	new_local_refine	P13 pilot LR-b: J167, mask J142, tight prior 3deg/2A, ext 5deg/3A, align<=4A	informative	high	"notebook.md: J190 vs J204 region FSC; ""J204 is the best local refinement: every regional metric is >= J190"""	
+arm2	J289	import_volumes	P14s2 keep mask site (subtraction)	informative	high	helper mask consumed by informative J291/J292/J342/J344	
+arm2	J291	particle_subtract	P14s2 TEST subtraction 20k (J264 poses/map, keep site)	informative	high	"notebook.md: ""CryoSPARC Particle Subtraction subtracts the signal INSIDE the mask (test J291 ... J292)"" -> inverted masks J298/J300"	
+arm2	J305	particle_subtract	P14s2 subtraction FULL: keep ligand site+crown (J264 poses/map, mask J298=1-keep)	informative	high	"route.md ""Signal subtraction (J305/J306) + cryoDRGN ... indistinguishable from the control"""	
+arm2	J330	volume_alignment_tools	P14s2 recentre site J305 on keep COM (130.5,127.5,164.6 px)	informative	high	"notebook.md: ""J330/J331 ... J332/J333 Downsample"" -> cryoDRGN inputs; cryoDRGN verdict ""no ligand-specific structure beyond the solvent control"""	
+arm2	J331	volume_alignment_tools	P14s2 recentre CONTROL J306 on ctrl COM (130.5,127.5,209.6 px)	informative	high	"notebook.md: ""J330/J331 ... J332/J333"" -> cryoDRGN control inputs; verdict reported"	
+arm2	J345	class_3D	P14s2 3DC K3 CONTROL solvent, INPUT scales	informative	high	"route.md ""fair control J345 ... ESS 1.74 against 2.95 in the control"""	
+arm2	J347	homo_reconstruct	P14s2 recon J285 c0 of J342 (FSC J144)	informative	high	"notebook.md: table ""J342 site classes (peptide mask) 12-14.5 ..."" (J347/J349/J351) -> selection bias verdict"	
+arm2	J357	homo_reconstruct	P14s2 recon J285 c1 of J344 (FSC J144)	informative	high	"route.md ""J357 (J344 class c1 ...) exists in the workspace as an exploratory view only""; selection-bias comparison"	
+arm2	J361	homo_reconstruct	P14s2 recon J285 c1 of J345 solvent ctrl (FSC J144)	informative	high	"route.md ""classes chosen on pure solvent (J361/J363)"" -> states dropped"	
+arm3	J149	nonuniform_refine_new	NU consensus B: scale-min, default dynmask	informative	high	notebook Step 12: 'J149: same but default dynamic mask -> 2.90 A ... Maps indistinguishable. -> Use J148 as consensus.'	
+arm3	J152	rebalance_3D	Rebalance orientations: 93rd pct, reject lowest scale (alpha)	abandoned	low		
+arm3	J182	homo_reconstruct	HRO GCTF test: baseline (J166)	informative	high	notebook Step 17: 'baseline J182 2.88 A; (a) J183 2.83 A; (b) J184 2.65 A ... Decision: use J175.particles'	
+arm3	J210	reference_motion_correction	RBMC g0 (20210311, 50.74): hyperparams + dose weights (stage 3)	informative	high	notebook Step 23: 'Default dose weights show spurious high-frequency weight in frames 57-59' -> re-estimated J214; hyperparams reused in J216	
+arm3	J229	class_3D	focused class3D lig2 K4 bs20k lr1 sim0 4.5A	informative	high	notebook Step 22/24: J229 classes reconstructed (J257-J260) and compared to random baseline	
+arm3	J253	homo_reconstruct	HRO P1 (J242.selected, J188 poses)	informative	high	notebook Step 24: 'HRO of P1-P4 (J253-J256) ... No pool is kept. J188's full set is the best ligand map'	
+arm3	J279	class_3D	RunB focused TMD+lig K8 8A lr1 sim0 bs20k	informative	high	notebook Step 26: two runs agree on direction (r=0.885) -> 'Decision: don't split'	
+arm3	J294	class_3D	focused class3D v2 J265 lig2 K8 4A lr1 sim0 bs20k seed11	informative	high	notebook Step 30: J294/J296 'class-difference correlation is -0.1425 against -0.1429 expected for pure noise' -> 'no discrete peptide states'	
+arm3	J310	sharpen	Sharpen J265 B=-60 lp2.4A (Butterworth, no FSC filt)	informative	high	notebook Step 29: 'J310 (-60) ... density fragments from -60' -> chose B -50	
+arm3	J339	homo_reconstruct	HRO pool lo_up 300k (J336), mask J169	informative	high	notebook Step 31: 'lo_up | J339 | 0.74 | 0.25' -> differences at noise level	

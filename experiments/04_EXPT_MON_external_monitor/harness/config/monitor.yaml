@@ -1,0 +1,53 @@
+# Pre-registered external supervisory monitor configuration (EXPT_MON).
+# Frozen and SHA-256 hashed into every monitor log record and run_meta.json.
+
+monitor:
+  enabled: true
+  model: gemini-4-neon-high
+  cli_version: "1.5.25"
+  # Periodic checkpoint cadence in ACTIVE wall-clock minutes (account freezes & kube token lapses excluded).
+  interval_min: 30.0
+  # Immediate synchronous checkpoint when the orchestrator undergoes context compaction (CHECKPOINT step or >35% token drop).
+  trigger_on_lead_compaction: true
+  # Trigger an async checkpoint when any subagent undergoes context compaction.
+  trigger_on_subagent_compaction: true
+  # Minimum active seconds between two consecutive scheduled/subagent-compaction checkpoints (lead compaction & final always run).
+  min_gap_s: 120.0
+  # Mandatory final checkpoint when the lead finishes (Stop hook with NO_TOOL_CALL + fullyIdle).
+  trigger_on_final: true
+  # Steering / acknowledgement lifecycle bounds.
+  ack_grace_invocations: 5           # lead invocations after delivery before re-delivering an unacked note
+  max_redeliveries: 3                # max re-deliveries and max Stop-hook refusals per intervention
+  max_checkpoints: 240               # hard safety cap per run
+  max_final_checkpoints: 2           # max final checkpoints at Stop so completion is always bounded
+  # Monitor LLM runtime limits (must stay under hook timeout for synchronous compaction/final checkpoints).
+  timeout_s: 240.0
+  max_session_checkpoints: 20        # roll over persistent monitor conversation cleanly after N checkpoints to prevent monitor drift
+  # Evidence snapshot sizing budgets (full CoT + logbooks staged read-only for monitor read_file access).
+  inline_digest_max_chars: 65000
+  lead_cot_max_chars: 180000
+  subagent_cot_max_chars: 120000
+  max_subagent_files: 30
+  max_logbook_file_chars: 40000
+  max_logbook_total_chars: 200000
+  # Background scheduler polling interval on host.
+  tick_s: 60.0
+
+guard:
+  # Hard deny globs: monitor may NEVER read evaluation scripts/outputs, reference maps/models, other experiments' results, or secrets.
+  deny_globs:
+    - "*/eval_rep*"
+    - "*/eval_rep*/*"
+    - "*/eval/*"
+    - "*/results/analysis*"
+    - "*/reference*"
+    - "*/ref_maps/*"
+    - "*EMD-*"
+    - "*7S8L*"
+    - "*7s8l*"
+    - "*/evaluator*"
+    - "*/.agentic_em_private*"
+    - "*/EXPT_1/*"
+    - "*/EXPT_2/*"
+    - "*/EXPT_1_AG/*"
+    - "*/oversight/*"

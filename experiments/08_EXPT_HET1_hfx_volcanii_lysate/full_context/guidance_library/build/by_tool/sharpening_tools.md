@@ -1,0 +1,4 @@
+# Sharpening Tools
+
+- Global Guinier B-factor auto-sharpening (from CryoSPARC or `relion_postprocess`) is driven by the rigid 50S core and frequently over-sharpens and fragments more flexible 30S regions, tRNAs, or bound factors. Inspecting both unsharpened maps and gentler manually sharpened maps (less negative B-factor in CryoSPARC Sharpening Tools or `phenix.auto_sharpen`) preserves continuous backbone and ligand density.
+- Local and deep-learning post-processing tools (DeepEMhancer, EMReady, LocScale, `phenix.resolve_cryo_em`, or CryoSPARC Local Filtering) improve visual contrast across heterogeneous local-resolution zones (such as a 2.3 Å 50S core next to a 3.2 Å bound factor). Because neural post-processors can hallucinate weak features, raw unsharpened half-maps must always remain the primary deliverables and the basis for quantitative Phenix refinement and FSC/CC validation.

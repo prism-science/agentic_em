@@ -1,0 +1,47 @@
+#!/usr/bin/python3 -I
+"""Inside a run sandbox (no network): listen on 127.0.0.1:3128 and forward each connection to the run's egress
+unix socket (/run/agentic-em/egress.sock), where the gateway allows only api.anthropic.com:443."""
+import socket
+import sys
+import threading
+
+SOCK = "/run/agentic-em/egress.sock"
+
+
+def pipe(a, b):
+    try:
+        while True:
+            d = a.recv(65536)
+            if not d:
+                break
+            b.sendall(d)
+    except OSError:
+        pass
+    finally:
+        for s in (a, b):
+            try: s.shutdown(socket.SHUT_RDWR)
+            except OSError: pass
+
+
+def serve(c):
+    u = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+    try:
+        u.connect(SOCK)
+    except OSError:
+        c.close(); return
+    threading.Thread(target=pipe, args=(u, c), daemon=True).start()
+    pipe(c, u)
+
+
+def main():
+    l = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    l.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    l.bind(("127.0.0.1", 3128)); l.listen(64)
+    sys.stdout.flush()
+    while True:
+        c, _ = l.accept()
+        threading.Thread(target=serve, args=(c,), daemon=True).start()
+
+
+if __name__ == "__main__":
+    main()

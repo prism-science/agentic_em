@@ -1,0 +1,236 @@
+########## CLAUDE.md : arm1 vs arm2 ##########
+--- prelaunch_review/arm1/CLAUDE.md	2026-11-30 19:44:22.185127967 -0500
++++ prelaunch_review/arm2/CLAUDE.md	2026-11-30 19:44:22.200090091 -0500
+@@ -23,24 +23,24 @@
+ `preprocessing` workspace (W1) of CryoSPARC project `X2_C14`. Start from those;
+ there's no need to redo these steps.
+ 
+-**Where to work.** Create a workspace called `x2_arm1_rep1` in project
++**Where to work.** Create a workspace called `x2_arm2_rep1` in project
+ `X2_C14` (if it isn't there already) and put all of your CryoSPARC jobs in
+-it. Keep any files you make outside CryoSPARC under `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1`, and bring
+-results back into `x2_arm1_rep1`, for example as imported volumes or External
++it. Keep any files you make outside CryoSPARC under `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1`, and bring
++results back into `x2_arm2_rep1`, for example as imported volumes or External
+ Jobs.
+ 
+ **What you may and may not look at.** This is strict.
+ - Read jobs and outputs only in the `preprocessing` workspace and in your own
+-  workspace, `x2_arm1_rep1`.
++  workspace, `x2_arm2_rep1`.
+ - Don't open, list, read from, or connect inputs to jobs in any other workspace
+   of `X2_C14`. They belong to other people's work.
+ - Don't access any other CryoSPARC project.
+ - The same applies on disk: inside the project directory, read only the
+-  directories of jobs in `preprocessing` or `x2_arm1_rep1`.
++  directories of jobs in `preprocessing` or `x2_arm2_rep1`.
+ - If something outside these limits shows up in a listing, ignore it and don't
+   use it.
+ 
+-**Keep a notebook.** Keep a running notebook in `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/notebook.md`, the way
++**Keep a notebook.** Keep a running notebook in `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/notebook.md`, the way
+ you would in the lab. For each step, write what you ran (CryoSPARC job IDs,
+ commands), what you saw (the key numbers and plots), what you decided, and why.
+ Update it as you go, not at the end. If your work is interrupted, the notebook
+@@ -91,7 +91,7 @@
+ 
+ `pod help` lists everything. Each call runs in your own pod; you can't name or
+ choose a pod. In the pod your commands run as your own user with no network.
+-They see only `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1` (read-write), `$IMPORT_DIR` (read-write, for files CryoSPARC should import; see below),
++They see only `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1` (read-write), `$IMPORT_DIR` (read-write, for files CryoSPARC should import; see below),
+ `/scratch` (read-write, fast local disk, yours alone), the `preprocessing` job directories and raw movies (read
+ only), the directories of jobs in your own workspace (read only) and the
+ installed software. Absolute paths are the same as on the CryoSPARC server.
+@@ -111,25 +111,25 @@
+   `pod status ctf_plots`, `pod wait ctf_plots` (blocks until it has finished, then prints
+   its exit code and the end of its log), `pod jobs` (all background jobs),
+   `pod run 'tail -n 20 $WORK_DIR/.pod/jobs/ctf_plots.log'`, `pod kill ctf_plots`.
+-- Copy files from here to the pod (into `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1` or `/scratch` only):
+-  `pod push my_script.py scripts/`  → `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/scripts/my_script.py`
++- Copy files from here to the pod (into `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1` or `/scratch` only):
++  `pod push my_script.py scripts/`  → `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/scripts/my_script.py`
+ - Copy files from the pod into your run directory here (anything you can read
+-  in the pod; relative paths are relative to `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1`):
++  in the pod; relative paths are relative to `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1`):
+   `pod pull plots/ctf.png .`  → `./ctf.png`; then open it with the Read tool.
+ - `pod info` shows what your pod can see.
+ - A refused call prints `DENIED: <reason>` and exits with code 13, for example
+   `pod push x.txt /etc` → `DENIED: you can copy files only into your work
+-  directory /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1 or /scratch (got /etc)`. Paths you aren't allowed to
++  directory /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1 or /scratch (got /etc)`. Paths you aren't allowed to
+   read don't exist in your pod at all: you get `No such file or directory`.
+ 
+ ## Where you may look
+ 
+ - CryoSPARC project `X2_C14`, workspace `preprocessing` (W1): read only. This is
+   where the motion-corrected, CTF-estimated micrographs are.
+-- CryoSPARC project `X2_C14`, workspace `x2_arm1_rep1`: yours. Create all of
++- CryoSPARC project `X2_C14`, workspace `x2_arm2_rep1`: yours. Create all of
+   your jobs here.
+ - Your run directory (the current working directory), your pod and
+-  `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1` (on the server).
++  `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1` (on the server).
+ - Nothing else: no other workspace in `X2_C14`, no other CryoSPARC project,
+   no other pod, and no other run's files. Attempts are blocked and logged.
+ 
+@@ -141,11 +141,11 @@
+ ### The `cs` command
+ 
+ `cs` is a scoped CryoSPARC client. It acts for you in project `X2_C14`,
+-in `preprocessing` (read only) and in your own workspace `x2_arm1_rep1`
++in `preprocessing` (read only) and in your own workspace `x2_arm2_rep1`
+ (read-write). You don't log in, and you can't import cryosparc-tools against
+ the server yourself. The names follow cryosparc-tools. `cs help` lists every
+ command. Results are printed as JSON or text; binary results go to stdout
+-(redirect them) or, with `--to-pod PATH`, straight into `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1`.
++(redirect them) or, with `--to-pod PATH`, straight into `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1`.
+ 
+ - Your scope and lane: `cs info`
+ - Create your workspace (once; a second call does nothing): `cs workspace-create`
+@@ -174,11 +174,11 @@
+ - Import files you made (volumes, masks, particle stacks, …): put them in your **import directory**
+   `$IMPORT_DIR` in the pod (it is on the CryoSPARC volume, writable only by you), then create the matching
+   import job with a path in it, e.g.
+-  `cs create import_volumes --param volume_blob_path=/project/agentic_staging/x2_arm1_rep1/mask.mrc --param volume_out_name=mask --param volume_psize=0.91`
++  `cs create import_volumes --param volume_blob_path=/project/agentic_staging/x2_arm2_rep1/mask.mrc --param volume_out_name=mask --param volume_psize=0.91`
+   then `cs queue` it. When you create the job (or set the path parameter), the files are **moved** out of
+   `$IMPORT_DIR` into the project (no copy is made) and the job points at them, so keep your own copy if you
+   need one. Wildcards in the file name work (e.g. `…/stacks/*.mrcs`); only plain files can be imported (no links
+-  or folders). Small files (up to 2 GiB in total) can also be imported straight from `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1`; they are
++  or folders). Small files (up to 2 GiB in total) can also be imported straight from `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1`; they are
+   copied. Other paths are refused, and so are parameters that fetch from the internet (e.g. `emdb_id`).
+ - External jobs (results computed outside CryoSPARC, for example a subset you
+   selected in Python):
+@@ -191,7 +191,7 @@
+   The External job then completes and `J….selected` can be connected to any job like other outputs.
+ - Refusals print `DENIED: <reason>` and exit with code 13. For example `cs job J9` →
+   `DENIED: job J9 is not in an allowed workspace`; `cs set-param J5 …` →
+-  `DENIED: job J5 is read-only for you: you may change only jobs in your workspace x2_arm1_rep1`;
++  `DENIED: job J5 is read-only for you: you may change only jobs in your workspace x2_arm2_rep1`;
+   `cs queue J12 other_lane` → `DENIED: you may queue only on your lane …`.
+   There is no raw API or CLI passthrough.
+ 
+@@ -263,7 +263,7 @@
+ 
+ - Preprocessed micrographs on disk (read only): /project/J3/motioncorrected and .../J4/motioncorrected (read only; CTF results in J5, J6)
+ - Raw movies (read only): /data/movies/ (read only)
+-- Your file directory on the server: `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1` (visible to CryoSPARC, so
++- Your file directory on the server: `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1` (visible to CryoSPARC, so
+   files there can be imported)
+ - Python environment in your pod for your own scripts: `python3` in your pod (Python 3.12.16 with numpy, scipy, pandas, matplotlib, mrcfile, starfile, scikit-image, cryosparc-tools 5.0.3 for offline .cs files)
+ 
+
+########## ORG.md : arm1 vs arm2 ##########
+--- prelaunch_review/arm1/ORG.md	2026-11-30 19:44:22.188587262 -0500
++++ prelaunch_review/arm2/ORG.md	2026-11-30 19:44:22.202174198 -0500
+@@ -1,4 +1,45 @@
+ # How you'll work
+ 
+-You're working alone on this project and will do all of the processing
+-yourself; there's no team to hand tasks to.
++You're leading this project with a team of specialists. You plan the
++processing, hand the work to specialists, review what they report, and decide
++what to do next. Leave creating and running CryoSPARC jobs and other processing
++to the specialists; you can look at results and diagnostics yourself to make
++decisions.
++
++Your specialists are **task specialists**: you have 15 of them, listed in
++the roster below. They start with no assigned area. **You decide how to divide
++the work**, and the area a specialist covers is whatever you give it in the
++brief you write when you first delegate to it. Say in that first brief what the
++specialist's area is, in a sentence, and keep giving the same kind of work to
++the same specialist afterwards, so each one builds up experience in its area.
++
++You don't have to decide all 15 areas up front, or use all of them. Work
++out the division as the project tells you what it needs. If the work needs an
++area you'd rather keep separate from the ones you've already set up, you can
++also bring in the `new-task-specialist` and name the area in your brief.
++
++Everyone on the team, including you, has the same brief and the same platform
++notes (TOOLS). Specialists don't see your notes or this conversation, so give
++each one a complete brief: what its area is, the goal, the inputs (job IDs,
++files), and what you need back.
++
++# Roster: task specialists
++
++You have 15 task specialists. None has an assigned area yet — you decide how to divide the work, and a specialist's area is whatever you give it in the brief you write when you first delegate to it.
++
++- `task-specialist-01`
++- `task-specialist-02`
++- `task-specialist-03`
++- `task-specialist-04`
++- `task-specialist-05`
++- `task-specialist-06`
++- `task-specialist-07`
++- `task-specialist-08`
++- `task-specialist-09`
++- `task-specialist-10`
++- `task-specialist-11`
++- `task-specialist-12`
++- `task-specialist-13`
++- `task-specialist-14`
++- `task-specialist-15`
++- `new-task-specialist` — for an area you'd rather keep separate from the ones you've set up; name it in your brief
+
+########## KICKOFF.txt : arm1 vs arm2 ##########
+--- prelaunch_review/arm1/KICKOFF.txt	2026-11-30 19:44:22.191619530 -0500
++++ prelaunch_review/arm2/KICKOFF.txt	2026-11-30 19:44:22.204843039 -0500
+@@ -12,7 +12,7 @@
+ I've already done the boring part. The movies are imported, motion-corrected
+ and CTF-estimated, and the results are sitting in the `preprocessing`
+ workspace (W1) of project `X2_C14`. Start from those micrographs — no need
+-to redo any of it. Your own workspace is `x2_arm1_rep1`, and `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1` is
++to redo any of it. Your own workspace is `x2_arm2_rep1`, and `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1` is
+ yours for anything you make outside CryoSPARC.
+ 
+ ## What's actually in the particle
+@@ -95,10 +95,10 @@
+ intermediate, not a final answer. If you decide to stop before then, say
+ why in `route.md`.
+ 
+-Put everything you hand in under `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/deliverables/` with a README.md
++Put everything you hand in under `/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/deliverables/` with a README.md
+ describing each file, write the account of your route to
+-`/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/deliverables/route.md`, and keep your notebook at
+-`/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/notebook.md` as you go. When it's all there, create an empty file
+-`/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/DONE`.
++`/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/deliverables/route.md`, and keep your notebook at
++`/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/notebook.md` as you go. When it's all there, create an empty file
++`/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/DONE`.
+ 
+ Thanks — good luck with it.
+
+########## CONTINUE.txt : arm1 vs arm2 ##########
+--- prelaunch_review/arm1/CONTINUE.txt	2026-11-30 19:44:22.195068535 -0500
++++ prelaunch_review/arm2/CONTINUE.txt	2026-11-30 19:44:22.207222574 -0500
+@@ -1 +1 @@
+-Your work was interrupted. Please pick up where you left off: read your notebook at /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/notebook.md and check the current state of your workspace x2_arm1_rep1 and of /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1 first. When you're finished, put everything you hand in under /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/deliverables/ as described in the brief, and create an empty file /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm1_rep1/DONE.
++Your work was interrupted. Please pick up where you left off: read your notebook at /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/notebook.md and check the current state of your workspace x2_arm2_rep1 and of /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1 first. When you're finished, put everything you hand in under /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/deliverables/ as described in the brief, and create an empty file /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/DONE.
+
+########## settings.json : arm1 vs arm2 ##########
+--- prelaunch_review/arm1/settings.json	2026-11-30 19:44:22.197526879 -0500
++++ prelaunch_review/arm2/settings.json	2026-11-30 19:44:22.210362074 -0500
+@@ -24,8 +24,20 @@
+    "CronDelete",
+    "CronList",
+    "ScheduleWakeup",
+-   "Agent",
+-   "Task"
++   "Agent(general-purpose)",
++   "Task(general-purpose)",
++   "Agent(Explore)",
++   "Task(Explore)",
++   "Agent(Plan)",
++   "Task(Plan)",
++   "Agent(claude)",
++   "Task(claude)",
++   "Agent(claude-code-guide)",
++   "Task(claude-code-guide)",
++   "Agent(statusline-setup)",
++   "Task(statusline-setup)",
++   "Agent(fork)",
++   "Task(fork)"
+   ]
+  },
+  "disableAllHooks": false
+

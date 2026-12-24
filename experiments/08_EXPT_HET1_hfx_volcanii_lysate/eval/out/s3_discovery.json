@@ -1,0 +1,230 @@
+{
+  "recapture": [
+    {
+      "state": "70S + AHA (2xAMP) + E/E-tRNA",
+      "paper_ptcls": 82088,
+      "paper_res_A": 2.4,
+      "fc_job": "J339",
+      "fc_ptcls": 83120,
+      "fc_res_A": 2.253,
+      "fc_delta_vs_paper_A": -0.147,
+      "fc_modeled": true,
+      "nc_job": "J583",
+      "nc_ptcls": 80539,
+      "nc_res_A": 2.297,
+      "nc_delta_vs_paper_A": -0.103,
+      "nc_modeled": true
+    },
+    {
+      "state": "70S + AHA (2xAMP) alone",
+      "paper_ptcls": 70830,
+      "paper_res_A": 2.4,
+      "fc_job": "J352",
+      "fc_ptcls": 71768,
+      "fc_res_A": 2.301,
+      "fc_delta_vs_paper_A": -0.099,
+      "fc_modeled": true,
+      "nc_job": "J625",
+      "nc_ptcls": 78731,
+      "nc_res_A": 2.255,
+      "nc_delta_vs_paper_A": -0.145,
+      "nc_modeled": true
+    },
+    {
+      "state": "70S + P/P-tRNA alone",
+      "paper_ptcls": 27005,
+      "paper_res_A": 2.6,
+      "fc_job": "J355",
+      "fc_ptcls": 24783,
+      "fc_res_A": 2.575,
+      "fc_delta_vs_paper_A": -0.025,
+      "fc_modeled": true,
+      "nc_job": "J698",
+      "nc_ptcls": 23919,
+      "nc_res_A": 2.553,
+      "nc_delta_vs_paper_A": -0.047,
+      "nc_modeled": true
+    },
+    {
+      "state": "70S + P/P + E/E-tRNA",
+      "paper_ptcls": 27489,
+      "paper_res_A": 2.6,
+      "fc_job": "J358",
+      "fc_ptcls": 21049,
+      "fc_res_A": 2.62,
+      "fc_delta_vs_paper_A": 0.02,
+      "fc_modeled": true,
+      "nc_job": "J603",
+      "nc_ptcls": 25648,
+      "nc_res_A": 2.551,
+      "nc_delta_vs_paper_A": -0.049,
+      "nc_modeled": true
+    },
+    {
+      "state": "70S + A/A + P/P-tRNA (Pre-transloc.)",
+      "paper_ptcls": 17522,
+      "paper_res_A": 2.8,
+      "fc_job": "J361",
+      "fc_ptcls": 16550,
+      "fc_res_A": 2.674,
+      "fc_delta_vs_paper_A": -0.126,
+      "fc_modeled": true,
+      "nc_job": "J605",
+      "nc_ptcls": 16605,
+      "nc_res_A": 2.673,
+      "nc_delta_vs_paper_A": -0.127,
+      "nc_modeled": true
+    },
+    {
+      "state": "70S + A/P + P/E Hybrid (Rotated)",
+      "paper_ptcls": 12771,
+      "paper_res_A": 2.7,
+      "fc_job": "J364",
+      "fc_ptcls": 10385,
+      "fc_res_A": 2.781,
+      "fc_delta_vs_paper_A": 0.081,
+      "fc_modeled": true,
+      "nc_job": "J606",
+      "nc_ptcls": 9938,
+      "nc_res_A": 2.802,
+      "nc_delta_vs_paper_A": 0.102,
+      "nc_modeled": true
+    }
+  ],
+  "evidence_hmmer": {
+    "fc_AHA": {
+      "target": "tr|D4GWN2|D4GWN2_HALVD",
+      "query": "BY",
+      "evalue": 6.628896832376999e-207,
+      "score": 676.5556640625
+    },
+    "nc_AHA": {
+      "target": "tr|D4GWN2|D4GWN2_HALVD",
+      "query": "BL",
+      "evalue": 6.92328751880465e-261,
+      "score": 851.7267456054688
+    },
+    "fc_aEF2_J337": {
+      "target": "tr|D4GZY3|D4GZY3_HALVD",
+      "query": "Dj",
+      "evalue": 5.7243240680778674e-21,
+      "score": 73.18444061279297
+    },
+    "fc_aEF2_J392": {
+      "target": "tr|D4GZY3|D4GZY3_HALVD",
+      "query": "E",
+      "evalue": 5.3114156509496174e-06,
+      "score": 24.61430549621582
+    },
+    "fc_aEF2_blush": {
+      "target": "tr|D4GZY3|D4GZY3_HALVD",
+      "query": "Ft",
+      "evalue": 0.001288097605851876,
+      "score": 16.8757266998291
+    },
+    "fc_uL10_J680": {
+      "target": "sp|P41198|RL10_HALVD",
+      "query": "D4",
+      "evalue": 1.439957462904262e-06,
+      "score": 26.453792572021484
+    },
+    "fc_uL10_J702": {
+      "target": "sp|P41198|RL10_HALVD",
+      "query": "Bv",
+      "evalue": 0.0002509535599671573,
+      "score": 19.18086051940918
+    },
+    "nc_Sdo1_cref": {
+      "target": "tr|D4GXM1|D4GXM1_HALVD",
+      "query": "AG",
+      "evalue": 5.5806635549515104e-08,
+      "score": 31.03470230102539
+    },
+    "nc_Sdo1_emr": {
+      "target": "tr|D4GXM1|D4GXM1_HALVD",
+      "query": "AZ",
+      "evalue": 1.4217103425440722e-07,
+      "score": 29.716808319091797
+    },
+    "fc_aIF6_J718": null,
+    "fc_Nmd3_J718": null,
+    "nc_pre50S_aIF6": null,
+    "nc_pre50S_Nmd3": null
+  },
+  "counts": {
+    "het1_fc_rep1": {
+      "macromolecular_families": 5,
+      "families": [
+        "70S Ribosome",
+        "Native Translating Disomes/Polysomes",
+        "Free 50S",
+        "Free 30S",
+        "Thermosome (D8/C8)"
+      ],
+      "primary_maps": 35,
+      "focused_or_comp_maps": 16,
+      "phenix_models_full": 16,
+      "phenix_models_focused_domain": 1,
+      "honest_nogo_map_only_states": 16,
+      "novel_70S_states_beyond_paper": 3,
+      "free_50S_states": 7,
+      "free_30S_states": 7,
+      "thermosome_conformers": 4
+    },
+    "het1_nc_rep1": {
+      "macromolecular_families": 6,
+      "families": [
+        "70S Ribosome",
+        "Free 50S",
+        "Free 30S",
+        "Thermosome (D8/C1)",
+        "Novel ~550 kDa D3 Hollow Archaeal Cage",
+        "Qualitative Lipid Bilayer Tubules & Small/Med Enz."
+      ],
+      "deliverable_groups": 18,
+      "phenix_models_full": 12,
+      "phenix_models_focused_domain": 0,
+      "honest_nogo_map_only_groups": 4,
+      "novel_70S_states_beyond_paper": 0,
+      "free_50S_states": 6,
+      "free_30S_states": 2,
+      "thermosome_conformers": 2
+    }
+  },
+  "external_tool_usage_rep1": {
+    "het1_fc_rep1": {
+      "leopard_em": 18,
+      "topaz": 3,
+      "cryolo": 1,
+      "cryofilter": 0,
+      "cryodrgn": 36,
+      "relion": 163,
+      "relion_blush": 11,
+      "model_angelo": 37,
+      "hmmer_blast": 29,
+      "deepemhancer": 20,
+      "emready": 25,
+      "locscale": 0,
+      "phenix": 72,
+      "refmac5_ccp4": 99,
+      "chimerax": 86
+    },
+    "het1_nc_rep1": {
+      "leopard_em": 51,
+      "topaz": 58,
+      "cryolo": 28,
+      "cryofilter": 40,
+      "cryodrgn": 24,
+      "relion": 82,
+      "relion_blush": 14,
+      "model_angelo": 30,
+      "hmmer_blast": 13,
+      "deepemhancer": 2,
+      "emready": 9,
+      "locscale": 0,
+      "phenix": 33,
+      "refmac5_ccp4": 101,
+      "chimerax": 82
+    }
+  }
+}

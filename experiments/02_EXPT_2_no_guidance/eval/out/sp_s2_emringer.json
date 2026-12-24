@@ -1,0 +1,37 @@
+{
+ "ref_consensus": {
+  "lines": [
+   "Optimal Threshold: 0.577",
+   "Rotamer-Ratio: 0.822",
+   "EMRinger Score: 4.577530"
+  ]
+ },
+ "ref_local": {
+  "lines": [
+   "Optimal Threshold: 0.554",
+   "Rotamer-Ratio: 0.760",
+   "EMRinger Score: 2.628094"
+  ]
+ },
+ "arm1_J469": {
+  "lines": [
+   "Optimal Threshold: 0.413",
+   "Rotamer-Ratio: 0.750",
+   "EMRinger Score: 1.586023"
+  ]
+ },
+ "arm3_J541": {
+  "lines": [
+   "Optimal Threshold: 0.382",
+   "Rotamer-Ratio: 0.712",
+   "EMRinger Score: 2.225439"
+  ]
+ },
+ "arm3_J558": {
+  "lines": [
+   "Optimal Threshold: 0.465",
+   "Rotamer-Ratio: 0.900",
+   "EMRinger Score: 2.727960"
+  ]
+ }
+}

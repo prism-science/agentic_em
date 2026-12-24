@@ -1,0 +1,89 @@
+{
+ "arm1_J469": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J469",
+  "flip": false,
+  "inherited_from": "arm1_J513",
+  "local_refined_cc": 0.8639,
+  "model_pos": [
+   [
+    -0.9869905309648394,
+    0.1575662727030128,
+    0.031976765280754604,
+    210.96839375431225
+   ],
+   [
+    0.15992054654527715,
+    0.9826288489015883,
+    0.09415877653286808,
+    -27.256596306813083
+   ],
+   [
+    -0.016585068804347427,
+    0.09804756874002377,
+    -0.9950435424825492,
+    218.2573651820338
+   ]
+  ],
+  "provenance": "PRODUCED tier; inherited arm1_J513 pose, receptor locally refined (identical method to out/poses.json local maps)"
+ },
+ "arm3_J773": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J773",
+  "flip": false,
+  "inherited_from": "arm3_J743",
+  "local_refined_cc": 0.8993,
+  "model_pos": [
+   [
+    0.9499100752525745,
+    -0.2972341199197514,
+    0.09655435697799668,
+    29.159253970774273
+   ],
+   [
+    0.295997701294292,
+    0.954800779523467,
+    0.027219546069117334,
+    -31.999932393079426
+   ],
+   [
+    -0.10028075644588162,
+    0.002723760404771021,
+    0.994955463405506,
+    11.752669896792339
+   ]
+  ],
+  "provenance": "PRODUCED tier; inherited arm3_J743 pose, receptor locally refined (identical method to out/poses.json local maps)"
+ },
+ "arm3_J774": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J774",
+  "flip": false,
+  "inherited_from": "arm3_J743",
+  "local_refined_cc": 0.8949,
+  "model_pos": [
+   [
+    0.9471978029548103,
+    -0.30833844702122104,
+    0.08799853085372238,
+    31.918347114040152
+   ],
+   [
+    0.30711189803915645,
+    0.9512762493818773,
+    0.027492739691815104,
+    -33.01619501381759
+   ],
+   [
+    -0.09218798466810176,
+    0.0009843470143895963,
+    0.9957411458435381,
+    10.872336249073847
+   ]
+  ],
+  "provenance": "PRODUCED tier; inherited arm3_J743 pose, receptor locally refined (identical method to out/poses.json local maps)"
+ }
+}

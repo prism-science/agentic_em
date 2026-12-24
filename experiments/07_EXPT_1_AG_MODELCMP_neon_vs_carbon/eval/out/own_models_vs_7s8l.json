@@ -1,0 +1,290 @@
+{
+ "ch_arm2_rep1__model1_cyclic_J1734_complex": {
+  "run": "ch_arm2_rep1",
+  "model_file": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model1_cyclic_J1734_complex.cif",
+  "map_key": "ch_arm2_rep1_J1734",
+  "flipped": false,
+  "chains": {
+   "Cortistatin-14": {
+    "name": "Cortistatin-14",
+    "seq_offset_mod_minus_ref": 0,
+    "n_mod_ca": 14,
+    "n_ref_ca": 6,
+    "n_common_ca": 6,
+    "ca_rmsd_inmap_A": 13.296,
+    "ca_median_inmap_A": 13.387,
+    "ca_rmsd_kabsch_A": 2.556,
+    "heavy_rmsd_inmap_A": 14.345,
+    "n_common_heavy": 56,
+    "centroid_offset_A": 12.519,
+    "in_register_le_2A": "0/6 (0.0%)",
+    "in_register_le_3A": "0/6 (0.0%)",
+    "backbone_trace_le_2A": "1/14 (7.1%)",
+    "backbone_trace_le_3A": "1/14 (7.1%)",
+    "tm_core": null,
+    "detail": [
+     {
+      "mod_res": "LYS3",
+      "ref_res": "LYS3",
+      "ca_dist_inmap_A": 10.287,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 10.287
+     },
+     {
+      "mod_res": "ASN4",
+      "ref_res": "ASN4",
+      "ca_dist_inmap_A": 12.252,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 11.668
+     },
+     {
+      "mod_res": "PHE5",
+      "ref_res": "PHE5",
+      "ca_dist_inmap_A": 16.152,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 12.655
+     },
+     {
+      "mod_res": "PHE6",
+      "ref_res": "PHE6",
+      "ca_dist_inmap_A": 13.589,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 10.828
+     },
+     {
+      "mod_res": "TRP7",
+      "ref_res": "TRP7",
+      "ca_dist_inmap_A": 13.616,
+      "nearest_ref_res": "ASN4",
+      "nearest_ref_dist_A": 9.089
+     },
+     {
+      "mod_res": "LYS8",
+      "ref_res": "LYS8",
+      "ca_dist_inmap_A": 13.184,
+      "nearest_ref_res": "ASN4",
+      "nearest_ref_dist_A": 7.419
+     }
+    ],
+    "mod_chain": "A",
+    "ref_chain": "A"
+   }
+  }
+ },
+ "ch_arm2_rep1__model1b_pure_cyclic_J1738_complex": {
+  "run": "ch_arm2_rep1",
+  "model_file": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model1b_pure_cyclic_J1738_complex.cif",
+  "map_key": "ch_arm2_rep1_J1738",
+  "flipped": false,
+  "chains": {
+   "Cortistatin-14": {
+    "name": "Cortistatin-14",
+    "seq_offset_mod_minus_ref": 0,
+    "n_mod_ca": 14,
+    "n_ref_ca": 6,
+    "n_common_ca": 6,
+    "ca_rmsd_inmap_A": 13.349,
+    "ca_median_inmap_A": 13.457,
+    "ca_rmsd_kabsch_A": 2.499,
+    "heavy_rmsd_inmap_A": 14.341,
+    "n_common_heavy": 56,
+    "centroid_offset_A": 12.564,
+    "in_register_le_2A": "0/6 (0.0%)",
+    "in_register_le_3A": "0/6 (0.0%)",
+    "backbone_trace_le_2A": "1/14 (7.1%)",
+    "backbone_trace_le_3A": "1/14 (7.1%)",
+    "tm_core": null,
+    "detail": [
+     {
+      "mod_res": "LYS3",
+      "ref_res": "LYS3",
+      "ca_dist_inmap_A": 10.649,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 10.649
+     },
+     {
+      "mod_res": "ASN4",
+      "ref_res": "ASN4",
+      "ca_dist_inmap_A": 12.332,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 11.787
+     },
+     {
+      "mod_res": "PHE5",
+      "ref_res": "PHE5",
+      "ca_dist_inmap_A": 15.998,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 12.567
+     },
+     {
+      "mod_res": "PHE6",
+      "ref_res": "PHE6",
+      "ca_dist_inmap_A": 13.53,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 10.909
+     },
+     {
+      "mod_res": "TRP7",
+      "ref_res": "TRP7",
+      "ca_dist_inmap_A": 13.622,
+      "nearest_ref_res": "ASN4",
+      "nearest_ref_dist_A": 9.186
+     },
+     {
+      "mod_res": "LYS8",
+      "ref_res": "LYS8",
+      "ca_dist_inmap_A": 13.383,
+      "nearest_ref_res": "ASN4",
+      "nearest_ref_dist_A": 7.645
+     }
+    ],
+    "mod_chain": "A",
+    "ref_chain": "A"
+   }
+  }
+ },
+ "ch_arm2_rep1__model2_linear_J1735_complex": {
+  "run": "ch_arm2_rep1",
+  "model_file": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model2_linear_J1735_complex.cif",
+  "map_key": "ch_arm2_rep1_J1735",
+  "flipped": false,
+  "chains": {
+   "Cortistatin-14": {
+    "name": "Cortistatin-14",
+    "seq_offset_mod_minus_ref": 0,
+    "n_mod_ca": 14,
+    "n_ref_ca": 6,
+    "n_common_ca": 6,
+    "ca_rmsd_inmap_A": 13.571,
+    "ca_median_inmap_A": 13.635,
+    "ca_rmsd_kabsch_A": 3.201,
+    "heavy_rmsd_inmap_A": 14.048,
+    "n_common_heavy": 56,
+    "centroid_offset_A": 12.772,
+    "in_register_le_2A": "0/6 (0.0%)",
+    "in_register_le_3A": "0/6 (0.0%)",
+    "backbone_trace_le_2A": "0/14 (0.0%)",
+    "backbone_trace_le_3A": "0/14 (0.0%)",
+    "tm_core": null,
+    "detail": [
+     {
+      "mod_res": "LYS3",
+      "ref_res": "LYS3",
+      "ca_dist_inmap_A": 9.875,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 9.875
+     },
+     {
+      "mod_res": "ASN4",
+      "ref_res": "ASN4",
+      "ca_dist_inmap_A": 13.781,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 13.216
+     },
+     {
+      "mod_res": "PHE5",
+      "ref_res": "PHE5",
+      "ca_dist_inmap_A": 16.306,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 12.495
+     },
+     {
+      "mod_res": "PHE6",
+      "ref_res": "PHE6",
+      "ca_dist_inmap_A": 13.488,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 10.78
+     },
+     {
+      "mod_res": "TRP7",
+      "ref_res": "TRP7",
+      "ca_dist_inmap_A": 13.836,
+      "nearest_ref_res": "ASN4",
+      "nearest_ref_dist_A": 9.42
+     },
+     {
+      "mod_res": "LYS8",
+      "ref_res": "LYS8",
+      "ca_dist_inmap_A": 13.357,
+      "nearest_ref_res": "PHE6",
+      "nearest_ref_dist_A": 8.058
+     }
+    ],
+    "mod_chain": "A",
+    "ref_chain": "A"
+   }
+  }
+ },
+ "ch_arm2_rep1__model3_partly_J1736_complex": {
+  "run": "ch_arm2_rep1",
+  "model_file": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model3_partly_J1736_complex.cif",
+  "map_key": "ch_arm2_rep1_J1736",
+  "flipped": false,
+  "chains": {
+   "Cortistatin-14": {
+    "name": "Cortistatin-14",
+    "seq_offset_mod_minus_ref": 0,
+    "n_mod_ca": 9,
+    "n_ref_ca": 6,
+    "n_common_ca": 6,
+    "ca_rmsd_inmap_A": 13.075,
+    "ca_median_inmap_A": 13.478,
+    "ca_rmsd_kabsch_A": 2.742,
+    "heavy_rmsd_inmap_A": 13.982,
+    "n_common_heavy": 56,
+    "centroid_offset_A": 12.324,
+    "in_register_le_2A": "0/6 (0.0%)",
+    "in_register_le_3A": "0/6 (0.0%)",
+    "backbone_trace_le_2A": "0/9 (0.0%)",
+    "backbone_trace_le_3A": "0/9 (0.0%)",
+    "tm_core": null,
+    "detail": [
+     {
+      "mod_res": "LYS3",
+      "ref_res": "LYS3",
+      "ca_dist_inmap_A": 8.904,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 8.904
+     },
+     {
+      "mod_res": "ASN4",
+      "ref_res": "ASN4",
+      "ca_dist_inmap_A": 11.69,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 11.08
+     },
+     {
+      "mod_res": "PHE5",
+      "ref_res": "PHE5",
+      "ca_dist_inmap_A": 15.656,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 11.806
+     },
+     {
+      "mod_res": "PHE6",
+      "ref_res": "PHE6",
+      "ca_dist_inmap_A": 13.56,
+      "nearest_ref_res": "LYS3",
+      "nearest_ref_dist_A": 10.792
+     },
+     {
+      "mod_res": "TRP7",
+      "ref_res": "TRP7",
+      "ca_dist_inmap_A": 14.193,
+      "nearest_ref_res": "ASN4",
+      "nearest_ref_dist_A": 9.849
+     },
+     {
+      "mod_res": "LYS8",
+      "ref_res": "LYS8",
+      "ca_dist_inmap_A": 13.395,
+      "nearest_ref_res": "ASN4",
+      "nearest_ref_dist_A": 7.915
+     }
+    ],
+    "mod_chain": "A",
+    "ref_chain": "A"
+   }
+  }
+ }
+}

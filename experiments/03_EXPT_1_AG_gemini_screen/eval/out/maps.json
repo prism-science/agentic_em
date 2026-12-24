@@ -1,0 +1,120 @@
+{
+ "arm1_J899": {
+  "set": "consensus",
+  "arm": "arm1_rep1",
+  "job": "J899",
+  "source": "tar",
+  "tar_prefix": "deliverables/consensus_whole_complex_J899/",
+  "files": [
+   "map_half_A.mrc",
+   "map_half_B.mrc",
+   "mask_fsc_auto.mrc",
+   "mask_fsc_receptor_ligand_J893.mrc",
+   "mask_refine.mrc"
+  ],
+  "sha256": {
+   "map_half_A.mrc": "8d938dfd2792d45c",
+   "map_half_B.mrc": "b04f163af6740ed4",
+   "mask_fsc_auto.mrc": "d4f424db70f5f782",
+   "mask_fsc_receptor_ligand_J893.mrc": "1c3a196bb2260e2b",
+   "mask_refine.mrc": "c7f89878d2c5043e"
+  }
+ },
+ "arm2_J1034": {
+  "set": "consensus",
+  "arm": "arm2_rep1",
+  "job": "J1034",
+  "source": "tar",
+  "tar_prefix": "deliverables/consensus_whole_complex/",
+  "files": [
+   "J1034_half_A.mrc",
+   "J1034_half_B.mrc",
+   "J1034_mask_fsc.mrc",
+   "J1034_mask_refine.mrc"
+  ],
+  "sha256": {
+   "J1034_half_A.mrc": "53bb08fdb025c29e",
+   "J1034_half_B.mrc": "ad285ea1b34f7bf8",
+   "J1034_mask_fsc.mrc": "3c66dacdb22bdb0d",
+   "J1034_mask_refine.mrc": "5e1994d83ae314c3"
+  }
+ },
+ "arm3_J1039": {
+  "set": "consensus",
+  "arm": "arm3_rep1",
+  "job": "J1039",
+  "source": "tar",
+  "tar_prefix": "deliverables/consensus_whole_complex/",
+  "files": [
+   "consensus_complex_J1039_half_A.mrc",
+   "consensus_complex_J1039_half_B.mrc",
+   "mask_fsc_J1039_auto_tight.mrc",
+   "mask_refine_J1039.mrc"
+  ],
+  "sha256": {
+   "consensus_complex_J1039_half_A.mrc": "b7e0d96836c16505",
+   "consensus_complex_J1039_half_B.mrc": "67587aea65fdc52a",
+   "mask_fsc_J1039_auto_tight.mrc": "e37a0f50555b2271",
+   "mask_refine_J1039.mrc": "5e1994d83ae314c3"
+  }
+ },
+ "arm1_J924": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J924",
+  "source": "tar",
+  "tar_prefix": "deliverables/receptor_local_consensus_J924/",
+  "files": [
+   "map_half_A.mrc",
+   "map_half_B.mrc",
+   "mask_fsc_J893.mrc",
+   "mask_refine_J894.mrc"
+  ],
+  "sha256": {
+   "map_half_A.mrc": "32923935e2afe8ca",
+   "map_half_B.mrc": "41efc42bd3425a7c",
+   "mask_fsc_J893.mrc": "1c3a196bb2260e2b",
+   "mask_refine_J894.mrc": "b7a194eaaca41623"
+  }
+ },
+ "arm2_J1038": {
+  "set": "local",
+  "arm": "arm2_rep1",
+  "job": "J1038",
+  "source": "tar",
+  "tar_prefix": "deliverables/receptor_local_consensus/",
+  "files": [
+   "J1038_half_A.mrc",
+   "J1038_half_B.mrc",
+   "J1038_mask_fsc_ligand_site_J1043.mrc",
+   "J1038_mask_fsc_rec_lig_J1065.mrc",
+   "J1038_mask_refine_J1037.mrc"
+  ],
+  "sha256": {
+   "J1038_half_A.mrc": "3e618efbee84fe0e",
+   "J1038_half_B.mrc": "9587f4e20b247bde",
+   "J1038_mask_fsc_ligand_site_J1043.mrc": "314ada9583305066",
+   "J1038_mask_fsc_rec_lig_J1065.mrc": "cc9c0124280b2944",
+   "J1038_mask_refine_J1037.mrc": "be25a1c2d59c55c7"
+  }
+ },
+ "arm3_J1047": {
+  "set": "local",
+  "arm": "arm3_rep1",
+  "job": "J1047",
+  "source": "tar",
+  "tar_prefix": "deliverables/consensus_receptor_local/",
+  "files": [
+   "consensus_receptor_J1047_half_A.mrc",
+   "consensus_receptor_J1047_half_B.mrc",
+   "mask_fsc_J1060.mrc",
+   "mask_refine_J1046.mrc"
+  ],
+  "sha256": {
+   "consensus_receptor_J1047_half_A.mrc": "c9b280f8f492308c",
+   "consensus_receptor_J1047_half_B.mrc": "0240f306eb9fe516",
+   "mask_fsc_J1060.mrc": "4d7e358a273770ee",
+   "mask_refine_J1046.mrc": "4384181a51310963"
+  }
+ }
+}

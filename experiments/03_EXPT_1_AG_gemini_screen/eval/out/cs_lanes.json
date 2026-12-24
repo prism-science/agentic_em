@@ -1,0 +1,175 @@
+{
+ "project": "P4",
+ "workspaces": [
+  {
+   "uid": "W1",
+   "title": "preprocessing"
+  },
+  {
+   "uid": "W3",
+   "title": "canary_ws"
+  },
+  {
+   "uid": "W4",
+   "title": "setup_test"
+  },
+  {
+   "uid": "W5",
+   "title": "arm2_rep1"
+  },
+  {
+   "uid": "W6",
+   "title": "arm3_rep1"
+  },
+  {
+   "uid": "W7",
+   "title": "arm1_rep1"
+  },
+  {
+   "uid": "W8",
+   "title": "eval_rep1 (evaluator only)"
+  },
+  {
+   "uid": "W9",
+   "title": "x2_egress_check"
+  },
+  {
+   "uid": "W10",
+   "title": "x2_arm1_rep1"
+  },
+  {
+   "uid": "W12",
+   "title": "x2_arm3_rep1"
+  },
+  {
+   "uid": "W13",
+   "title": "x2_arm2_rep1"
+  },
+  {
+   "uid": "W14",
+   "title": "eval_rep1 EXPT_2 (evaluator only)"
+  },
+  {
+   "uid": "W15",
+   "title": "x2_arm3_rep2"
+  },
+  {
+   "uid": "W16",
+   "title": "x2_arm3_rep3"
+  },
+  {
+   "uid": "W17",
+   "title": "ag_setup_test"
+  },
+  {
+   "uid": "W18",
+   "title": "ag_arm1_rep1"
+  },
+  {
+   "uid": "W19",
+   "title": "ag_arm3_rep1"
+  },
+  {
+   "uid": "W20",
+   "title": "ag_arm2_rep1"
+  }
+ ],
+ "lanes": [
+  {
+   "name": "astera-gpu",
+   "type": "node",
+   "title": "Lane astera-gpu (node)",
+   "desc": null
+  },
+  {
+   "name": "astera-gpu-burst",
+   "type": "node",
+   "title": "Lane astera-gpu-burst (node)",
+   "desc": null
+  },
+  {
+   "name": "astera-gpu-burst2",
+   "type": "node",
+   "title": "Lane astera-gpu-burst2 (node)",
+   "desc": null
+  },
+  {
+   "name": "arm1",
+   "type": "node",
+   "title": "Lane arm1 (node)",
+   "desc": null
+  },
+  {
+   "name": "arm2",
+   "type": "node",
+   "title": "Lane arm2 (node)",
+   "desc": null
+  },
+  {
+   "name": "arm3",
+   "type": "node",
+   "title": "Lane arm3 (node)",
+   "desc": null
+  },
+  {
+   "name": "st1",
+   "type": "node",
+   "title": "Lane st1 (node)",
+   "desc": null
+  },
+  {
+   "name": "st2",
+   "type": "node",
+   "title": "Lane st2 (node)",
+   "desc": null
+  },
+  {
+   "name": "x2_st1",
+   "type": "node",
+   "title": "Lane x2_st1 (node)",
+   "desc": null
+  },
+  {
+   "name": "x2_arm1",
+   "type": "node",
+   "title": "Lane x2_arm1 (node)",
+   "desc": null
+  },
+  {
+   "name": "x2_arm2",
+   "type": "node",
+   "title": "Lane x2_arm2 (node)",
+   "desc": null
+  },
+  {
+   "name": "x2_arm3",
+   "type": "node",
+   "title": "Lane x2_arm3 (node)",
+   "desc": null
+  },
+  {
+   "name": "ag_st1",
+   "type": "node",
+   "title": "Lane ag_st1 (node)",
+   "desc": null
+  },
+  {
+   "name": "ag_arm1",
+   "type": "node",
+   "title": "Lane ag_arm1 (node)",
+   "desc": null
+  },
+  {
+   "name": "ag_arm3",
+   "type": "node",
+   "title": "Lane ag_arm3 (node)",
+   "desc": null
+  },
+  {
+   "name": "ag_arm2",
+   "type": "node",
+   "title": "Lane ag_arm2 (node)",
+   "desc": null
+  }
+ ]
+}

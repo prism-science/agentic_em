@@ -1,0 +1,89 @@
+{
+ "arm1": {
+  "points": [
+   {
+    "n": 136627,
+    "res_A": 2.7982
+   },
+   {
+    "n": 341567,
+    "res_A": 2.6101
+   },
+   {
+    "n": 683134,
+    "res_A": 2.4691
+   },
+   {
+    "n": 1366267,
+    "res_A": 2.3727
+   }
+  ],
+  "slope_inv_d2_per_lnN": 0.02195503686564833,
+  "B_A2": 91.09526949277296,
+  "r2": 0.9983418922747861,
+  "res_at_full_stack_A": 2.3727,
+  "n_full_stack": 1366267,
+  "res_at_equal_N_A": 2.3727,
+  "equal_N": 1366267,
+  "equal_N_is_own_full_stack": true,
+  "method": "B = 2 / slope of (1/d^2) vs ln N over the arm's own 10/25/50/100 % subsets, one fixed NU protocol per subset; d = Section-A masked phase-randomisation-corrected FSC 0.143"
+ },
+ "arm2": {
+  "points": [
+   {
+    "n": 178691,
+    "res_A": 2.715
+   },
+   {
+    "n": 446727,
+    "res_A": 2.5484
+   },
+   {
+    "n": 893454,
+    "res_A": 2.437
+   },
+   {
+    "n": 1786909,
+    "res_A": 2.3161
+   }
+  ],
+  "slope_inv_d2_per_lnN": 0.021849238426027335,
+  "B_A2": 91.53637124567015,
+  "r2": 0.9959327466540171,
+  "res_at_full_stack_A": 2.3161,
+  "n_full_stack": 1786909,
+  "res_at_equal_N_A": 2.3467,
+  "equal_N": 1366267,
+  "equal_N_is_own_full_stack": false,
+  "method": "B = 2 / slope of (1/d^2) vs ln N over the arm's own 10/25/50/100 % subsets, one fixed NU protocol per subset; d = Section-A masked phase-randomisation-corrected FSC 0.143"
+ },
+ "arm3": {
+  "points": [
+   {
+    "n": 192787,
+    "res_A": 2.7277
+   },
+   {
+    "n": 481968,
+    "res_A": 2.5207
+   },
+   {
+    "n": 963937,
+    "res_A": 2.4321
+   },
+   {
+    "n": 1927874,
+    "res_A": 2.2986
+   }
+  ],
+  "slope_inv_d2_per_lnN": 0.023202121161098,
+  "B_A2": 86.19901543111128,
+  "r2": 0.9922497852250228,
+  "res_at_full_stack_A": 2.2986,
+  "n_full_stack": 1927874,
+  "res_at_equal_N_A": 2.3457,
+  "equal_N": 1366267,
+  "equal_N_is_own_full_stack": false,
+  "method": "B = 2 / slope of (1/d^2) vs ln N over the arm's own 10/25/50/100 % subsets, one fixed NU protocol per subset; d = Section-A masked phase-randomisation-corrected FSC 0.143"
+ }
+}

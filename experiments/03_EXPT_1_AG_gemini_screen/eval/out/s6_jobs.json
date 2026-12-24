@@ -1,0 +1,1382 @@
+{
+ "project": "P4",
+ "workspace": "W21",
+ "jobs": {
+  "imp_arm1_ctrl_focus": {
+   "uid": "J1145",
+   "type": "import_volumes",
+   "title": "eval_ag s6 import arm1_focus_solvent_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1_ag_s6/arm1_focus_solvent_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 1.1375
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "imp_arm1_ctrl_solv": {
+   "uid": "J1146",
+   "type": "import_volumes",
+   "title": "eval_ag s6 import arm1_solv_plus_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1_ag_s6/arm1_solv_plus_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 1.1375
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "imp_arm2_ctrl_focus": {
+   "uid": "J1147",
+   "type": "import_volumes",
+   "title": "eval_ag s6 import arm2_focus_solvent_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1_ag_s6/arm2_focus_solvent_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 0.91
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "imp_arm2_ctrl_solv": {
+   "uid": "J1148",
+   "type": "import_volumes",
+   "title": "eval_ag s6 import arm2_solv_plus_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1_ag_s6/arm2_solv_plus_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 0.91
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "imp_arm3_ctrl_focus": {
+   "uid": "J1149",
+   "type": "import_volumes",
+   "title": "eval_ag s6 import arm3_focus_solvent_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1_ag_s6/arm3_focus_solvent_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 0.91
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "imp_arm3_ctrl_solv": {
+   "uid": "J1150",
+   "type": "import_volumes",
+   "title": "eval_ag s6 import arm3_solv_plus_ctrl.mrc",
+   "params": {
+    "volume_blob_path": "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_imports/eval_rep1_ag_s6/arm3_solv_plus_ctrl.mrc",
+    "volume_out_name": "mask",
+    "volume_psize": 0.91
+   },
+   "inputs": {},
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t1_arm1_ctrl_class": {
+   "uid": "J1151",
+   "type": "class_3D",
+   "title": "eval_ag s6 test1b arm1 CONTROL: J945 params, focus mask in solvent",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 623033188,
+    "random_seed_default": 623033188,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J924.particles",
+    "mask": "J1146.imported_mask_1",
+    "mask_focus": "J1145.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm1_ctrl_c0": {
+   "uid": "J1152",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 0 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_0"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm1_ctrl_c1": {
+   "uid": "J1153",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 1 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm1_ctrl_c2": {
+   "uid": "J1154",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 2 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_2"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm1_ctrl_c3": {
+   "uid": "J1155",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 3 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_3"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm1_ctrl_c4": {
+   "uid": "J1156",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 4 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_4"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm1_ctrl_c5": {
+   "uid": "J1157",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 5 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_5"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm1_ctrl_c6": {
+   "uid": "J1158",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 6 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_6"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm1_ctrl_c7": {
+   "uid": "J1159",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 7 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_7"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm1_ctrl_c8": {
+   "uid": "J1160",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 8 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_8"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm1_ctrl_c9": {
+   "uid": "J1161",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm1 CONTROL class 9 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1151.particles_class_9"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm2_ctrl_class": {
+   "uid": "J1162",
+   "type": "class_3D",
+   "title": "eval_ag s6 test1b arm2 CONTROL: J1044 params, focus mask in solvent",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 4242,
+    "random_seed_default": 2106155306,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1038.particles",
+    "mask": "J1148.imported_mask_1",
+    "mask_focus": "J1147.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm2_ctrl_c0": {
+   "uid": "J1163",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 0 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_0"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm2_ctrl_c1": {
+   "uid": "J1164",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 1 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm2_ctrl_c2": {
+   "uid": "J1165",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 2 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_2"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm2_ctrl_c3": {
+   "uid": "J1166",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 3 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_3"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm2_ctrl_c4": {
+   "uid": "J1167",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 4 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_4"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm2_ctrl_c5": {
+   "uid": "J1168",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 5 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_5"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm2_ctrl_c6": {
+   "uid": "J1169",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 6 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_6"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm2_ctrl_c7": {
+   "uid": "J1170",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 7 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_7"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm2_ctrl_c8": {
+   "uid": "J1171",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 8 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_8"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm2_ctrl_c9": {
+   "uid": "J1172",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm2 CONTROL class 9 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1162.particles_class_9"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm3_ctrl_class": {
+   "uid": "J1173",
+   "type": "class_3D",
+   "title": "eval_ag s6 test1b arm3 CONTROL: J1100 params, focus mask in solvent",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 6,
+    "class3D_target_res": 4.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 0.4,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "PCA",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.3,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 1992509187,
+    "random_seed_default": 1992509187,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1047.particles",
+    "mask": "J1150.imported_mask_1",
+    "mask_focus": "J1149.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t1_arm3_ctrl_c0": {
+   "uid": "J1174",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm3 CONTROL class 0 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1173.particles_class_0"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t1_arm3_ctrl_c1": {
+   "uid": "J1175",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm3 CONTROL class 1 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1173.particles_class_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm3_ctrl_c2": {
+   "uid": "J1176",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm3 CONTROL class 2 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1173.particles_class_2"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t1_arm3_ctrl_c3": {
+   "uid": "J1177",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm3 CONTROL class 3 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1173.particles_class_3"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t1_arm3_ctrl_c4": {
+   "uid": "J1178",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm3 CONTROL class 4 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1173.particles_class_4"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t1_arm3_ctrl_c5": {
+   "uid": "J1179",
+   "type": "homo_reconstruct",
+   "title": "eval_ag s6 test1b arm3 CONTROL class 5 half-maps",
+   "params": {
+    "compute_use_ssd": false
+   },
+   "inputs": {
+    "particles": "J1173.particles_class_5"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t5_arm1_split": {
+   "uid": "J1180",
+   "type": "particle_sets",
+   "title": "eval_ag s6 test5 arm1 50/50 split (683,133 each)",
+   "params": {
+    "set_split_num": 2,
+    "set_split_size": 683133,
+    "set_split_random": true
+   },
+   "inputs": {
+    "particles_A": "J924.particles"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t5_arm1_half0": {
+   "uid": "J1181",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm1 J945 params on random half 0",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 623033188,
+    "random_seed_default": 623033188,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1180.split_0",
+    "mask": "J894.imported_mask_1",
+    "mask_focus": "J944.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t5_arm1_half1": {
+   "uid": "J1182",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm1 J945 params on random half 1",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 623033188,
+    "random_seed_default": 623033188,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1180.split_1",
+    "mask": "J894.imported_mask_1",
+    "mask_focus": "J944.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t5_arm1_seed1": {
+   "uid": "J1183",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm1 J945 params fresh seed 10853",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 10853,
+    "random_seed_default": 623033188,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J924.particles",
+    "mask": "J894.imported_mask_1",
+    "mask_focus": "J944.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t5_arm1_seed2": {
+   "uid": "J1184",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm1 J945 params fresh seed 20853",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 20853,
+    "random_seed_default": 623033188,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J924.particles",
+    "mask": "J894.imported_mask_1",
+    "mask_focus": "J944.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t5_arm2_split": {
+   "uid": "J1185",
+   "type": "particle_sets",
+   "title": "eval_ag s6 test5 arm2 50/50 split (893,454 each)",
+   "params": {
+    "set_split_num": 2,
+    "set_split_size": 893454,
+    "set_split_random": true
+   },
+   "inputs": {
+    "particles_A": "J1038.particles"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t5_arm2_half0": {
+   "uid": "J1186",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm2 J1044 params on random half 0",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 4242,
+    "random_seed_default": 2106155306,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1185.split_0",
+    "mask": "J1038.mask",
+    "mask_focus": "J1043.mask"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t5_arm2_half1": {
+   "uid": "J1187",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm2 J1044 params on random half 1",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 4242,
+    "random_seed_default": 2106155306,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1185.split_1",
+    "mask": "J1038.mask",
+    "mask_focus": "J1043.mask"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t5_arm2_seed1": {
+   "uid": "J1188",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm2 J1044 params fresh seed 10853",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 10853,
+    "random_seed_default": 2106155306,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1038.particles",
+    "mask": "J1038.mask",
+    "mask_focus": "J1043.mask"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t5_arm2_seed2": {
+   "uid": "J1189",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm2 J1044 params fresh seed 20853",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 10,
+    "class3D_target_res": 3.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 1.0,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "simple",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.0,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 20853,
+    "random_seed_default": 2106155306,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1038.particles",
+    "mask": "J1038.mask",
+    "mask_focus": "J1043.mask"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "t5_arm3_split": {
+   "uid": "J1190",
+   "type": "particle_sets",
+   "title": "eval_ag s6 test5 arm3 50/50 split (963,937 each)",
+   "params": {
+    "set_split_num": 2,
+    "set_split_size": 963937,
+    "set_split_random": true
+   },
+   "inputs": {
+    "particles_A": "J1047.particles"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t5_arm3_half0": {
+   "uid": "J1191",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm3 J1100 params on random half 0",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 6,
+    "class3D_target_res": 4.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 0.4,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "PCA",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.3,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 1992509187,
+    "random_seed_default": 1992509187,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1190.split_0",
+    "mask": "J1046.imported_mask_1",
+    "mask_focus": "J1059.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t5_arm3_half1": {
+   "uid": "J1192",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm3 J1100 params on random half 1",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 6,
+    "class3D_target_res": 4.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 0.4,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "PCA",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.3,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 1992509187,
+    "random_seed_default": 1992509187,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1190.split_1",
+    "mask": "J1046.imported_mask_1",
+    "mask_focus": "J1059.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "t5_arm3_seed1": {
+   "uid": "J1193",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm3 J1100 params fresh seed 10853",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 6,
+    "class3D_target_res": 4.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 0.4,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "PCA",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.3,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 10853,
+    "random_seed_default": 1992509187,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1047.particles",
+    "mask": "J1046.imported_mask_1",
+    "mask_focus": "J1059.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "t5_arm3_seed2": {
+   "uid": "J1194",
+   "type": "class_3D",
+   "title": "eval_ag s6 test5 arm3 J1100 params fresh seed 20853",
+   "params": {
+    "prepare_window_dataset": true,
+    "prepare_window_inner_radius": 0.85,
+    "prepare_window_outer_radius": 0.99,
+    "class3D_N_K": 6,
+    "class3D_target_res": 4.5,
+    "class3D_mixing": false,
+    "class3D_oem_epochs": 2,
+    "class3D_oem_batch_size": 20000,
+    "class3D_online_em_lr_init": 0.4,
+    "class3D_symmetry": "C1",
+    "class3D_gen_solvent": true,
+    "class3D_fsc_reg": true,
+    "class3D_assignment_conv_percent": 2.0,
+    "class3D_rms_conv": true,
+    "class3D_rms_conv_thresh": 0.01,
+    "class3D_max_final_iters": 25,
+    "class3D_use_scales": "optimal",
+    "class3D_init_res": 20.0,
+    "class3D_init_mode": "PCA",
+    "class3D_N_ik": 1000,
+    "class3D_PCA_num_reconstructions": 100,
+    "class3D_PCA_num_components": 2,
+    "class3D_filter_hp_order": 8.0,
+    "class3D_online_em_lr_hl": 50.0,
+    "class3D_mask_thresh_factor": 0.2,
+    "class3D_mask_near_ang": 10.0,
+    "class3D_mask_far_ang": 20.0,
+    "class3D_mask_use_abs": false,
+    "class3D_force_resplit": false,
+    "class3D_force_hard_class": false,
+    "class3D_class_anneal_beta": 0.3,
+    "class3D_class_anneal_beta_tune": false,
+    "class3D_class_anneal_beta_tune_essf": 0.75,
+    "class3D_class_anneal_end": 50.0,
+    "class3D_static_noise_model": false,
+    "class3D_use_anisomag": true,
+    "class3D_zip_volumes": true,
+    "class3D_plot_iters": 10,
+    "class3D_diagnostic_plots": true,
+    "class3D_num_particles_consensus": 100000,
+    "class3D_reorder_classes": false,
+    "random_seed": 20853,
+    "random_seed_default": 1992509187,
+    "compute_use_ssd": false,
+    "generate_intermediate_results": false,
+    "class3D_oem_output_iters": 0,
+    "class3D_dist_plots": false
+   },
+   "inputs": {
+    "particles": "J1047.particles",
+    "mask": "J1046.imported_mask_1",
+    "mask_focus": "J1059.imported_mask_1"
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  }
+ }
+}

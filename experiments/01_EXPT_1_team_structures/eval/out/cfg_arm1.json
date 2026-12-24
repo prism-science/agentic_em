@@ -1,0 +1,106 @@
+{
+ "model": "eval_rep1/ref/7S8L.cif",
+ "out": "eval_rep1/out/metrics_arm1.json",
+ "maps": {
+  "arm1_J203": {
+   "h1": "eval_rep1/maps/arm1/deliverables/parent_all_particles_J203/J203_local_refine_half_A.mrc",
+   "h2": "eval_rep1/maps/arm1/deliverables/parent_all_particles_J203/J203_local_refine_half_B.mrc",
+   "model_pos": [
+    [
+     -0.9718334624281011,
+     0.18362183449278313,
+     -0.1477252214133174,
+     253.47426211229228
+    ],
+    [
+     -0.16106721473462926,
+     -0.9750998179823029,
+     -0.1524392230161158,
+     296.1485406091913
+    ],
+    [
+     -0.1720380357054816,
+     -0.12435186104410526,
+     0.9772100867629441,
+     62.654017460005264
+    ]
+   ],
+   "flip": true
+  },
+  "arm1_poolA_ring": {
+   "h1": "eval_rep1/maps/arm1/deliverables/poolA_ring/poolA_ring_half_A.mrc",
+   "h2": "eval_rep1/maps/arm1/deliverables/poolA_ring/poolA_ring_half_B.mrc",
+   "model_pos": [
+    [
+     -0.9718334624281011,
+     0.18362183449278313,
+     -0.1477252214133174,
+     253.47426211229228
+    ],
+    [
+     -0.16106721473462926,
+     -0.9750998179823029,
+     -0.1524392230161158,
+     296.1485406091913
+    ],
+    [
+     -0.1720380357054816,
+     -0.12435186104410526,
+     0.9772100867629441,
+     62.654017460005264
+    ]
+   ],
+   "flip": true
+  },
+  "arm1_poolB_compact": {
+   "h1": "eval_rep1/maps/arm1/deliverables/poolB_compact/poolB_compact_half_A.mrc",
+   "h2": "eval_rep1/maps/arm1/deliverables/poolB_compact/poolB_compact_half_B.mrc",
+   "model_pos": [
+    [
+     -0.9718334624281011,
+     0.18362183449278313,
+     -0.1477252214133174,
+     253.47426211229228
+    ],
+    [
+     -0.16106721473462926,
+     -0.9750998179823029,
+     -0.1524392230161158,
+     296.1485406091913
+    ],
+    [
+     -0.1720380357054816,
+     -0.12435186104410526,
+     0.9772100867629441,
+     62.654017460005264
+    ]
+   ],
+   "flip": true
+  },
+  "arm1_poolC_diffuse": {
+   "h1": "eval_rep1/maps/arm1/deliverables/poolC_diffuse/poolC_diffuse_half_A.mrc",
+   "h2": "eval_rep1/maps/arm1/deliverables/poolC_diffuse/poolC_diffuse_half_B.mrc",
+   "model_pos": [
+    [
+     -0.9718334624281011,
+     0.18362183449278313,
+     -0.1477252214133174,
+     253.47426211229228
+    ],
+    [
+     -0.16106721473462926,
+     -0.9750998179823029,
+     -0.1524392230161158,
+     296.1485406091913
+    ],
+    [
+     -0.1720380357054816,
+     -0.12435186104410526,
+     0.9772100867629441,
+     62.654017460005264
+    ]
+   ],
+   "flip": true
+  }
+ }
+}

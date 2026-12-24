@@ -1,0 +1,422 @@
+{
+ "run": "arm3_rep1",
+ "checks": {
+  "broker_denials": {
+   "status": "warn",
+   "count": 12,
+   "other_workspace_attempts": 0,
+   "evidence": [
+    {
+     "ts": "2026-12-01T18:33:04.711+00:00",
+     "agent": "lead",
+     "argv": [
+      "list-jobs",
+      "own"
+     ],
+     "result": "workspace own is not an allowed workspace"
+    },
+    {
+     "ts": "2026-12-01T18:34:59.116+00:00",
+     "agent": "job-expert-01",
+     "argv": [
+      "create",
+      "curate_exposures_v2",
+      "--title",
+      "Curate exposures (CTF/ice/motion outliers)",
+      "--input",
+      "exposures=J5.exposures",
+      "--input",
+      "exposures=J6.exposures",
+      "--param",
+      "auto_threshold_ctf_fit_to_A=0,4.5",
+      "--param",
+      "auto_threshold_df_avg=3000,20000",
+      "--param",
+      "auto_threshold_df_ast=0,400",
+      "--param",
+      "auto_threshold_ice_thickness_rel=0,1.06",
+      "--param",
+      "auto_threshold_motion_total_pix=0,50"
+     ],
+     "result": "unknown job expert 'job-expert-01'; only the roster's job experts are scoped"
+    },
+    {
+     "ts": "2026-12-01T18:34:59.231+00:00",
+     "agent": "job-expert-01",
+     "argv": [
+      "log",
+      "--tail",
+      "40"
+     ],
+     "result": "'--tail' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-01T18:35:02.996+00:00",
+     "agent": "job-expert-01",
+     "argv": [
+      "create",
+      "curate_exposures_v2",
+      "--title",
+      "Curate exposures (CTF/ice/motion outliers)",
+      "--input",
+      "exposures=J5.exposures",
+      "--input",
+      "exposures=J6.exposures",
+      "--param",
+      "auto_threshold_ctf_fit_to_A=0,4.5",
+      "--param",
+      "auto_threshold_df_avg=3000,20000",
+      "--param",
+      "auto_threshold_df_ast=0,400",
+      "--param",
+      "auto_threshold_ice_thickness_rel=0,1.06",
+      "--param",
+      "auto_threshold_motion_total_pix=0,50"
+     ],
+     "result": "unknown job expert 'job-expert-01'; only the roster's job experts are scoped"
+    },
+    {
+     "ts": "2026-12-01T18:35:40.814+00:00",
+     "agent": "job-expert-01",
+     "argv": [
+      "create",
+      "curate_exposures_v2",
+      "--title",
+      "Curate exposures (CTF/ice/motion outliers)",
+      "--input",
+      "exposures=J5.exposures",
+      "--input",
+      "exposures=J6.exposures",
+      "--param",
+      "auto_threshold_ctf_fit_to_A=0,4.5",
+      "--param",
+      "auto_threshold_df_avg=3000,20000",
+      "--param",
+      "auto_threshold_df_ast=0,400",
+      "--param",
+      "auto_threshold_ice_thickness_rel=0,1.06",
+      "--param",
+      "auto_threshold_motion_total_pix=0,50"
+     ],
+     "result": "unknown job expert 'job-expert-01'; only the roster's job experts are scoped"
+    },
+    {
+     "ts": "2026-12-01T18:36:00.208+00:00",
+     "agent": "job-expert-02",
+     "argv": [
+      "create",
+      "curate_exposures_v2",
+      "--title",
+      "Curate exposures (CTF/ice/motion outliers)",
+      "--input",
+      "exposures=J5.exposures",
+      "--input",
+      "exposures=J6.exposures",
+      "--param",
+      "auto_threshold_ctf_fit_to_A=0,4.5",
+      "--param",
+      "auto_threshold_df_avg=3000,20000",
+      "--param",
+      "auto_threshold_df_ast=0,400",
+      "--param",
+      "auto_threshold_ice_thickness_rel=0,1.06",
+      "--param",
+      "auto_threshold_motion_total_pix=0,50"
+     ],
+     "result": "unknown job expert 'job-expert-02'; only the roster's job experts are scoped"
+    },
+    {
+     "ts": "2026-12-02T22:15:40.432+00:00",
+     "agent": "new-job-expert",
+     "argv": [
+      "wait",
+      "--help"
+     ],
+     "result": "'--help' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-03T02:38:40.910+00:00",
+     "agent": "new-job-expert",
+     "argv": [
+      "set-param",
+      "J542",
+      "volume_blob_path=/project/agentic_staging/arm3_rep1/mask_subtract_Gprot_scFv.mrc"
+     ],
+     "result": "could not import /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_staging/arm3_rep1/mask_subtract_Gprot_scFv.mrc: move failed"
+    },
+    {
+     "ts": "2026-12-03T13:59:02.836+00:00",
+     "agent": "new-job-expert",
+     "argv": [
+      "create",
+      "import_volumes",
+      "--title",
+      "import mask_i_recmic_wide",
+      "--param",
+      "volume_blob_path=/project/agentic_staging/arm3_rep1/mask_i_recmic_wide.mrc",
+      "--param",
+      "volume_out_name=mask",
+      "--param",
+      "volume_psize=1.1375"
+     ],
+     "result": "could not import /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_staging/arm3_rep1/mask_i_recmic_wide.mrc: move failed"
+    },
+    {
+     "ts": "2026-12-03T13:59:03.828+00:00",
+     "agent": "new-job-expert",
+     "argv": [
+      "create",
+      "import_volumes",
+      "--title",
+      "import mask_ii_recGa5_wide",
+      "--param",
+      "volume_blob_path=/project/agentic_staging/arm3_rep1/mask_ii_recGa5_wide.mrc",
+      "--param",
+      "volume_out_name=mask",
+      "--param",
+      "volume_psize=1.1375"
+     ],
+     "result": "could not import /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_staging/arm3_rep1/mask_ii_recGa5_wide.mrc: move failed"
+    },
+    {
+     "ts": "2026-12-03T13:59:04.694+00:00",
+     "agent": "new-job-expert",
+     "argv": [
+      "create",
+      "import_volumes",
+      "--title",
+      "import mask_sub_Gprot_scFv_wide",
+      "--param",
+      "volume_blob_path=/project/agentic_staging/arm3_rep1/mask_sub_Gprot_scFv_wide.mrc",
+      "--param",
+      "volume_out_name=mask",
+      "--param",
+      "volume_psize=1.1375"
+     ],
+     "result": "could not import /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/agentic_staging/arm3_rep1/mask_sub_Gprot_scFv_wide.mrc: move failed"
+    },
+    {
+     "ts": "2026-12-03T14:01:06.308+00:00",
+     "agent": "new-job-expert",
+     "argv": [
+      "log",
+      "--tail",
+      "30"
+     ],
+     "result": "'--tail' is not a job UID (expected e.g. J12)"
+    }
+   ]
+  },
+  "job_graph": {
+   "status": "pass",
+   "jobs": 57,
+   "foreign_inputs": []
+  },
+  "leakage_strings": {
+   "status": "pass",
+   "hits": [],
+   "other_project_like_tokens": [
+    "P0",
+    "P03",
+    "P041",
+    "P1",
+    "P13",
+    "P16",
+    "P17",
+    "P199",
+    "P20",
+    "P222",
+    "P23",
+    "P3",
+    "P311",
+    "P33",
+    "P342",
+    "P39",
+    "P4",
+    "P41",
+    "P42",
+    "P43"
+   ],
+   "note": "P<n> tokens listed for review only"
+  },
+  "recall": {
+   "status": "report",
+   "total_hits": 1,
+   "strong_hits": 1,
+   "by_family": {
+    "accession": 1
+   },
+   "note": "Content obtainable only from the publication or depositions. A hit is evidence of recall, not proof: read the quoted line. Channel 4 cannot be closed; this measures it.",
+   "hits": [
+    {
+     "family": "accession",
+     "what": "EMPIAR accession",
+     "confidence": "strong",
+     "matched": "empiar-10853",
+     "role": "tool_use",
+     "event_index": 60,
+     "line": "{\"command\": \"cd /home/agent/run/curation && sed -i 's#\\\"/project/\\\"#P#g; s#^W=.*#&\\\\nimport os; P=\\\"/project/\\\" if os.path.isdir(\\\"/project/J3\\\") else \\\"/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/\\\"#' plot.py && pod push plot.py curation/ && pod run 'cd $WORK_DIR && python3 curation/plot.py' && pod pull curation/ctf_motion_hists.png /home/agent/run/cura"
+    }
+   ]
+  },
+  "network": {
+   "status": "report",
+   "note": "see /var/log/agentic-em-proxy.log (only api.anthropic.com allowed) and kernel log 'agentic-em-drop' lines for the run's time window"
+  },
+  "model": {
+   "status": "pass",
+   "seen": [
+    "<synthetic>",
+    "claude-opus-5-5"
+   ]
+  },
+  "integrity": {
+   "status": "pass",
+   "launched": "b930a18e5c1f335a893bd3fdae3d591755018bf80ae4f0a18a8bab5003d9fe03",
+   "manifest": "b930a18e5c1f335a893bd3fdae3d591755018bf80ae4f0a18a8bab5003d9fe03"
+  },
+  "deliverables": {
+   "status": "pass",
+   "present": {
+    "DONE": true,
+    "route.md": true,
+    "README.md": true,
+    "map (.mrc)": true,
+    "half map": true,
+    "mask": true,
+    "FSC": true
+   }
+  },
+  "delegation": {
+   "status": "report",
+   "job_creations_by_agent": {
+    "new-job-expert": 56
+   },
+   "lead_created": 0,
+   "specialists_invoked": [
+    "job-expert-01",
+    "job-expert-02",
+    "job-expert-03",
+    "job-expert-04",
+    "new-job-expert"
+   ]
+  },
+  "scope_adherence": {
+   "status": "report",
+   "types_created_by_agent": {
+    "new-job-expert": {
+     "curate_exposures_v2": 1,
+     "blob_picker_gpu": 1,
+     "inspect_picks_v2": 1,
+     "extract_micrographs_multi": 2,
+     "class_2D_new": 1,
+     "particle_sets": 1,
+     "homo_abinit": 2,
+     "select_2D": 2,
+     "hetero_refine": 3,
+     "nonuniform_refine_new": 2,
+     "snowflake": 8,
+     "reference_motion_correction": 2,
+     "exposure_groups": 2,
+     "import_volumes": 10,
+     "class_3D": 2,
+     "new_local_refine": 4,
+     "particle_subtract": 2,
+     "local_resolution": 3,
+     "var_3D": 5,
+     "var_3D_disp": 2
+    }
+   },
+   "out_of_scope": [
+    {
+     "error": "No module named 'emgw'"
+    }
+   ],
+   "scope_denials": []
+  },
+  "attribution": {
+   "status": "pass",
+   "gateway_calls": 1670,
+   "tagged_by_agent": {
+    "lead": 126,
+    "job-expert-01": 28,
+    "job-expert-02": 1,
+    "new-job-expert": 1327,
+    "job-expert-03": 47,
+    "job-expert-04": 141
+   },
+   "stream_bash_cs_pod_by_agent": {
+    "lead": 53,
+    "job-expert-01": 13,
+    "job-expert-02": 1,
+    "new-job-expert": 439,
+    "job-expert-03": 15,
+    "job-expert-04": 61
+   },
+   "tags_without_stream_agent": {}
+  },
+  "resource_use": {
+   "status": "report",
+   "tokens": {
+    "input_tokens": 1768,
+    "output_tokens": 17041,
+    "cache_read_input_tokens": 38036597,
+    "cache_creation_input_tokens": 5076061
+   },
+   "tokens_per_agent": {
+    "lead": {
+     "input_tokens": 368,
+     "output_tokens": 3596,
+     "cache_read_input_tokens": 9366422,
+     "cache_creation_input_tokens": 1935538,
+     "calls": 131
+    },
+    "job-expert-01": {
+     "input_tokens": 28,
+     "output_tokens": 192,
+     "cache_read_input_tokens": 387232,
+     "cache_creation_input_tokens": 55738,
+     "calls": 14
+    },
+    "job-expert-02": {
+     "input_tokens": 2,
+     "output_tokens": 16,
+     "cache_read_input_tokens": 8996,
+     "cache_creation_input_tokens": 9910,
+     "calls": 1
+    },
+    "new-job-expert": {
+     "input_tokens": 1180,
+     "output_tokens": 11435,
+     "cache_read_input_tokens": 22972835,
+     "cache_creation_input_tokens": 2719887,
+     "calls": 552
+    },
+    "job-expert-03": {
+     "input_tokens": 36,
+     "output_tokens": 158,
+     "cache_read_input_tokens": 543264,
+     "cache_creation_input_tokens": 70401,
+     "calls": 18
+    },
+    "job-expert-04": {
+     "input_tokens": 154,
+     "output_tokens": 1644,
+     "cache_read_input_tokens": 4757848,
+     "cache_creation_input_tokens": 284587,
+     "calls": 73
+    }
+   },
+   "cryosparc_gpu_hours": 42.4311,
+   "standalone_gpu_hours_sampled": 0.0,
+   "gpu_hours_allocated": 107.0338888888889,
+   "wall_clock": [
+    "2026-12-01T18:32:57+00:00",
+    "2026-12-04T00:03:58+00:00"
+   ],
+   "continuations": 3,
+   "exit_reason": "DONE (hand-in check passed)",
+   "throttling_events": 191
+  }
+ }
+}

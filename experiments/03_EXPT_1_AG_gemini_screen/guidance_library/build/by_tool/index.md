@@ -1,0 +1,32 @@
+# Guidance by tool
+
+- `general.md` — General context and principles
+- `relion.md` — RELION
+- `manually_curate_exposures.md` — Manually Curate Exposures
+- `micrograph_denoiser.md` — Micrograph Denoiser
+- `micrograph_junk_detector.md` — Micrograph Junk Detector
+- `cryofilter.md` — cryoFILTER
+- `blob_picker.md` — Blob Picker
+- `inspect_picks.md` — Inspect Picks
+- `template_picker.md` — Template Picker
+- `topaz.md` — Topaz
+- `cryolo.md` — crYOLO
+- `extract_from_micrographs.md` — Extract from Micrographs
+- `remove_duplicate_particles.md` — Remove Duplicate Particles
+- `2d_classification.md` — 2D Classification
+- `heterogeneous_refinement.md` — Heterogeneous Refinement
+- `ab_initio_reconstruction.md` — Ab-Initio Reconstruction
+- `non_uniform_refinement.md` — Non-Uniform Refinement
+- `orientation_diagnostics.md` — Orientation Diagnostics
+- `rebalance_orientations.md` — Rebalance Orientations
+- `subset_particles_by_statistic.md` — Subset Particles by Statistic
+- `global_ctf_refinement.md` — Global CTF Refinement
+- `local_ctf_refinement.md` — Local CTF Refinement
+- `reference_based_motion_correction.md` — Reference Based Motion Correction
+- `local_refinement.md` — Local Refinement
+- `chimerax.md` — ChimeraX
+- `3d_classification.md` — 3D Classification
+- `cryodrgn.md` — cryoDRGN
+- `validation_fsc.md` — Validation (FSC)
+- `sharpening_tools.md` — Sharpening Tools
+- `phenix.md` — Phenix

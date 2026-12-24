@@ -1,0 +1,67 @@
+# EXPT_MON_wExplicitAdds site facts — isolated from EXPT_1, EXPT_2, EXPT_1_AG, and EXPT_MON.
+# NEVER put secrets here.
+
+control_host:
+  kind: workstation
+  hostname: <workstation>
+  repo_path: <AGENTIC_EM_ROOT>
+  supervisor: "systemd user services (agentic-em-monx-gateway, agentic-em-monx-monitor, agentic-em-monx-launcher); runs are transient user units agentic-em-monx-<run>-<n>"
+  notify: none
+
+cryosparc:
+  version: v5.1.2
+  web_url: https://cryosparc.example.org
+  master_host: cryosparc-master-0.cryosparc-master.diffuse.svc.cluster.local
+  base_port: 61000
+  project_uid: P4
+  project_dir: /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2
+  preprocessing_workspace_title: preprocessing
+  preprocessing_workspace_uid: W1
+  preprocessing_output_jobs: "J5 (session 20210311, J1->J3) and J6 (session 20210312, J2->J4), patch_ctf_estimation_multi"
+  lanes: "mon_e2x (EXPT_2 explicit-adds arm2m, cryosparc-worker-monx2-0); test: mon_xst (cryosparc-worker-monxst-0)"
+
+access:
+  actl_cluster_or_namespace: "context astera (kctl.example.org:6443), namespace diffuse"
+
+pods:
+  scope: arm
+  name_pattern: "statefulset cryosparc-worker-monx2 (2 x H200); test cryosparc-worker-monxst"
+  gpus: 2
+  gpu_model: NVIDIA H200 (143771 MiB)
+  cpu_cores: 24
+  ram_gb: 240
+  image: "registry.example.org/library/cryosparc:v5.0.7-ubuntu22.04-2026-11-12@sha256:2e39ffc16a110f8830dcb0bfe237639846e1da953d51eab6e8424c236b5cdc7c + CRYOSPARC_VERSION=v5.1.2"
+
+paths:
+  raw_movies_dir: /mnt/cryosparc-data/raw/EMPIAR-10853/
+  work_root: /mnt/diffuse-shared/agentic_EM/EXPT_MON_wExplicitAdds/runs
+  tools_dir: /mnt/diffuse-shared/agentic_EM/EXPT_1/tools
+
+agent_cli:
+  cli: agy
+  binary: harness/local/agy/1.5.25
+  version: "1.5.25"
+  model: gemini-4-neon-high
+  monitor_model: gemini-4-neon-high
+
+isolation:
+  local_sandbox: "bubblewrap (--unshare-all) inside transient user systemd unit agentic-em-monx-<run>-<n> (CPUQuota=400%, MemoryMax=16G, TasksMax=4096)"
+  monitor_sandbox: "separate host-side service (agentic-em-monx-monitor) invoking persistent agy 1.5.25 inside its own read-only bwrap sandbox with NO cs, NO pod, NO shell, NO write/edit/web tools"
+  api_egress: "HTTPS_PROXY=http://127.0.0.1:3128 -> per-run egress socket -> emgw/egress.py (4 Google/Antigravity API hosts on port 443 only)"
+  expt2_deidentification: "enabled for ALL runs in EXPT_MON_wExplicitAdds: gateway outbound/inbound aliasing, pod /project + /data/movies sandbox binds (real paths absent from agent-exec namespace), outbound monitor snapshot & steering-note banned-token filtering"
+  exec_path_pinning: "emgw/execpin.py canonical Topaz/DeepEMhancer paths enforced"
+
+# ── Copied into TOOLS.md (de-identified EXPT_2 surface) ──────────────────────
+agent_facing_expt2:
+  project_name: X2_C14
+  cryosparc_version: v5.1.2
+  cryosparc_client: "the `cs` command on your PATH (run `cs help`)"
+  pod_client: "the `pod` command on your PATH (run `pod help`)"
+  gpu_count: 2
+  gpu_model: NVIDIA H200 (141 GB)
+  lanes: "your own lane only; `cs queue J` picks it automatically (`cs info` shows its name)"
+  preprocessed_micrographs_dir: "/project/J3/motioncorrected and .../J4/motioncorrected (read only; CTF results in J5, J6)"
+  raw_movies_dir: "/data/movies/ (read only)"
+  python_env: "`python3` in your pod (Python 3.12.16 with numpy, scipy, pandas, matplotlib, mrcfile, starfile, scikit-image, cryosparc-tools 5.0.3 for offline .cs files)"
+  pod_cpu_ram: "24 CPU cores, 240 GiB RAM (shared between your commands and your CryoSPARC jobs)"
+  pod_scratch: "/scratch in your pod (node-local NVMe, private to you)"

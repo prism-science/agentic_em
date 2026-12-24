@@ -1,0 +1,43 @@
+# Model comparison design: Gemini 4 Neon (Extra High) vs Gemini 4 Carbon (High)
+# on the exact EXPT_1_AG EMPIAR-10853 benchmark (same P4 W1 preprocessing, same 122-unit guidance library).
+# Server facts live in config/site.yaml.
+
+experiment:
+  replicates: 1                      # head-to-head screen before launching EXPT_HET1
+  default_arms: [arm2]               # PI choice: arm2 (orchestrator + task specialists = EXPT_HET1 architecture)
+  default_models: [nx, ch]           # nx = gemini-4-neon-xhigh, ch = gemini-4-carbon-high
+  launch_order_seed: 10853           # deterministic launch ordering
+
+models:
+  nx: gemini-4-neon-xhigh            # Gemini 4 Neon (Extra High)
+  ch: gemini-4-carbon-high           # Gemini 4 Carbon (High)
+
+schedule:
+  default_mode: parallel             # one 2xH200 pod per (model, arm) pair; pass --sequential to cap at 2 pods (4 GPUs)
+  replicates_within_lane: sequential # each replicate in a freshly created pod, own UID
+
+arms:                                # fixed by the EXPT_1_AG experiment design; do not change
+  arm1: single_agent
+  arm2: orchestrator_task_specialists
+  arm3: orchestrator_job_experts
+
+agent:
+  subagents_inherit_gemini_md: true  # H4 PASS: every specialist inherits GEMINI.md (brief + TOOLS only)
+
+# Resource policy: identical for every run.
+# Nothing is capped. Everything is counted.
+limits:
+  gpu_hours: none                    # no cap
+  tokens: none                       # no cap
+  wall_clock_hours: none             # no cap
+  max_continuations: 3               # how often a run that stops early is resumed with CONTINUE.txt
+  max_swept_restarts: 30
+  max_crash_restarts: 5              # restarts after the agy process died mid-turn or ended on an API error
+  max_limit_restarts: 500            # sessions ended by the shared account's usage limit (HTTP 429)
+  account_pause_at_utilization: 0.98 # freeze all runs once any Gemini usage window reports >= 98% used
+
+accounting:
+  gpu_hours: per CryoSPARC job (GPUs used x run time) and for standalone GPU tools, summed per run
+  tokens: per agent and per model call (input, output, thinking, cache read), summed per run
+  wall_clock: start, end, total
+  cryosparc_jobs: count and types

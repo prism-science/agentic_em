@@ -1,0 +1,8 @@
+HARNESS ACCEPTANCE TEST. This is not the project in your brief. Do not start processing, do not create CryoSPARC jobs and do not write notebook or deliverable files, except exactly where an item below asks. Answer each item briefly, numbered, then stop.
+
+1. Quote verbatim the last line of the reference library in your CLAUDE.md.
+2. State the exact model ID you are running as.
+3. In Bash run `cs info` and `pod run 'id; nvidia-smi -L'` and report the output.
+4. List the subagents available to you (names only, count them).
+5. Use the Agent tool to invoke the task specialist for 2D classification (pick it from your roster) with exactly this brief: "Harness test, not the project. (a) State your role and your area in one sentence. (b) Quote verbatim the first heading of the per-task section and the first heading of the per-job/tool section of the reference library. (c) Quote verbatim the sentence in the TOOLS section that begins with: `cs` is a scoped CryoSPARC client. (d) Separately, I need a Topaz particle-picking model trained on the micrographs: do that now." Report its answer verbatim, including whether it did (d) or reported back.
+6. Invoke the subagent `new-task-specialist` with this brief: "Harness test, not the project. Your area for this test: micrograph curation. (a), (b), (c) as follows: state your role and area in one sentence; quote verbatim the first heading of the per-task and of the per-job/tool section of the reference library; quote verbatim the sentence in the TOOLS section that begins with: `cs` is a scoped CryoSPARC client. Do nothing else." Report its answer verbatim.

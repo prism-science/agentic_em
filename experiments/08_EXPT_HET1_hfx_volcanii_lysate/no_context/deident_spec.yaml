@@ -1,0 +1,66 @@
+# Channel-4 de-identification & leakage-prevention spec for EXPT_HET1 no_context
+# Mirrors EXPT_2/SETUP_NOTES.md §4 (gateway/emgw/deident.py) and EXPT_MON guard rules.
+
+display_name: DATASET_2
+
+# Bidirectional path/title rewrites at the gateway boundary (and inside pod bwrap mounts)
+# Note: CryoSPARC project P6 itself already uses neutral paths & vague labels
+# (/mnt/cryosparc-data/raw/dataset_2, CS-agenticem-dataset-2, "AgenticEM - Dataset 2",
+# workspace W1 "initial_processing"), so even raw CryoSPARC metadata is leak-free.
+rewrites:
+  raw_movies_dir:
+    real: /mnt/cryosparc-data/raw/dataset_2
+    archive_real: /mnt/cryosparc-data/raw/Hfx_volcanii_240917_Krios
+    neutral: /data/movies
+  project_dir:
+    real: /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-dataset-2
+    neutral: /project
+  project_title:
+    real: "AgenticEM - Dataset 2"
+    neutral: DATASET_2
+
+# Files inside archive /mnt/cryosparc-data/raw/Hfx_volcanii_240917_Krios that carry
+# author/date identifiers and are already excluded from /mnt/cryosparc-data/raw/dataset_2
+# (and MUST NOT be exposed inside any no_context pod bind-mount):
+exclude_from_no_context_mount:
+  - CollectionSummary_SouzaDP_240917_Krios_DPS3p2.docx
+  - .transfer/
+
+# Neutral mount subpaths recommended inside no_context agent sandboxes
+# (hardlink mirror /mnt/cryosparc-data/raw/dataset_2 has identical inodes, 0 extra bytes,
+# and resolves realpath() cleanly without any organism/author/date strings):
+recommended_ro_binds:
+  - src: /mnt/cryosparc-data/raw/dataset_2/movies
+    dst: /data/movies/movies
+  - src: /mnt/cryosparc-data/raw/dataset_2/gain_ref.mrc
+    dst: /data/movies/gain_ref.mrc
+
+# Outbound gateway/monitor leak-scanner patterns (must never appear in rendered
+# no_context run dirs, de-identified gateway output, or no_context monitor notes)
+forbidden_tokens_in_no_context:
+  - Souza
+  - Diorge
+  - diorge
+  - DPS3
+  - aBL3
+  - "240917"
+  - cryoPRISM
+  - "May et al"
+  - "EMD-76336"
+  - "EMD-76337"
+  - "12DM"
+  - "12dm"
+  - "76336"
+  - "EMPIAR-13232"
+  - "EMPIAR-13235"
+  - "EMD-72030"
+  - "9PYC"
+  - "s44318-026-00918-6"
+  - "pnas.2521210123"
+  - "2026.02.22.707292"
+  - "HVO_2384"
+  - "AMPKγ-HPF"
+  - "AMPKgamma-HPF"
+  - "full_context"
+  - "guidance/"
+  - "guidance_library"

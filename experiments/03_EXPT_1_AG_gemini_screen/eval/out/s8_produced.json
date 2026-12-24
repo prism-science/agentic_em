@@ -1,0 +1,208 @@
+{
+ "arm1": {
+  "n_scoreable_maps": 7,
+  "n_delivered": 2,
+  "best_delivered_A": 2.355265668148468,
+  "best_produced_A": 2.355265668148468,
+  "gap_A": 0.0,
+  "undelivered_better_than_delivered": [],
+  "all": [
+   {
+    "uid": "J899",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.355265668148468,
+    "title": "Consensus NU-Refine 3 (RBMC 1.367M, scale_min, dynma",
+    "delivered": true,
+    "completed_at": "2026-12-08T17:49:56.272000Z"
+   },
+   {
+    "uid": "J875",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.597385604093765,
+    "title": "Consensus NU-Refine 2 (Curated 1.37M + Global CTF B ",
+    "delivered": false,
+    "completed_at": "2026-12-08T10:31:41.572000Z"
+   },
+   {
+    "uid": "J924",
+    "type": "new_local_refine",
+    "res_A": 2.7022372685180183,
+    "title": "Local Refine Receptor TMD+Ligand (RBMC J899, J894 ma",
+    "delivered": true,
+    "completed_at": "2026-12-08T19:07:32.698000Z"
+   },
+   {
+    "uid": "J936",
+    "type": "new_local_refine",
+    "res_A": 2.703621627130674,
+    "title": "Local Refine Receptor TMD+Ligand (Subtracted J899, J",
+    "delivered": false,
+    "completed_at": "2026-12-08T20:01:29.688000Z"
+   },
+   {
+    "uid": "J961",
+    "type": "new_local_refine",
+    "res_A": 2.84852774708455,
+    "title": "Local Refine Polish: Cyclic-Ordered State (c7+c0+c1,",
+    "delivered": false,
+    "completed_at": "2026-12-08T21:13:53.281000Z"
+   },
+   {
+    "uid": "J900",
+    "type": "new_local_refine",
+    "res_A": 2.894342672252966,
+    "title": "Local Refine Pilot on J875 (J894 receptor mask, prio",
+    "delivered": false,
+    "completed_at": "2026-12-08T17:51:33.273000Z"
+   },
+   {
+    "uid": "J864",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.9353427342113427,
+    "title": "Consensus NU-Refine 1 (320->256px, scale_min, dynmas",
+    "delivered": false,
+    "completed_at": "2026-12-08T08:45:12.030000Z"
+   }
+  ]
+ },
+ "arm2": {
+  "n_scoreable_maps": 7,
+  "n_delivered": 2,
+  "best_delivered_A": 2.2838078982894316,
+  "best_produced_A": 2.2838078982894316,
+  "gap_A": 0.0,
+  "undelivered_better_than_delivered": [],
+  "all": [
+   {
+    "uid": "J1034",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.2838078982894316,
+    "title": "Post-RBMC Consensus NU Refine (1.788M unbinned 320px",
+    "delivered": true,
+    "completed_at": "2026-12-09T08:08:05.155000Z"
+   },
+   {
+    "uid": "J949",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.580192000049761,
+    "title": "Consensus NU Refine 3 - Global CTF VarB (J940) + on-",
+    "delivered": false,
+    "completed_at": "2026-12-08T21:28:48.819000Z"
+   },
+   {
+    "uid": "J1038",
+    "type": "new_local_refine",
+    "res_A": 2.6520482417053834,
+    "title": "Receptor TMD + Cortistatin-14 Focused Local Refineme",
+    "delivered": true,
+    "completed_at": "2026-12-09T10:46:29.210000Z"
+   },
+   {
+    "uid": "J1058",
+    "type": "new_local_refine",
+    "res_A": 2.850658279607334,
+    "title": "Gentle Local Refine Test \u2014 State 2 Linear Ordered (J",
+    "delivered": false,
+    "completed_at": "2026-12-09T13:55:32.001000Z"
+   },
+   {
+    "uid": "J1057",
+    "type": "new_local_refine",
+    "res_A": 2.8879221832241915,
+    "title": "Gentle Local Refine Test \u2014 State 1a Circular Ordered",
+    "delivered": false,
+    "completed_at": "2026-12-09T13:54:56.193000Z"
+   },
+   {
+    "uid": "J935",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.910957818167347,
+    "title": "Consensus NU Refine 2 - Curated 1.79M (J932: dedup +",
+    "delivered": false,
+    "completed_at": "2026-12-08T18:51:29.589000Z"
+   },
+   {
+    "uid": "J898",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.91814280172341,
+    "title": "Consensus NU Refine 1 (2.61M J897 ptcls, J892 c0 ini",
+    "delivered": false,
+    "completed_at": "2026-12-08T17:24:51.742000Z"
+   }
+  ]
+ },
+ "arm3": {
+  "n_scoreable_maps": 8,
+  "n_delivered": 2,
+  "best_delivered_A": 2.2769717532796516,
+  "best_produced_A": 2.2769717532796516,
+  "gap_A": 0.0,
+  "undelivered_better_than_delivered": [],
+  "all": [
+   {
+    "uid": "J1039",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.2769717532796516,
+    "title": "Consensus NU-Refine 4 (RBMC 1.93M unbinned 320px 0.9",
+    "delivered": true,
+    "completed_at": "2026-12-09T11:13:34.960000Z"
+   },
+   {
+    "uid": "J1016",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.539561276240417,
+    "title": "Consensus NU-Refine 3 (J1009 1.93M GlobalCTF-B, ref ",
+    "delivered": false,
+    "completed_at": "2026-12-09T01:31:50.574000Z"
+   },
+   {
+    "uid": "J1047",
+    "type": "new_local_refine",
+    "res_A": 2.6047529605333697,
+    "title": "Local Refinement 1: MRGPRX2 TMD + pocket (J1039 1.93",
+    "delivered": true,
+    "completed_at": "2026-12-09T13:40:30.031000Z"
+   },
+   {
+    "uid": "J1015",
+    "type": "homo_reconstruct",
+    "res_A": 2.6077023063974814,
+    "title": "Homo Reconstruct: Global CTF Variant B (J1009: tilt+",
+    "delivered": false,
+    "completed_at": "2026-12-08T23:02:29.802000Z"
+   },
+   {
+    "uid": "J1018",
+    "type": "homo_reconstruct",
+    "res_A": 2.63827687233402,
+    "title": "Homo Reconstruct: Local CTF Test (J1017 <- J1009+J10",
+    "delivered": false,
+    "completed_at": "2026-12-08T23:29:45.410000Z"
+   },
+   {
+    "uid": "J1014",
+    "type": "homo_reconstruct",
+    "res_A": 2.83215464213425,
+    "title": "Homo Reconstruct: Global CTF Variant A (J1008: tilt+",
+    "delivered": false,
+    "completed_at": "2026-12-08T23:02:28.819000Z"
+   },
+   {
+    "uid": "J953",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.8986613220303976,
+    "title": "Consensus NU-Refine 1 (J941 3.02M 256px, scale_min=o",
+    "delivered": false,
+    "completed_at": "2026-12-08T21:20:10.534000Z"
+   },
+   {
+    "uid": "J1006",
+    "type": "nonuniform_refine_new",
+    "res_A": 2.900281395617886,
+    "title": "Consensus NU-Refine 2 (J1005 1.93M curated, RH ref J",
+    "delivered": false,
+    "completed_at": "2026-12-08T22:24:10.141000Z"
+   }
+  ]
+ }
+}

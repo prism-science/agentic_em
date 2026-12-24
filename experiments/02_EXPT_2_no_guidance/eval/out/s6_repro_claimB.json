@@ -1,0 +1,76 @@
+{
+ "arm1": {
+  "claim_job": "J472",
+  "main_axis": [
+   0.9642,
+   0.1208,
+   -0.2359
+  ],
+  "n_classes": 8,
+  "class_coord": {
+   "0": -0.6574,
+   "1": -1.0359,
+   "2": 0.6856,
+   "3": -0.4936,
+   "4": 0.8286,
+   "5": 1.2913,
+   "6": -1.1515,
+   "7": 0.5329
+  },
+  "own_second_classification": null,
+  "note": "arm ran no like-for-like repeat of its own; that leg of test 5 is absent",
+  "reruns": {
+   "half0": {
+    "job": "J694",
+    "n_common": 391748,
+    "spearman_rho": -0.0438,
+    "n_classes": 8
+   },
+   "half1": {
+    "job": "J695",
+    "n_common": 391752,
+    "spearman_rho": 0.0611,
+    "n_classes": 8
+   }
+  },
+  "median_rho": 0.0086,
+  "threshold": 0.3,
+  "test5_pass": false,
+  "artifact_trigger_rho_lt_0.10": true
+ },
+ "arm2": {
+  "claim_job": "J552",
+  "main_axis": [
+   -0.7442,
+   0.626,
+   -0.2331
+  ],
+  "n_classes": 4,
+  "class_coord": {
+   "0": -6.1501,
+   "1": -7.6329,
+   "2": 16.7601,
+   "3": -2.9771
+  },
+  "own_second_classification": null,
+  "note": "arm ran no like-for-like repeat of its own; that leg of test 5 is absent",
+  "reruns": {
+   "half0": {
+    "job": "J697",
+    "n_common": 433000,
+    "spearman_rho": -0.013,
+    "n_classes": 4
+   },
+   "half1": {
+    "job": "J698",
+    "n_common": 432998,
+    "spearman_rho": 0.188,
+    "n_classes": 4
+   }
+  },
+  "median_rho": 0.0875,
+  "threshold": 0.3,
+  "test5_pass": false,
+  "artifact_trigger_rho_lt_0.10": true
+ }
+}

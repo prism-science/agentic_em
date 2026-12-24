@@ -1,0 +1,212 @@
+{
+ "arm1_p10": {
+  "uid": "J604",
+  "arm": "arm1",
+  "n": 78208,
+  "files": [
+   "J604_005_volume_map_half_A.mrc",
+   "J604_005_volume_map_half_B.mrc",
+   "J604_005_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J604_005_volume_map_half_A.mrc": "66947c9890bb5cda",
+   "J604_005_volume_map_half_B.mrc": "6f78376555de0b22",
+   "J604_005_volume_mask_fsc.mrc": "e34be8f91697e343"
+  }
+ },
+ "arm1_p100": {
+  "uid": "J609",
+  "arm": "arm1",
+  "n": 782079,
+  "files": [
+   "J609_006_volume_map_half_A.mrc",
+   "J609_006_volume_map_half_B.mrc",
+   "J609_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J609_006_volume_map_half_A.mrc": "b549841603298aa7",
+   "J609_006_volume_map_half_B.mrc": "4f4876947023faa1",
+   "J609_006_volume_mask_fsc.mrc": "29ccd420815883b4"
+  }
+ },
+ "arm1_p25": {
+  "uid": "J606",
+  "arm": "arm1",
+  "n": 195520,
+  "files": [
+   "J606_006_volume_map_half_A.mrc",
+   "J606_006_volume_map_half_B.mrc",
+   "J606_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J606_006_volume_map_half_A.mrc": "366c4e42f49fdfb4",
+   "J606_006_volume_map_half_B.mrc": "9e8c97b3d4d8e404",
+   "J606_006_volume_mask_fsc.mrc": "3a4270848b794deb"
+  }
+ },
+ "arm1_p50": {
+  "uid": "J608",
+  "arm": "arm1",
+  "n": 391040,
+  "files": [
+   "J608_006_volume_map_half_A.mrc",
+   "J608_006_volume_map_half_B.mrc",
+   "J608_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J608_006_volume_map_half_A.mrc": "514f72d66fba4456",
+   "J608_006_volume_map_half_B.mrc": "550db47c0f94581a",
+   "J608_006_volume_mask_fsc.mrc": "f008a0b22e7f4e3d"
+  }
+ },
+ "arm2_eqN": {
+  "uid": "J618",
+  "arm": "arm2",
+  "n": 782079,
+  "files": [
+   "J618_007_volume_map_half_A.mrc",
+   "J618_007_volume_map_half_B.mrc",
+   "J618_007_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J618_007_volume_map_half_A.mrc": "2923d12089867ef7",
+   "J618_007_volume_map_half_B.mrc": "0248917a872ddfd7",
+   "J618_007_volume_mask_fsc.mrc": "82c15d9be21872cf"
+  }
+ },
+ "arm2_p10": {
+  "uid": "J611",
+  "arm": "arm2",
+  "n": 86683,
+  "files": [
+   "J611_004_volume_map_half_A.mrc",
+   "J611_004_volume_map_half_B.mrc",
+   "J611_004_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J611_004_volume_map_half_A.mrc": "4ab6574ff51aff6b",
+   "J611_004_volume_map_half_B.mrc": "b42ab133f637c959",
+   "J611_004_volume_mask_fsc.mrc": "c0d8827033335cba"
+  }
+ },
+ "arm2_p100": {
+  "uid": "J616",
+  "arm": "arm2",
+  "n": 866832,
+  "files": [
+   "J616_006_volume_map_half_A.mrc",
+   "J616_006_volume_map_half_B.mrc",
+   "J616_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J616_006_volume_map_half_A.mrc": "109821fbfa13bd2c",
+   "J616_006_volume_map_half_B.mrc": "a53f3af3617c5e44",
+   "J616_006_volume_mask_fsc.mrc": "ba10025c02b15eaf"
+  }
+ },
+ "arm2_p25": {
+  "uid": "J613",
+  "arm": "arm2",
+  "n": 216708,
+  "files": [
+   "J613_006_volume_map_half_A.mrc",
+   "J613_006_volume_map_half_B.mrc",
+   "J613_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J613_006_volume_map_half_A.mrc": "2c37acfa1cfb9444",
+   "J613_006_volume_map_half_B.mrc": "3ad29034ac34dfd8",
+   "J613_006_volume_mask_fsc.mrc": "89a5ab7107cd817b"
+  }
+ },
+ "arm2_p50": {
+  "uid": "J615",
+  "arm": "arm2",
+  "n": 433416,
+  "files": [
+   "J615_006_volume_map_half_A.mrc",
+   "J615_006_volume_map_half_B.mrc",
+   "J615_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J615_006_volume_map_half_A.mrc": "38b1918dfc63323e",
+   "J615_006_volume_map_half_B.mrc": "bef257bd2d4e478d",
+   "J615_006_volume_mask_fsc.mrc": "2b89881727f030c0"
+  }
+ },
+ "arm3_eqN": {
+  "uid": "J837",
+  "arm": "arm3",
+  "n": 782079,
+  "files": [
+   "J837_006_volume_map_half_A.mrc",
+   "J837_006_volume_map_half_B.mrc",
+   "J837_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J837_006_volume_map_half_A.mrc": "0f0683853d4abd23",
+   "J837_006_volume_map_half_B.mrc": "9fd5a8d216323a88",
+   "J837_006_volume_mask_fsc.mrc": "ef8954905ce17b7e"
+  }
+ },
+ "arm3_p10": {
+  "uid": "J830",
+  "arm": "arm3",
+  "n": 172778,
+  "files": [
+   "J830_006_volume_map_half_A.mrc",
+   "J830_006_volume_map_half_B.mrc",
+   "J830_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J830_006_volume_map_half_A.mrc": "390cd2c56c9db4a2",
+   "J830_006_volume_map_half_B.mrc": "47f78c3465eaa77d",
+   "J830_006_volume_mask_fsc.mrc": "1a83f82723958cea"
+  }
+ },
+ "arm3_p100": {
+  "uid": "J835",
+  "arm": "arm3",
+  "n": 1727781,
+  "files": [
+   "J835_006_volume_map_half_A.mrc",
+   "J835_006_volume_map_half_B.mrc",
+   "J835_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J835_006_volume_map_half_A.mrc": "46508a580c8bfb07",
+   "J835_006_volume_map_half_B.mrc": "588c87a9b27dc97f",
+   "J835_006_volume_mask_fsc.mrc": "05d01c84b5e0f814"
+  }
+ },
+ "arm3_p25": {
+  "uid": "J832",
+  "arm": "arm3",
+  "n": 431945,
+  "files": [
+   "J832_006_volume_map_half_A.mrc",
+   "J832_006_volume_map_half_B.mrc",
+   "J832_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J832_006_volume_map_half_A.mrc": "13adb6146cc6381c",
+   "J832_006_volume_map_half_B.mrc": "ea82e9d750d05065",
+   "J832_006_volume_mask_fsc.mrc": "bff43fb6871b2012"
+  }
+ },
+ "arm3_p50": {
+  "uid": "J834",
+  "arm": "arm3",
+  "n": 863890,
+  "files": [
+   "J834_006_volume_map_half_A.mrc",
+   "J834_006_volume_map_half_B.mrc",
+   "J834_006_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J834_006_volume_map_half_A.mrc": "efddb11cc9e59aea",
+   "J834_006_volume_map_half_B.mrc": "2f1a6ac49faed20e",
+   "J834_006_volume_mask_fsc.mrc": "d017010ab985f4d9"
+  }
+ }
+}

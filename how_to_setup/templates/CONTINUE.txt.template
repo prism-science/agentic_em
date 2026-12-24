@@ -1,0 +1,5 @@
+Your previous session paused or ended before completion. Please pick up right where you left off:
+
+1. Read your lab notebook at `{WORK_DIR}/notebook.md`.
+2. Check the live status of your CryoSPARC workspace (`{CS_AGENT_WS}`) and any files under `{WORK_DIR}` / `{WORK_DIR}/deliverables/`.
+3. Resume executing the plan with your task specialists until all deliverables are complete and verified, then create `DONE`.

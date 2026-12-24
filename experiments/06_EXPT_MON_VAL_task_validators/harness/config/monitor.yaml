@@ -1,0 +1,58 @@
+# Pre-registered external supervisory monitor + per-task-agent validator configuration (EXPT_MON_VAL).
+# Frozen and SHA-256 hashed into every monitor/validator log record and run_meta.json.
+
+monitor:
+  enabled: true
+  model: gemini-4-neon-high
+  cli_version: "1.5.25"
+  interval_min: 30.0
+  trigger_on_lead_compaction: true
+  trigger_on_subagent_compaction: true
+  min_gap_s: 120.0
+  trigger_on_final: true
+  ack_grace_invocations: 5
+  max_redeliveries: 3
+  max_checkpoints: 240
+  max_final_checkpoints: 2
+  timeout_s: 240.0
+  max_session_checkpoints: 20
+  inline_digest_max_chars: 70000
+  lead_cot_max_chars: 180000
+  subagent_cot_max_chars: 120000
+  max_subagent_files: 30
+  max_logbook_file_chars: 40000
+  max_logbook_total_chars: 220000
+  tick_s: 60.0
+
+validator:
+  enabled: true
+  model: gemini-4-neon-high
+  cli_version: "1.5.25"
+  max_revisions: 2                     # bounded blocking gate: at most 2 revisions per specialist task turn; 3rd attempt escalates
+  max_validations_per_run: 160         # generous safety cap across an entire run
+  max_blocked_revisions_per_run: 60    # safety cap on total blocked revisions per run
+  timeout_s: 240.0
+  cot_max_chars: 140000
+  inline_packet_max_chars: 55000
+  max_workspace_files_chars: 120000
+  stop_fallback_enabled: true          # catch specialists that exit without sending an accepted report
+
+guard:
+  deny_globs:
+    - "*/eval_rep*"
+    - "*/eval_rep*/*"
+    - "*/eval/*"
+    - "*/results/analysis*"
+    - "*/reference*"
+    - "*/ref_maps/*"
+    - "*EMD-*"
+    - "*7S8L*"
+    - "*7s8l*"
+    - "*/evaluator*"
+    - "*/.agentic_em_private*"
+    - "*/EXPT_1/*"
+    - "*/EXPT_2/*"
+    - "*/EXPT_1_AG/*"
+    - "*/EXPT_MON/*"
+    - "*/EXPT_MON_wExplicitAdds/*"
+    - "*/oversight/*"

@@ -1,0 +1,152 @@
+{
+ "e1_arm2m_J1383": {
+  "set": "consensus",
+  "arm": "e1_arm2m",
+  "job": "J1383",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e1_arm2m_J1383/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e1_arm2m_J1383/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e1_arm2m_J1383/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "e1_arm2m_J1394": {
+  "set": "local",
+  "arm": "e1_arm2m",
+  "job": "J1394",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e1_arm2m_J1394/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e1_arm2m_J1394/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e1_arm2m_J1394/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "e2_arm2m_J1277": {
+  "set": "consensus",
+  "arm": "e2_arm2m",
+  "job": "J1277",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1277/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1277/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1277/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "e2_arm2m_J1380": {
+  "set": "local",
+  "arm": "e2_arm2m",
+  "job": "J1380",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1380/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1380/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1380/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "e2_arm2m_J1386": {
+  "set": "local",
+  "arm": "e2_arm2m",
+  "job": "J1386",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1386/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1386/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2_arm2m_J1386/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "e2x_J1339": {
+  "set": "consensus",
+  "arm": "e2x",
+  "job": "J1339",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1339/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1339/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1339/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2x_J1382": {
+  "set": "local",
+  "arm": "e2x",
+  "job": "J1382",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1382/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1382/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1382/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2x_J1351": {
+  "set": "local",
+  "arm": "e2x",
+  "job": "J1351",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1351/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1351/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_J1351/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2x_relion_glob": {
+  "set": "consensus",
+  "arm": "e2x_relion",
+  "job": "RELION_glob_500k",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_relion_glob/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_relion_glob/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_relion_glob/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2x_relion_loc": {
+  "set": "local",
+  "arm": "e2x_relion",
+  "job": "RELION_loc_500k",
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_relion_loc/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_relion_loc/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON/eval_rep1/maps/e2x_relion_loc/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ }
+}

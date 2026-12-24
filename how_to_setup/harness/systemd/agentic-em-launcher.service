@@ -1,0 +1,18 @@
+[Unit]
+Description=EXPT_HET1 launcher (full_context vs no_context on arm2mv)
+After=agentic-em-het1-gateway.service agentic-em-het1-monitor.service
+Wants=agentic-em-het1-gateway.service agentic-em-het1-monitor.service
+ConditionPathExists=<AGENTIC_EM_ROOT>/EXPT_HET1/harness/results/launch.armed
+[Service]
+Environment=EMGW_KUBECONFIG=%h/.kube/cluster-oidc.yaml
+Environment=EMGW_CS_SECRET=%h/.agentic_em_private/cryosparc_rmiller
+Environment=PATH=%h/.local/bin:/usr/bin:/bin
+EnvironmentFile=-<AGENTIC_EM_ROOT>/EXPT_HET1/harness/results/launcher.env
+WorkingDirectory=<AGENTIC_EM_ROOT>/EXPT_HET1/harness/gateway
+ExecStart=/bin/sh -c 'exec <AGENTIC_EM_ROOT>/EXPT_1/harness/.venv/bin/python -u -m emgw.launcher $(cat <AGENTIC_EM_ROOT>/EXPT_HET1/harness/results/launcher.args)'
+StandardOutput=append:<AGENTIC_EM_ROOT>/EXPT_HET1/harness/logs/launcher.out
+StandardError=append:<AGENTIC_EM_ROOT>/EXPT_HET1/harness/logs/launcher.out
+Restart=on-failure
+RestartSec=30
+[Install]
+WantedBy=default.target

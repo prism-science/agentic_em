@@ -1,0 +1,51 @@
+{
+ "arm1": {
+  "jobs": {
+   "productive": 45,
+   "informative": 20,
+   "failed": 2,
+   "abandoned": 3
+  },
+  "gpuh": {
+   "informative": 14.6,
+   "failed": 0.09,
+   "abandoned": 0.0,
+   "productive": 31.93
+  },
+  "low_confidence": 2
+ },
+ "arm2": {
+  "jobs": {
+   "informative": 78,
+   "productive": 71,
+   "failed": 7,
+   "abandoned": 5,
+   "redundant": 13
+  },
+  "gpuh": {
+   "informative": 32.36,
+   "failed": 4.71,
+   "abandoned": 0.05,
+   "redundant": 0.0,
+   "productive": 38.57
+  },
+  "low_confidence": 3
+ },
+ "arm3": {
+  "jobs": {
+   "productive": 43,
+   "informative": 47,
+   "failed": 5,
+   "abandoned": 4,
+   "redundant": 5
+  },
+  "gpuh": {
+   "informative": 19.84,
+   "failed": 5.63,
+   "abandoned": 0.0,
+   "redundant": 0.0,
+   "productive": 37.62
+  },
+  "low_confidence": 4
+ }
+}

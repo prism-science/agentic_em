@@ -1,0 +1,41 @@
+{
+ "flip_is_identity": false,
+ "flip_is_z_reversal": true,
+ "published_chainR_orig": [
+  0.7615,
+  0.7595,
+  0.7588,
+  0.7532,
+  0.75,
+  0.7396
+ ],
+ "published_chainR_flip": [
+  0.752,
+  0.7503,
+  0.7431,
+  0.7402,
+  0.7306,
+  0.7295
+ ],
+ "margin_chainR": 0.0095,
+ "verdict_chainR": "BROKEN - flip NOT detected on a map of known hand",
+ "published_whole_orig": [
+  0.8989,
+  0.5294,
+  0.5227,
+  0.5149,
+  0.5127,
+  0.5088
+ ],
+ "published_whole_flip": [
+  0.5422,
+  0.5417,
+  0.5381,
+  0.5289,
+  0.5278,
+  0.5176
+ ],
+ "margin_whole": 0.3567,
+ "verdict_whole": "VALID - flip detectable",
+ "verdict": "whole-complex fit is VALID; chain-R fit is BROKEN"
+}

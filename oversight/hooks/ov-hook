@@ -1,0 +1,134 @@
+#!/usr/bin/python3 -I
+"""Sandbox-side oversight hooks (stdlib only). One file, dispatched on the name it is called by:
+
+  ov-pretool-agent   PreToolUse(Agent|Task)  record the brief (prints nothing; never changes the permission flow)
+  ov-subagent-stop   SubagentStop            validate the specialist's report; may print {"decision":"block","reason"}
+  ov-posttool        PostToolUse(*)          lead only: validator notes / monitor interventions as additionalContext
+  ov-stop            Stop                    lead only: final monitor checkpoint; may block completion (bounded)
+  ov-ack / monitor-ack  CLI: monitor-ack <ID> "<response>"
+
+Each call sends one JSON line to the run's oversight socket ($OVERSIGHT_SOCK) and reads one JSON line back.
+If the service is unreachable or errors, the hook logs to stderr and exits 0 WITHOUT blocking (fail open), so
+oversight can never stall the baseline workflow.
+"""
+import json
+import os
+import socket
+import sys
+
+SOCK = os.environ.get("OVERSIGHT_SOCK", "/run/agentic-em/oversight.sock")
+TIMEOUT = float(os.environ.get("OVERSIGHT_TIMEOUT", "590"))
+
+
+def call(op, event):
+    s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+    s.settimeout(TIMEOUT)
+    try:
+        s.connect(SOCK)
+        s.sendall((json.dumps({"op": op, "event": event}) + "\n").encode())
+        buf = b""
+        while not buf.endswith(b"\n"):
+            c = s.recv(65536)
+            if not c:
+                break
+            buf += c
+        return json.loads(buf or b"{}")
+    finally:
+        s.close()
+
+
+def safe_call(op, event):
+    try:
+        out = call(op, event)
+    except Exception as e:
+        print(f"oversight: {op} unavailable ({type(e).__name__}); continuing without it", file=sys.stderr)
+        return {}
+    if not isinstance(out, dict) or out.get("error"):
+        print(f"oversight: {op} error {out.get('error') if isinstance(out, dict) else out}; continuing",
+              file=sys.stderr)
+        return {}
+    return out
+
+
+def read_event():
+    try:
+        ev = json.load(sys.stdin)
+        return ev if isinstance(ev, dict) else None
+    except Exception:
+        return None
+
+
+def pretool_agent():
+    ev = read_event()
+    if ev is not None and ev.get("tool_name") in ("Agent", "Task"):
+        safe_call("pretool_agent", ev)
+    return 0
+
+
+def subagent_stop():
+    ev = read_event()
+    if ev is None or not ev.get("agent_type"):
+        return 0
+    out = safe_call("subagent_stop", ev)
+    if out.get("decision") == "block" and out.get("reason"):
+        json.dump({"decision": "block", "reason": out["reason"]}, sys.stdout)
+    return 0
+
+
+def posttool():
+    ev = read_event()
+    if ev is None or ev.get("agent_type"):
+        return 0                                  # specialists never receive oversight context
+    out = safe_call("posttool", ev)
+    if out.get("context"):
+        json.dump({"hookSpecificOutput": {"hookEventName": "PostToolUse", "additionalContext": out["context"]}},
+                  sys.stdout)
+    return 0
+
+
+def stop():
+    ev = read_event()
+    if ev is None or ev.get("agent_type"):
+        return 0
+    out = safe_call("stop", ev)
+    if out.get("decision") == "block" and out.get("reason"):
+        json.dump({"decision": "block", "reason": out["reason"]}, sys.stdout)
+    return 0
+
+
+def ack(argv):
+    if len(argv) < 2:
+        print('usage: monitor-ack <ID> "<what changed in the plan, or why the current approach stands>"',
+              file=sys.stderr)
+        return 2
+    try:
+        out = call("ack", {"id": argv[0], "text": " ".join(argv[1:]),
+                           "agent": os.environ.get("EMGW_AGENT", "lead")})
+    except Exception as e:
+        print(f"monitor-ack: oversight service unavailable ({type(e).__name__})", file=sys.stderr)
+        return 1
+    print(out.get("message") or out.get("error") or "monitor-ack: no reply")
+    return 0 if out.get("ok") else 1
+
+
+def main():
+    name = os.path.basename(sys.argv[0])
+    if name in ("ov-ack", "monitor-ack"):
+        return ack(sys.argv[1:])
+    fn = {"ov-pretool-agent": pretool_agent, "ov-subagent-stop": subagent_stop, "ov-posttool": posttool,
+          "ov-stop": stop}.get(name)
+    if fn is None and len(sys.argv) > 1:         # ov-hook <name> [...]
+        sys.argv = sys.argv[1:]
+        return main()
+    if fn is None:
+        print(f"ov-hook: unknown entry point {name}", file=sys.stderr)
+        return 0
+    try:
+        return fn()
+    except Exception as e:                       # never break the agent's tool flow
+        print(f"oversight: hook error {type(e).__name__}", file=sys.stderr)
+        return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

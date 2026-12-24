@@ -1,0 +1,10 @@
+# General context and principles
+
+- Rare views are easy to lose at any selection step. For detergent-solubilised GPCRs, views looking down the receptor axis ("top views") are uncommon, and losing them degrades the 3D reconstruction.
+- Steps that barely change the global resolution of a consensus map can still be decisive later. A more carefully curated particle stack is often what allows local refinement and local classification of a small region of interest to work without artefacts.
+- An artefact-free map at somewhat lower resolution is preferable to, and easier to interpret than, a higher-resolution map that contains obvious artefacts.
+- Problems introduced upstream, such as a wrong gain-reference orientation or a wrong dose, show up as fixed-pattern artefacts in micrographs and power spectra, or as poor CTF fits. A look at a few preprocessed micrographs, their power spectra and the CTF statistics catches these early.
+- Particle subtraction followed by refinement of the remaining signal (in CryoSPARC or RELION) is an alternative or complement to masked local refinement for flexible subregions. CryoSPARC 3D Flex and 3D Variability can model continuous motion between the receptor and the G protein.
+- Local resolution estimation (CryoSPARC Local Resolution Estimation, or blocres/ResMap) shows how resolution varies across a map and is a more honest summary than a global number for a map whose region of interest is weaker than its core. Map–model FSC and Q-scores assess agreement with a model.
+- Local or model-based sharpening (for example LocScale, or deep-learning post-processing such as DeepEMhancer or EMReady) is an alternative to a single global B-factor when the ligand site and the core differ in resolution. Deep learning post-processing can also introduce density that is not supported by the data, so comparison with unsharpened and half maps is prudent.
+- The sample's biology and chemistry (for example additives such as reducing agents) help decide whether an unexpected density feature is real or an artefact.

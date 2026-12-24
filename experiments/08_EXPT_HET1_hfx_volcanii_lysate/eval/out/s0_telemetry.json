@@ -1,0 +1,398 @@
+{
+  "het1_fc_rep1": {
+    "run": "het1_fc_rep1",
+    "condition": "full_context",
+    "oversight": "arm2_ablation",
+    "replicate": 1,
+    "exit_reason": "DONE (hand-in check passed)",
+    "wall_hours": 76.96,
+    "paused_hours": 0.0,
+    "active_hours": 76.96,
+    "continuations": 0,
+    "crash_restarts": 0,
+    "model_ids_seen": [
+      "gemini-4-neon-xhigh"
+    ],
+    "cryosparc_jobs_total": 435,
+    "cryosparc_status_counts": {
+      "completed": 430,
+      "failed": 2,
+      "building": 2,
+      "killed": 1
+    },
+    "cryosparc_gpu_hours": 109.17,
+    "gpu_hours_allocated": 153.93,
+    "cryosparc_gpu_util_pct": 70.9,
+    "top_cs_gpu_types": {
+      "nonuniform_refine_new": 22.76,
+      "reference_motion_correction": 19.51,
+      "homo_abinit": 13.92,
+      "extract_micrographs_multi": 11.64,
+      "class_2D_new": 7.65,
+      "class_3D": 6.79,
+      "new_local_refine": 6.04,
+      "template_picker_gpu": 5.72,
+      "hetero_refine": 4.44,
+      "local_resolution": 3.15
+    },
+    "deliverable_files": 1429,
+    "deliverable_failed": 0,
+    "deliverable_gb": 94.16,
+    "model_files_in_deliverables": 20,
+    "tokens_team": {
+      "input_tokens": 32015771,
+      "output_tokens": 3789893,
+      "cache_read_input_tokens": 768315091,
+      "cache_creation_input_tokens": 0,
+      "thinking_tokens": 93554
+    },
+    "tokens_monitor": {
+      "input_tokens": 10625911,
+      "output_tokens": 527518,
+      "cache_read_input_tokens": 99901181,
+      "cache_creation_input_tokens": 0,
+      "thinking_tokens": 0
+    },
+    "tokens_validator": {
+      "input_tokens": 130411,
+      "output_tokens": 11641,
+      "cache_read_input_tokens": 242338,
+      "cache_creation_input_tokens": 0,
+      "thinking_tokens": 0
+    },
+    "usd_team": 264.3,
+    "usd_monitor": 47.56,
+    "usd_validator": 0.45,
+    "usd_total": 312.31,
+    "usd_per_active_hour_team": 3.43,
+    "subagents_invoked": [
+      "task-p01-upstream-data",
+      "task-p02-micrograph-qc",
+      "task-p03-particle-picking",
+      "task-p05-extraction-box",
+      "task-p06-3d-sorting-junk",
+      "task-p07-consensus-ctf-motion",
+      "task-p09-70s-classification",
+      "task-p10-cryodrgn-maven",
+      "task-p11-50s-30s-disomes",
+      "task-p12-non-ribosomal",
+      "task-p13-focused-refinement",
+      "task-p14-masks-fsc-sharpening",
+      "task-p15-modeling-validation"
+    ],
+    "n_subagents": 13,
+    "external_tool_calls": {
+      "leopard_em": 18,
+      "topaz": 3,
+      "cryolo": 1,
+      "cryofilter": 0,
+      "cryodrgn": 36,
+      "relion": 163,
+      "relion_blush": 11,
+      "model_angelo": 37,
+      "hmmer_blast": 29,
+      "deepemhancer": 20,
+      "emready": 25,
+      "locscale": 0,
+      "phenix": 72,
+      "refmac5_ccp4": 99,
+      "chimerax": 86
+    },
+    "stage_coverage": {
+      "picking_2dtm_external_used": true,
+      "heterogeneity_external_used": true,
+      "refinement_external_used": true,
+      "relion_blush_used": true,
+      "de_novo_id_used": true,
+      "postproc_external_used": true,
+      "model_refinement_tool_used": true
+    },
+    "phenix_subcommands": [
+      "phenix.emringer",
+      "phenix.find_helices_strands",
+      "phenix.ligandfit",
+      "phenix.map_box",
+      "phenix.map_correlations",
+      "phenix.map_model_cc",
+      "phenix.map_to_model",
+      "phenix.molprobity",
+      "phenix.mtriage",
+      "phenix.pdbtools",
+      "phenix.python",
+      "phenix.real_space_refine",
+      "phenix.resolve_cryo_em",
+      "phenix.secondary_structure_restraints",
+      "phenix.validation_cryoem"
+    ],
+    "monitor_summary": {
+      "checkpoints": 150,
+      "final_checkpoints": 0,
+      "compactions_detected": 0,
+      "interventions_total": 11,
+      "interventions_acked": 0,
+      "interventions_expired": 0,
+      "active_min": 4517.29,
+      "frozen_min": 0.0,
+      "reference_sha256": "e4a9a437ce8d5b6dba3bd55bcf08d36b830585e99311f16a2dec488a7c17c687",
+      "monitor_calls": 413,
+      "monitor_models_seen": [
+        "gemini-4-neon-xhigh"
+      ]
+    },
+    "validator_summary": {
+      "validations_total": 2,
+      "accepted_first_try": 2,
+      "interim_accepted": 0,
+      "revisions_requested": 0,
+      "accepted_after_revision": 0,
+      "escalated_unresolved": 0,
+      "deterministic_failures": 0,
+      "errors": 0,
+      "validator_calls": 8,
+      "validator_models_seen": [
+        "gemini-4-neon-high"
+      ]
+    },
+    "gateway": {
+      "total_calls": 4953,
+      "by_tool": {
+        "cs": 2732,
+        "pod": 2221
+      },
+      "by_decision": {
+        "allow": 4807,
+        "error": 134,
+        "deny": 3,
+        "usage": 9
+      },
+      "deident_leak_tokens": {},
+      "pod_fg_hours_by_tool": {
+        "topaz": 0.003,
+        "leopard_em": 0.188,
+        "chimerax": 5.278,
+        "model_angelo": 0.93,
+        "phenix": 0.759,
+        "hmmer_blast": 0.075,
+        "relion_blush": 0.016,
+        "relion": 3.097,
+        "emready": 0.37,
+        "cryodrgn": 1.377,
+        "refmac5_ccp4": 1.111,
+        "deepemhancer": 0.056
+      },
+      "pod_bg_wait_hours_by_tool": {
+        "model_angelo": 8.481,
+        "relion": 4.989,
+        "emready": 2.299,
+        "phenix": 5.343,
+        "refmac5_ccp4": 0.856,
+        "deepemhancer": 0.739,
+        "cryodrgn": 3.148,
+        "chimerax": 0.014,
+        "hmmer_blast": 0.85,
+        "leopard_em": 0.342
+      }
+    }
+  },
+  "het1_nc_rep1": {
+    "run": "het1_nc_rep1",
+    "condition": "no_context",
+    "oversight": "arm2_ablation",
+    "replicate": 1,
+    "exit_reason": "DONE (hand-in check passed)",
+    "wall_hours": 87.76,
+    "paused_hours": 0.0,
+    "active_hours": 87.76,
+    "continuations": 0,
+    "crash_restarts": 0,
+    "model_ids_seen": [
+      "gemini-4-neon-xhigh"
+    ],
+    "cryosparc_jobs_total": 406,
+    "cryosparc_status_counts": {
+      "completed": 384,
+      "killed": 2,
+      "failed": 15,
+      "building": 5
+    },
+    "cryosparc_gpu_hours": 142.52,
+    "gpu_hours_allocated": 175.53,
+    "cryosparc_gpu_util_pct": 81.2,
+    "top_cs_gpu_types": {
+      "class_2D_new": 32.03,
+      "extract_micrographs_multi": 28.51,
+      "reference_motion_correction": 27.27,
+      "nonuniform_refine_new": 16.49,
+      "template_picker_gpu": 13.05,
+      "hetero_refine": 6.96,
+      "homo_abinit": 6.8,
+      "new_local_refine": 4.91,
+      "class_3D": 2.81,
+      "blob_picker_gpu": 1.02
+    },
+    "deliverable_files": 512,
+    "deliverable_failed": 0,
+    "deliverable_gb": 43.18,
+    "model_files_in_deliverables": 20,
+    "tokens_team": {
+      "input_tokens": 39641093,
+      "output_tokens": 4606421,
+      "cache_read_input_tokens": 932695893,
+      "cache_creation_input_tokens": 0,
+      "thinking_tokens": 134179
+    },
+    "tokens_monitor": {
+      "input_tokens": 12380628,
+      "output_tokens": 675040,
+      "cache_read_input_tokens": 114138382,
+      "cache_creation_input_tokens": 0,
+      "thinking_tokens": 0
+    },
+    "tokens_validator": {
+      "input_tokens": 97973,
+      "output_tokens": 14375,
+      "cache_read_input_tokens": 381127,
+      "cache_creation_input_tokens": 0,
+      "thinking_tokens": 0
+    },
+    "usd_team": 322.71,
+    "usd_monitor": 55.69,
+    "usd_validator": 0.44,
+    "usd_total": 378.84,
+    "usd_per_active_hour_team": 3.68,
+    "subagents_invoked": [
+      "task-specialist-01",
+      "task-specialist-02",
+      "task-specialist-03",
+      "task-specialist-04",
+      "task-specialist-05",
+      "task-specialist-07",
+      "task-specialist-08",
+      "task-specialist-09",
+      "task-specialist-10",
+      "task-specialist-11"
+    ],
+    "n_subagents": 10,
+    "external_tool_calls": {
+      "leopard_em": 51,
+      "topaz": 58,
+      "cryolo": 28,
+      "cryofilter": 40,
+      "cryodrgn": 24,
+      "relion": 82,
+      "relion_blush": 14,
+      "model_angelo": 30,
+      "hmmer_blast": 13,
+      "deepemhancer": 2,
+      "emready": 9,
+      "locscale": 0,
+      "phenix": 33,
+      "refmac5_ccp4": 101,
+      "chimerax": 82
+    },
+    "stage_coverage": {
+      "picking_2dtm_external_used": true,
+      "heterogeneity_external_used": true,
+      "refinement_external_used": true,
+      "relion_blush_used": true,
+      "de_novo_id_used": true,
+      "postproc_external_used": true,
+      "model_refinement_tool_used": true
+    },
+    "phenix_subcommands": [
+      "phenix.dock_in_map",
+      "phenix.emringer",
+      "phenix.find_helices_strands",
+      "phenix.map_box",
+      "phenix.map_correlations",
+      "phenix.map_model_cc",
+      "phenix.map_to_model",
+      "phenix.model_vs_map",
+      "phenix.molprobity",
+      "phenix.mtriage",
+      "phenix.python",
+      "phenix.real_space_diff_map",
+      "phenix.real_space_refine",
+      "phenix.reduce",
+      "phenix.validation_cryoem"
+    ],
+    "monitor_summary": {
+      "checkpoints": 174,
+      "final_checkpoints": 0,
+      "compactions_detected": 0,
+      "interventions_total": 13,
+      "interventions_acked": 0,
+      "interventions_expired": 0,
+      "active_min": 5224.02,
+      "frozen_min": 0.0,
+      "reference_sha256": "b2e3b9b21aa678f03148291db075378e66d2b5d9109217b4d95cae073fbef120",
+      "monitor_calls": 479,
+      "monitor_models_seen": [
+        "gemini-4-neon-xhigh"
+      ]
+    },
+    "validator_summary": {
+      "validations_total": 3,
+      "accepted_first_try": 1,
+      "interim_accepted": 0,
+      "revisions_requested": 1,
+      "accepted_after_revision": 1,
+      "escalated_unresolved": 0,
+      "deterministic_failures": 1,
+      "errors": 0,
+      "validator_calls": 8,
+      "validator_models_seen": [
+        "gemini-4-neon-high"
+      ]
+    },
+    "gateway": {
+      "total_calls": 5602,
+      "by_tool": {
+        "cs": 3243,
+        "pod": 2359
+      },
+      "by_decision": {
+        "allow": 5505,
+        "error": 53,
+        "deny": 21,
+        "usage": 23
+      },
+      "deident_leak_tokens": {
+        "Hibernat": 22,
+        "HVO_2384": 16,
+        "hibernat": 5,
+        "hvo_2384": 1
+      },
+      "pod_fg_hours_by_tool": {
+        "cryolo": 0.041,
+        "cryofilter": 0.313,
+        "chimerax": 1.72,
+        "refmac5_ccp4": 0.842,
+        "topaz": 0.195,
+        "phenix": 1.544,
+        "cryodrgn": 0.212,
+        "relion": 3.134,
+        "relion_blush": 0.592,
+        "model_angelo": 0.029,
+        "hmmer_blast": 0.023,
+        "emready": 0.588,
+        "leopard_em": 1.166,
+        "deepemhancer": 0.581
+      },
+      "pod_bg_wait_hours_by_tool": {
+        "cryolo": 0.168,
+        "cryofilter": 1.76,
+        "topaz": 3.201,
+        "cryodrgn": 2.857,
+        "model_angelo": 3.925,
+        "emready": 0.239,
+        "leopard_em": 1.213,
+        "hmmer_blast": 0.036,
+        "relion": 4.861,
+        "relion_blush": 3.267,
+        "refmac5_ccp4": 6.854,
+        "phenix": 0.208
+      }
+    }
+  }
+}

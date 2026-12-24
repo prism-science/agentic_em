@@ -1,0 +1,277 @@
+{
+ "s5_arm1_p100": {
+  "nyquist_A": 2.240000211275541,
+  "arm": "arm1",
+  "job": "J609 fixed-protocol arm1_p100",
+  "set": "consensus",
+  "whole": {
+   "median": 2.825,
+   "q25": 2.696,
+   "q75": 2.974,
+   "mean": 2.8789174513880393,
+   "frac_at_nyquist": 0.0
+  },
+  "tm_bundle": {
+   "median": 3.053,
+   "q25": 2.93,
+   "q75": 3.212,
+   "mean": 3.1115391190006574,
+   "frac_at_nyquist": 0.0
+  },
+  "peptide": {
+   "median": 3.3615,
+   "q25": 3.2545,
+   "q75": 3.4575,
+   "mean": 3.3670535714285714,
+   "frac_at_nyquist": 0.0
+  },
+  "Galpha": {
+   "median": 2.84,
+   "q25": 2.73,
+   "q75": 2.91725,
+   "mean": 2.855821009389671,
+   "frac_at_nyquist": 0.0
+  },
+  "Gbeta": {
+   "median": 2.697,
+   "q25": 2.656,
+   "q75": 2.762,
+   "mean": 2.7413204040404042,
+   "frac_at_nyquist": 0.0
+  },
+  "Ggamma": {
+   "median": 2.926,
+   "q25": 2.844,
+   "q75": 3.0155,
+   "mean": 2.9425971428571427,
+   "frac_at_nyquist": 0.0
+  },
+  "scFv16": {
+   "median": 2.7634999999999996,
+   "q25": 2.67,
+   "q75": 2.863,
+   "mean": 2.7936982658959537,
+   "frac_at_nyquist": 0.0
+  }
+ },
+ "s5_arm2_eqN": {
+  "nyquist_A": 1.8200001186794705,
+  "arm": "arm2",
+  "job": "J618 fixed-protocol arm2_eqN",
+  "set": "consensus",
+  "whole": {
+   "median": 2.733,
+   "q25": 2.595,
+   "q75": 2.934,
+   "mean": 2.7922881252293013,
+   "frac_at_nyquist": 0.0
+  },
+  "tm_bundle": {
+   "median": 3.025,
+   "q25": 2.914,
+   "q75": 3.139,
+   "mean": 3.051695595003287,
+   "frac_at_nyquist": 0.0
+  },
+  "peptide": {
+   "median": 3.1935000000000002,
+   "q25": 3.15175,
+   "q75": 3.23025,
+   "mean": 3.184517857142857,
+   "frac_at_nyquist": 0.0
+  },
+  "Galpha": {
+   "median": 2.767,
+   "q25": 2.646,
+   "q75": 2.883,
+   "mean": 2.789905516431925,
+   "frac_at_nyquist": 0.0
+  },
+  "Gbeta": {
+   "median": 2.587,
+   "q25": 2.526,
+   "q75": 2.6595,
+   "mean": 2.6334468686868684,
+   "frac_at_nyquist": 0.0
+  },
+  "Ggamma": {
+   "median": 2.857,
+   "q25": 2.758,
+   "q75": 2.93,
+   "mean": 2.862165714285714,
+   "frac_at_nyquist": 0.0
+  },
+  "scFv16": {
+   "median": 2.65,
+   "q25": 2.58425,
+   "q75": 2.775,
+   "mean": 2.6977936416184978,
+   "frac_at_nyquist": 0.0
+  }
+ },
+ "s5_arm3_eqN": {
+  "nyquist_A": 2.2750000953674316,
+  "arm": "arm3",
+  "job": "J627 fixed-protocol arm3_eqN",
+  "set": "consensus",
+  "whole": {
+   "median": 2.679,
+   "q25": 2.494,
+   "q75": 2.835,
+   "mean": 2.681966491378256,
+   "frac_at_nyquist": 0.1085972850678733
+  },
+  "tm_bundle": {
+   "median": 2.966,
+   "q25": 2.858,
+   "q75": 3.066,
+   "mean": 2.9924661406969104,
+   "frac_at_nyquist": 0.0
+  },
+  "peptide": {
+   "median": 3.09,
+   "q25": 3.0175,
+   "q75": 3.19525,
+   "mean": 3.1162678571428577,
+   "frac_at_nyquist": 0.0
+  },
+  "Galpha": {
+   "median": 2.704,
+   "q25": 2.65175,
+   "q75": 2.751,
+   "mean": 2.6988691314553988,
+   "frac_at_nyquist": 0.006455399061032864
+  },
+  "Gbeta": {
+   "median": 2.452,
+   "q25": 2.276,
+   "q75": 2.56,
+   "mean": 2.476260606060606,
+   "frac_at_nyquist": 0.28888888888888886
+  },
+  "Ggamma": {
+   "median": 2.753,
+   "q25": 2.678,
+   "q75": 2.83875,
+   "mean": 2.7645228571428575,
+   "frac_at_nyquist": 0.0
+  },
+  "scFv16": {
+   "median": 2.5685000000000002,
+   "q25": 2.48025,
+   "q75": 2.696,
+   "mean": 2.5790375722543355,
+   "frac_at_nyquist": 0.09364161849710982
+  }
+ },
+ "s5_arm2_p100": {
+  "nyquist_A": 1.8200001186794705,
+  "arm": "arm2",
+  "job": "J616 fixed-protocol arm2_p100",
+  "set": "consensus",
+  "whole": {
+   "median": 2.73,
+   "q25": 2.598,
+   "q75": 2.931,
+   "mean": 2.794433533080592,
+   "frac_at_nyquist": 0.0
+  },
+  "tm_bundle": {
+   "median": 3.021,
+   "q25": 2.899,
+   "q75": 3.158,
+   "mean": 3.0585318869165024,
+   "frac_at_nyquist": 0.0
+  },
+  "peptide": {
+   "median": 3.237,
+   "q25": 3.186,
+   "q75": 3.2815000000000003,
+   "mean": 3.232517857142857,
+   "frac_at_nyquist": 0.0
+  },
+  "Galpha": {
+   "median": 2.744,
+   "q25": 2.621,
+   "q75": 2.874,
+   "mean": 2.7722282863849768,
+   "frac_at_nyquist": 0.0
+  },
+  "Gbeta": {
+   "median": 2.595,
+   "q25": 2.519,
+   "q75": 2.671,
+   "mean": 2.6360048484848484,
+   "frac_at_nyquist": 0.0
+  },
+  "Ggamma": {
+   "median": 2.842,
+   "q25": 2.77,
+   "q75": 2.948,
+   "mean": 2.8623828571428573,
+   "frac_at_nyquist": 0.0
+  },
+  "scFv16": {
+   "median": 2.663,
+   "q25": 2.595,
+   "q75": 2.78575,
+   "mean": 2.7062791907514447,
+   "frac_at_nyquist": 0.0
+  }
+ },
+ "s5_arm3_p100": {
+  "nyquist_A": 2.2750000953674316,
+  "arm": "arm3",
+  "job": "J625 fixed-protocol arm3_p100",
+  "set": "consensus",
+  "whole": {
+   "median": 2.623,
+   "q25": 2.4,
+   "q75": 2.798,
+   "mean": 2.6364436835025065,
+   "frac_at_nyquist": 0.17182340711752475
+  },
+  "tm_bundle": {
+   "median": 2.914,
+   "q25": 2.806,
+   "q75": 3.052,
+   "mean": 2.9474707429322806,
+   "frac_at_nyquist": 0.0
+  },
+  "peptide": {
+   "median": 3.066,
+   "q25": 3.003,
+   "q75": 3.11625,
+   "mean": 3.084535714285714,
+   "frac_at_nyquist": 0.0
+  },
+  "Galpha": {
+   "median": 2.662,
+   "q25": 2.571,
+   "q75": 2.729,
+   "mean": 2.65393485915493,
+   "frac_at_nyquist": 0.028169014084507043
+  },
+  "Gbeta": {
+   "median": 2.365,
+   "q25": 2.275,
+   "q75": 2.529,
+   "mean": 2.43796,
+   "frac_at_nyquist": 0.39151515151515154
+  },
+  "Ggamma": {
+   "median": 2.686,
+   "q25": 2.594,
+   "q75": 2.791,
+   "mean": 2.6915085714285714,
+   "frac_at_nyquist": 0.005714285714285714
+  },
+  "scFv16": {
+   "median": 2.527,
+   "q25": 2.302,
+   "q75": 2.677,
+   "mean": 2.5273699421965317,
+   "frac_at_nyquist": 0.223121387283237
+  }
+ }
+}

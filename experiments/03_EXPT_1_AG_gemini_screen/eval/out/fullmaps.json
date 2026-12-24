@@ -1,0 +1,80 @@
+{
+ "arm1_J899": {
+  "set": "consensus",
+  "arm": "arm1_rep1",
+  "job": "J899",
+  "full": "eval_rep1/maps/arm1_J899/full.mrc",
+  "shape": [
+   256,
+   256,
+   256
+  ],
+  "voxel_A": 1.1375,
+  "box_A": 291.2
+ },
+ "arm2_J1034": {
+  "set": "consensus",
+  "arm": "arm2_rep1",
+  "job": "J1034",
+  "full": "eval_rep1/maps/arm2_J1034/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "arm3_J1039": {
+  "set": "consensus",
+  "arm": "arm3_rep1",
+  "job": "J1039",
+  "full": "eval_rep1/maps/arm3_J1039/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "arm1_J924": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J924",
+  "full": "eval_rep1/maps/arm1_J924/full.mrc",
+  "shape": [
+   256,
+   256,
+   256
+  ],
+  "voxel_A": 1.1375,
+  "box_A": 291.2
+ },
+ "arm2_J1038": {
+  "set": "local",
+  "arm": "arm2_rep1",
+  "job": "J1038",
+  "full": "eval_rep1/maps/arm2_J1038/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ },
+ "arm3_J1047": {
+  "set": "local",
+  "arm": "arm3_rep1",
+  "job": "J1047",
+  "full": "eval_rep1/maps/arm3_J1047/full.mrc",
+  "shape": [
+   320,
+   320,
+   320
+  ],
+  "voxel_A": 0.91,
+  "box_A": 291.2
+ }
+}
