@@ -1,0 +1,486 @@
+{
+ "arm1": {
+  "n_jobs": 44,
+  "n_productive": 28,
+  "gpuh_total": 22.553950277500682,
+  "gpuh_productive": 19.954234166410235,
+  "labels_deterministic": {
+   "to_judge": 15,
+   "productive": 28,
+   "failed": 1
+  },
+  "claimA_only_jobs_in_productive": [],
+  "critical_path_jobs": 14,
+  "directness_cp_over_total": 0.3181818181818182,
+  "milestones": {
+   "lt4A": {
+    "job": "J464",
+    "h": 23.06,
+    "gpuh": 11.35
+   },
+   "lt3.5A": {
+    "job": "J464",
+    "h": 23.06,
+    "gpuh": 11.35
+   },
+   "lt3A": {
+    "job": "J469",
+    "h": 24.21,
+    "gpuh": 12.46
+   },
+   "lt2.8A": null,
+   "lt2.6A": null,
+   "lt2.5A": null,
+   "lt2.4A": null
+  },
+  "auc_invres_vs_gpuh_to22_5": 3.7803099637716366,
+  "auc_invres_vs_h_to32": 3.026499530304836,
+  "auc_invres_vs_gpuh_to47": 12.256874569992236,
+  "auc_invres_vs_h_to41": 6.140339589732811,
+  "final_map_gpuh": 22.519162777596048,
+  "curve": [
+   {
+    "job": "J464",
+    "h": 23.05597499999735,
+    "gpuh": 11.34884749988715,
+    "res": 3.1506511510812656,
+    "best": 3.1506511510812656
+   },
+   {
+    "job": "J469",
+    "h": 24.214943055576747,
+    "gpuh": 12.462768055465487,
+    "res": 2.992942274869094,
+    "best": 2.992942274869094
+   },
+   {
+    "job": "J483",
+    "h": 27.152022777795793,
+    "gpuh": 16.335900277760295,
+    "res": 2.8903218624701403,
+    "best": 2.8903218624701403
+   },
+   {
+    "job": "J513",
+    "h": 31.498553888863988,
+    "gpuh": 22.519162777596048,
+    "res": 3.0719924299527697,
+    "best": 2.8903218624701403
+   }
+  ],
+  "labels": {
+   "J420": "to_judge",
+   "J423": "productive",
+   "J424": "productive",
+   "J431": "productive",
+   "J434": "productive",
+   "J437": "productive",
+   "J440": "productive",
+   "J441": "productive",
+   "J442": "productive",
+   "J443": "productive",
+   "J452": "productive",
+   "J459": "productive",
+   "J464": "productive",
+   "J467": "productive",
+   "J468": "to_judge",
+   "J469": "productive",
+   "J472": "to_judge",
+   "J474": "productive",
+   "J475": "to_judge",
+   "J476": "to_judge",
+   "J481": "productive",
+   "J482": "productive",
+   "J483": "productive",
+   "J488": "to_judge",
+   "J489": "to_judge",
+   "J490": "to_judge",
+   "J491": "to_judge",
+   "J492": "to_judge",
+   "J493": "to_judge",
+   "J494": "to_judge",
+   "J495": "to_judge",
+   "J496": "to_judge",
+   "J497": "to_judge",
+   "J498": "failed",
+   "J499": "productive",
+   "J500": "productive",
+   "J501": "productive",
+   "J502": "productive",
+   "J513": "productive",
+   "J520": "productive",
+   "J521": "productive",
+   "J522": "productive",
+   "J525": "productive",
+   "J526": "productive"
+  },
+  "productive_frac_jobs": 0.6363636363636364,
+  "productive_frac_gpuh": 0.8847334467308875
+ },
+ "arm2": {
+  "n_jobs": 80,
+  "n_productive": 46,
+  "gpuh_total": 34.62717638923061,
+  "gpuh_productive": 24.127627222471766,
+  "labels_deterministic": {
+   "productive": 46,
+   "to_judge": 22,
+   "failed": 6,
+   "redundant": 6
+  },
+  "claimA_only_jobs_in_productive": [],
+  "critical_path_jobs": 29,
+  "directness_cp_over_total": 0.3625,
+  "milestones": {
+   "lt4A": {
+    "job": "J478",
+    "h": 26.03,
+    "gpuh": 17.28
+   },
+   "lt3.5A": {
+    "job": "J478",
+    "h": 26.03,
+    "gpuh": 17.28
+   },
+   "lt3A": {
+    "job": "J486",
+    "h": 26.56,
+    "gpuh": 18.34
+   },
+   "lt2.8A": null,
+   "lt2.6A": null,
+   "lt2.5A": null,
+   "lt2.4A": null
+  },
+  "auc_invres_vs_gpuh_to22_5": 1.7733896012913057,
+  "auc_invres_vs_h_to32": 2.0404005370799965,
+  "auc_invres_vs_gpuh_to47": 10.174690006577361,
+  "auc_invres_vs_h_to41": 5.126592522695283,
+  "final_map_gpuh": 27.902395555840595,
+  "curve": [
+   {
+    "job": "J478",
+    "h": 26.025526666641234,
+    "gpuh": 17.28064500013987,
+    "res": 3.053737243503799,
+    "best": 3.053737243503799
+   },
+   {
+    "job": "J486",
+    "h": 26.56348138888677,
+    "gpuh": 18.341382778022023,
+    "res": 2.9162152069440013,
+    "best": 2.9162152069440013
+   },
+   {
+    "job": "J511",
+    "h": 31.267627777788373,
+    "gpuh": 22.792315555877153,
+    "res": 2.9211317343693075,
+    "best": 2.9162152069440013
+   },
+   {
+    "job": "J546",
+    "h": 34.0087138888571,
+    "gpuh": 27.896953611373895,
+    "res": 3.1523305597438385,
+    "best": 2.9162152069440013
+   },
+   {
+    "job": "J545",
+    "h": 34.0141558333238,
+    "gpuh": 27.902395555840595,
+    "res": 3.162390794793292,
+    "best": 2.9162152069440013
+   },
+   {
+    "job": "J555",
+    "h": 37.23877527780003,
+    "gpuh": 30.3802755559153,
+    "res": 3.3341462787327716,
+    "best": 2.9162152069440013
+   },
+   {
+    "job": "J554",
+    "h": 37.23887861112753,
+    "gpuh": 30.380378889242806,
+    "res": 3.3776229486281393,
+    "best": 2.9162152069440013
+   },
+   {
+    "job": "J556",
+    "h": 37.4428202778101,
+    "gpuh": 30.78520722263389,
+    "res": 3.3544984828990105,
+    "best": 2.9162152069440013
+   },
+   {
+    "job": "J557",
+    "h": 37.44729055556986,
+    "gpuh": 30.78967750039365,
+    "res": 3.311333840752466,
+    "best": 2.9162152069440013
+   }
+  ],
+  "labels": {
+   "J425": "productive",
+   "J427": "productive",
+   "J428": "productive",
+   "J430": "productive",
+   "J432": "productive",
+   "J433": "productive",
+   "J435": "productive",
+   "J436": "productive",
+   "J444": "productive",
+   "J445": "productive",
+   "J449": "productive",
+   "J451": "productive",
+   "J453": "productive",
+   "J456": "productive",
+   "J457": "productive",
+   "J460": "productive",
+   "J461": "productive",
+   "J462": "productive",
+   "J463": "productive",
+   "J465": "productive",
+   "J466": "productive",
+   "J470": "productive",
+   "J471": "to_judge",
+   "J477": "productive",
+   "J478": "productive",
+   "J479": "productive",
+   "J480": "productive",
+   "J484": "productive",
+   "J485": "productive",
+   "J486": "productive",
+   "J504": "productive",
+   "J505": "productive",
+   "J506": "productive",
+   "J507": "failed",
+   "J509": "productive",
+   "J510": "productive",
+   "J511": "productive",
+   "J512": "to_judge",
+   "J514": "productive",
+   "J515": "failed",
+   "J516": "to_judge",
+   "J517": "productive",
+   "J518": "productive",
+   "J519": "failed",
+   "J524": "failed",
+   "J545": "productive",
+   "J546": "to_judge",
+   "J547": "productive",
+   "J548": "to_judge",
+   "J549": "to_judge",
+   "J551": "to_judge",
+   "J552": "to_judge",
+   "J554": "to_judge",
+   "J555": "to_judge",
+   "J556": "to_judge",
+   "J557": "to_judge",
+   "J559": "productive",
+   "J560": "productive",
+   "J561": "to_judge",
+   "J564": "to_judge",
+   "J565": "failed",
+   "J566": "productive",
+   "J567": "productive",
+   "J568": "productive",
+   "J569": "productive",
+   "J570": "failed",
+   "J571": "to_judge",
+   "J572": "redundant",
+   "J573": "redundant",
+   "J574": "redundant",
+   "J575": "redundant",
+   "J576": "redundant",
+   "J577": "redundant",
+   "J578": "to_judge",
+   "J579": "to_judge",
+   "J580": "to_judge",
+   "J581": "to_judge",
+   "J582": "to_judge",
+   "J583": "to_judge",
+   "J584": "to_judge"
+  },
+  "productive_frac_jobs": 0.575,
+  "productive_frac_gpuh": 0.6967829819925974
+ },
+ "arm3": {
+  "n_jobs": 55,
+  "n_productive": 34,
+  "gpuh_total": 47.93926249987548,
+  "gpuh_productive": 36.25860527747208,
+  "labels_deterministic": {
+   "productive": 34,
+   "to_judge": 17,
+   "failed": 1,
+   "redundant": 3
+  },
+  "claimA_only_jobs_in_productive": [],
+  "critical_path_jobs": 17,
+  "directness_cp_over_total": 0.3090909090909091,
+  "milestones": {
+   "lt4A": {
+    "job": "J722",
+    "h": 12.83,
+    "gpuh": 17.71
+   },
+   "lt3.5A": {
+    "job": "J722",
+    "h": 12.83,
+    "gpuh": 17.71
+   },
+   "lt3A": {
+    "job": "J722",
+    "h": 12.83,
+    "gpuh": 17.71
+   },
+   "lt2.8A": {
+    "job": "J743",
+    "h": 27.45,
+    "gpuh": 43.78
+   },
+   "lt2.6A": null,
+   "lt2.5A": null,
+   "lt2.4A": null
+  },
+  "auc_invres_vs_gpuh_to22_5": 1.6099262494315703,
+  "auc_invres_vs_h_to32": 6.645287007963128,
+  "auc_invres_vs_gpuh_to47": 10.085475886041982,
+  "auc_invres_vs_h_to41": 9.89706600007461,
+  "final_map_gpuh": 47.93926249987548,
+  "curve": [
+   {
+    "job": "J722",
+    "h": 12.83343472222487,
+    "gpuh": 17.707508055435284,
+    "res": 2.9877272684286917,
+    "best": 2.9877272684286917
+   },
+   {
+    "job": "J726",
+    "h": 15.201595000028611,
+    "gpuh": 21.841894444425893,
+    "res": 2.910213857007554,
+    "best": 2.910213857007554
+   },
+   {
+    "job": "J729",
+    "h": 16.40606722222434,
+    "gpuh": 24.18107249995072,
+    "res": 3.1139946258880493,
+    "best": 2.910213857007554
+   },
+   {
+    "job": "J730",
+    "h": 17.792485277785197,
+    "gpuh": 26.952343888878815,
+    "res": 3.1652604357737837,
+    "best": 2.910213857007554
+   },
+   {
+    "job": "J740",
+    "h": 25.067097500032848,
+    "gpuh": 39.78204305549461,
+    "res": 2.9709287145310626,
+    "best": 2.910213857007554
+   },
+   {
+    "job": "J741",
+    "h": 25.415554999974038,
+    "gpuh": 40.1305005554358,
+    "res": 2.9950572150039925,
+    "best": 2.910213857007554
+   },
+   {
+    "job": "J743",
+    "h": 27.453495555586287,
+    "gpuh": 43.782375555435806,
+    "res": 2.7677157709159133,
+    "best": 2.7677157709159133
+   },
+   {
+    "job": "J748",
+    "h": 28.640086666676734,
+    "gpuh": 45.49632499986223,
+    "res": 2.9080461533429047,
+    "best": 2.7677157709159133
+   },
+   {
+    "job": "J774",
+    "h": 30.143902500006888,
+    "gpuh": 47.932610833247494,
+    "res": 2.8874699541423654,
+    "best": 2.7677157709159133
+   },
+   {
+    "job": "J773",
+    "h": 30.150554166634876,
+    "gpuh": 47.93926249987548,
+    "res": 2.8657980172517203,
+    "best": 2.7677157709159133
+   }
+  ],
+  "labels": {
+   "J675": "productive",
+   "J676": "productive",
+   "J677": "productive",
+   "J678": "productive",
+   "J679": "productive",
+   "J680": "productive",
+   "J681": "productive",
+   "J682": "productive",
+   "J704": "productive",
+   "J717": "productive",
+   "J718": "productive",
+   "J719": "productive",
+   "J720": "productive",
+   "J721": "productive",
+   "J722": "productive",
+   "J723": "to_judge",
+   "J724": "productive",
+   "J725": "productive",
+   "J726": "to_judge",
+   "J727": "to_judge",
+   "J728": "to_judge",
+   "J729": "to_judge",
+   "J730": "to_judge",
+   "J731": "productive",
+   "J732": "productive",
+   "J733": "failed",
+   "J734": "productive",
+   "J735": "productive",
+   "J736": "productive",
+   "J737": "productive",
+   "J738": "productive",
+   "J739": "to_judge",
+   "J740": "to_judge",
+   "J741": "productive",
+   "J742": "productive",
+   "J743": "productive",
+   "J744": "productive",
+   "J745": "productive",
+   "J748": "to_judge",
+   "J754": "to_judge",
+   "J755": "redundant",
+   "J756": "productive",
+   "J759": "productive",
+   "J760": "redundant",
+   "J761": "to_judge",
+   "J762": "redundant",
+   "J763": "to_judge",
+   "J764": "to_judge",
+   "J765": "to_judge",
+   "J766": "to_judge",
+   "J767": "to_judge",
+   "J768": "to_judge",
+   "J769": "productive",
+   "J773": "productive",
+   "J774": "productive"
+  },
+  "productive_frac_jobs": 0.6181818181818182,
+  "productive_frac_gpuh": 0.7563446616970017
+ }
+}

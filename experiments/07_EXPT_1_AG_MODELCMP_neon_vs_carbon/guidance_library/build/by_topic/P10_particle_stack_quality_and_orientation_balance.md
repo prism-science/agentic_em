@@ -1,0 +1,11 @@
+# Particle stack quality and orientation balance
+
+- A particle stack that is good enough for a consensus map may still be too noisy for local classification of a small region. Removing low-quality and redundant particles before local analysis reduces classification artefacts.
+- CryoSPARC Rebalance Orientations removes particles from over-represented viewing directions. Its intra-bin exclusion criterion decides which particles go; `alignments3D/alpha` is CryoSPARC's internal name for per-particle scale, so choosing it removes the lowest-scale particles in crowded views.
+- Rebalancing helps most when some views are strongly over-represented but none are missing entirely. Severe orientation bias can stretch or compress a map along the poorly sampled direction and cause anisotropic resolution.
+- In the case study, rebalancing with per-particle scale as the exclusion criterion removed about 300,000 particles.
+- A histogram of per-particle scale after refinement is informative. A second population or shoulder at low scale usually consists of low-contrast or poorly matching particles that contribute nothing or degrade the reconstruction. The case study saw two overlapping populations, visible as a shoulder on the main peak.
+- CryoSPARC Subset Particles by Statistic (new in v4.7) splits particles on a per-particle statistic such as per-particle scale, either by fitting Gaussians or by manual thresholds.
+- The case study kept particles with per-particle scale above 0.9 (manual single threshold), removing about 400,000 more and leaving about 1.6 million. Choosing a threshold that removes poor particles without hurting resolution may take trial and error.
+- After rebalancing and per-particle-scale filtering, the case study's consensus map had essentially unchanged quality and GSFSC resolution, with unmasked cFAR rising slightly (about 0.70 to 0.76). The benefit appeared later, in local refinement and classification.
+- The case study ran a control route that skipped denoising and junk detection, orientation rebalancing, per-particle-scale filtering and reference-based motion correction. It ended with about 3 million particles, and local refinement of the receptor with identical mask and settings showed radial plates and streaks of density — clear over-fitting.

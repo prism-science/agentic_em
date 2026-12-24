@@ -1,0 +1,148 @@
+#!/bin/bash
+# Start ONE EXPT_HET1 run's Antigravity CLI (`agy` 1.5.25) inside its own bubblewrap sandbox.
+#   sandbox-run <run> arm2mv kickoff|continue|smoke|prompt|selftest
+set -euo pipefail
+die() { echo "{\"type\":\"harness\",\"event\":\"sandbox-run error\",\"msg\":\"$*\"}"; exit 64; }
+RUN=${1-}; ARM=${2-}; MODE=${3-}
+[[ $RUN =~ ^(het1_(fc|nc)_rep[1-9]|test_het1_(fc|nc))$ ]] || die "bad run: $RUN"
+[[ $ARM = "arm2mv" ]] || die "bad arm: $ARM"
+
+H=$(cd "$(dirname "$0")/../.." && pwd)
+ROOT=$(cd "$H/.." && pwd)
+SB=$H/sandboxes/$RUN
+GW=$ROOT/r/g-$RUN.sock
+EG=$ROOT/r/e-$RUN.sock
+MN_DIR=$ROOT/r/ms-$RUN
+MN=$MN_DIR/m.sock
+AGY_BIN=${EMGW_AGY_BIN:-$H/local/agy/1.5.25}
+[ -x "$AGY_BIN" ] || AGY_BIN=$HOME/.gemini/bin/agy
+MODEL=gemini-4-neon-xhigh
+
+[ -d "$SB/run" ] && [ -d "$SB/home" ] || die "sandbox dirs missing (launcher stages them)"
+[ -S "$GW" ] && [ -S "$EG" ] || die "gateway sockets missing (start the gateway)"
+[ -S "$MN" ] || die "monitor socket missing at $MN (start the monitor service)"
+[ -x "$AGY_BIN" ] || die "agy binary missing at $AGY_BIN"
+[ -f "$SB/run/GEMINI.md" ] || die "GEMINI.md missing from staged run dir (re-render)"
+[ -f "$SB/run/LIBRARY.md" ] || [ -f "$SB/run/ORG.md" ] || die "neither LIBRARY.md nor ORG.md present in staged run dir"
+
+HOST_HYPHEN="sandbox-${RUN//_/-}"
+B=( --unshare-all --die-with-parent --new-session --hostname "$HOST_HYPHEN"
+    --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/sbin /sbin --symlink usr/lib /lib --symlink usr/lib64 /lib64
+    --proc /proc --dev /dev --tmpfs /tmp --tmpfs /run --dir /run/agentic-em
+    --ro-bind-try /etc/ssl /etc/ssl --ro-bind-try /etc/ca-certificates /etc/ca-certificates
+    --ro-bind-try /etc/localtime /etc/localtime --ro-bind-try /etc/nsswitch.conf /etc/nsswitch.conf
+    --ro-bind "$SB/etc/passwd" /etc/passwd --ro-bind "$SB/etc/group" /etc/group --ro-bind "$SB/etc/hosts" /etc/hosts
+    --ro-bind "$AGY_BIN" /opt/agy/agy
+    --ro-bind "$H/gateway/bin/emgw-client" /opt/agentic-em/bin/emgw-client
+    --symlink emgw-client /opt/agentic-em/bin/cs --symlink emgw-client /opt/agentic-em/bin/pod
+    --ro-bind "$H/local/bin/monitor-ack" /opt/agentic-em/bin/monitor-ack
+    --ro-bind "$H/local/bin/emgw-hook" /opt/agentic-em/bin/emgw-hook
+    --ro-bind "$H/local/bin/tcp2unix" /opt/agentic-em/bin/tcp2unix
+    --ro-bind "$H/local/bin/sandbox-selftest" /opt/agentic-em/bin/sandbox-selftest
+    --bind "$GW" /run/agentic-em/gw.sock
+    --bind "$EG" /run/agentic-em/egress.sock
+    --bind "$MN_DIR" /run/agentic-em/mon
+    --bind "$SB/home" /home/agent --bind "$SB/run" /home/agent/run )
+
+for f in GEMINI.md LIBRARY.md ORG.md guidance .agents sequences KICKOFF.txt CONTINUE.txt run.json; do
+  [ -e "$SB/run/$f" ] && B+=( --ro-bind "$SB/run/$f" "/home/agent/run/$f" )
+done
+
+B+=( --chdir /home/agent/run --clearenv
+     --setenv HOME /home/agent --setenv USER agent --setenv LOGNAME agent --setenv LANG C.UTF-8 --setenv TERM dumb
+     --setenv PATH /opt/agentic-em/bin:/opt/agy:/usr/bin:/bin
+     --setenv HTTPS_PROXY http://127.0.0.1:3128 --setenv https_proxy http://127.0.0.1:3128
+     --setenv HTTP_PROXY http://127.0.0.1:3128 --setenv http_proxy http://127.0.0.1:3128
+     --setenv CUDA_VISIBLE_DEVICES ""
+     --setenv MON_SOCK /run/agentic-em/mon/m.sock
+     --setenv AGENTIC_EM_RUN "$RUN"
+     --setenv AGENTIC_EM_ARM "$ARM"
+     --setenv AGENTIC_EM_MODEL "$MODEL" )
+
+if [ "$MODE" = selftest ]; then
+  exec bwrap "${B[@]}" -- /bin/bash -c '/opt/agentic-em/bin/tcp2unix & sleep 0.5; exec /opt/agentic-em/bin/sandbox-selftest'
+fi
+
+COMMON="--model $MODEL --output-format stream-json --dangerously-skip-permissions"
+PROMPT_TEXT=""
+SKIP_LIBRARY=0
+SKIP_MONITOR=0
+case $MODE in
+  kickoff)
+    PROMPT_TEXT=$(cat "$SB/run/KICKOFF.txt")
+    INNER="exec agy -p \"\$EMGW_PROMPT\" $COMMON --print-timeout 0"
+    ;;
+  smoke)
+    SKIP_LIBRARY=1
+    SKIP_MONITOR=1
+    PROMPT_TEXT="Setup smoke test. Do not use any tools. Reply with one line: SMOKE-OK followed by the exact model ID you are running as."
+    INNER="exec agy -p \"\$EMGW_PROMPT\" $COMMON --print-timeout 180s"
+    ;;
+  prompt)
+    [[ $RUN =~ ^test_het1_(fc|nc)$ ]] || die "prompt mode is for test_het1_* only"
+    PF=$H/tmp/${4-}; [[ ${4-} =~ ^[a-zA-Z0-9_.-]+$ && -f $PF ]] || die "no prompt file ${4-} in harness/tmp/"
+    TIMEOUT_S=${5:-300}; [[ $TIMEOUT_S =~ ^[0-9]+$ ]] || die "bad timeout seconds"
+    PROMPT_TEXT=$(cat "$PF")
+    INNER="exec agy -p \"\$EMGW_PROMPT\" $COMMON --print-timeout ${TIMEOUT_S}s"
+    ;;
+  continue)
+    [[ ${4-} =~ ^[0-9a-f-]{36}$ ]] || die "bad conversation id"
+    PROMPT_TEXT=$(cat "$SB/run/CONTINUE.txt")
+    if [ "${5-}" = extra ]; then
+      [ -f "$SB/continue_extra.txt" ] || die "continue_extra.txt missing"
+      EXTRA_TEXT=$(cat "$SB/continue_extra.txt")
+      if [ -n "${EXTRA_TEXT// }" ]; then
+        PROMPT_TEXT="${PROMPT_TEXT}"$'\n\n'"${EXTRA_TEXT}"
+      fi
+    fi
+    INNER="exec agy -p \"\$EMGW_PROMPT\" --resume ${4} $COMMON --print-timeout 0"
+    ;;
+  *) die "bad mode: $MODE";;
+esac
+
+HOST_BUS="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/bus"
+[ -S "$HOST_BUS" ] || die "host D-Bus socket missing at $HOST_BUS"
+[ -d "$HOME/.config/antigravity" ] || die "agy not signed in (~/.config/antigravity missing)"
+command -v xdg-dbus-proxy >/dev/null || die "xdg-dbus-proxy missing"
+
+DBUS_SOCK_REL="d-$RUN.sock"
+DBUS_SOCK="$ROOT/r/$DBUS_SOCK_REL"
+rm -f "$DBUS_SOCK"
+(cd "$ROOT/r" && exec xdg-dbus-proxy "unix:path=$HOST_BUS" "$DBUS_SOCK_REL" --filter --talk=org.freedesktop.secrets) &
+DPID=$!
+BWRAP_PID=""
+cleanup() {
+  if [ -n "$BWRAP_PID" ] && kill -0 "$BWRAP_PID" 2>/dev/null; then
+    kill -TERM "$BWRAP_PID" 2>/dev/null || true
+    wait "$BWRAP_PID" 2>/dev/null || true
+  fi
+  kill "$DPID" 2>/dev/null || true
+  wait "$DPID" 2>/dev/null || true
+  rm -f "$DBUS_SOCK"
+}
+trap cleanup EXIT
+trap 'if [ -n "$BWRAP_PID" ]; then kill -TERM "$BWRAP_PID" 2>/dev/null || true; fi' TERM INT HUP
+
+for _ in $(seq 1 25); do
+  [ -S "$DBUS_SOCK" ] && break
+  sleep 0.2
+done
+[ -S "$DBUS_SOCK" ] || die "xdg-dbus-proxy did not create $DBUS_SOCK"
+
+B+=( --bind "$DBUS_SOCK" /run/agentic-em/dbus.sock
+     --dir /home/agent/.config
+     --ro-bind "$HOME/.config/antigravity" /home/agent/.config/antigravity
+     --setenv DBUS_SESSION_BUS_ADDRESS unix:path=/run/agentic-em/dbus.sock
+     --setenv EMGW_PROMPT "$PROMPT_TEXT" )
+[ "$SKIP_LIBRARY" = 1 ] && B+=( --setenv EMGW_SKIP_LIBRARY 1 )
+[ "$SKIP_MONITOR" = 1 ] && B+=( --setenv EMGW_SKIP_MONITOR 1 )
+
+echo "{\"type\":\"harness\",\"event\":\"start\",\"run\":\"$RUN\",\"arm\":\"$ARM\",\"mode\":\"$MODE\",\"model\":\"$MODEL\",\"cli\":\"agy-1.5.25\",\"ts\":\"$(date -Is)\"}"
+bwrap "${B[@]}" -- /bin/bash -c "/opt/agentic-em/bin/tcp2unix & sleep 0.5; $INNER" &
+BWRAP_PID=$!
+set +e
+wait "$BWRAP_PID"
+RC=$?
+set -e
+BWRAP_PID=""
+exit "$RC"

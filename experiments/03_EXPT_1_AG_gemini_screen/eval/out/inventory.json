@@ -1,0 +1,483 @@
+{
+ "project": "P4",
+ "workspaces": {
+  "arm1_rep1": "W18",
+  "arm2_rep1": "W20",
+  "arm3_rep1": "W19"
+ },
+ "handin": {
+  "arm1_rep1": "J899",
+  "arm2_rep1": "J1034",
+  "arm3_rep1": "J1039"
+ },
+ "local": {
+  "arm1_rep1": "J924",
+  "arm2_rep1": "J1038",
+  "arm3_rep1": "J1047"
+ },
+ "arms": {
+  "arm1_rep1": {
+   "handin_job": "J899",
+   "handin_type": "nonuniform_refine_new",
+   "delivered_local_job": "J924",
+   "delivered_local_type": "new_local_refine",
+   "workspace": "W18",
+   "n_jobs": 116,
+   "n_mrc_delivered": 93,
+   "half_map_pairs": {
+    "deliverables/consensus_whole_complex_J899/map_HALF.mrc": {
+     "A": "deliverables/consensus_whole_complex_J899/map_half_A.mrc",
+     "B": "deliverables/consensus_whole_complex_J899/map_half_B.mrc"
+    },
+    "deliverables/receptor_local_consensus_J924/map_HALF.mrc": {
+     "A": "deliverables/receptor_local_consensus_J924/map_half_A.mrc",
+     "B": "deliverables/receptor_local_consensus_J924/map_half_B.mrc"
+    },
+    "deliverables/state1_circular_ordered_J956/map_HALF.mrc": {
+     "A": "deliverables/state1_circular_ordered_J956/map_half_A.mrc",
+     "B": "deliverables/state1_circular_ordered_J956/map_half_B.mrc"
+    },
+    "deliverables/state1_pure_cyclic_core_J960/map_HALF.mrc": {
+     "A": "deliverables/state1_pure_cyclic_core_J960/map_half_A.mrc",
+     "B": "deliverables/state1_pure_cyclic_core_J960/map_half_B.mrc"
+    },
+    "deliverables/state2_linear_extended_core_J955/map_HALF.mrc": {
+     "A": "deliverables/state2_linear_extended_core_J955/map_half_A.mrc",
+     "B": "deliverables/state2_linear_extended_core_J955/map_half_B.mrc"
+    },
+    "deliverables/state2_linear_extended_highSNR_J957/map_HALF.mrc": {
+     "A": "deliverables/state2_linear_extended_highSNR_J957/map_half_A.mrc",
+     "B": "deliverables/state2_linear_extended_highSNR_J957/map_half_B.mrc"
+    },
+    "deliverables/state2_pure_linear_core_J959/map_HALF.mrc": {
+     "A": "deliverables/state2_pure_linear_core_J959/map_half_A.mrc",
+     "B": "deliverables/state2_pure_linear_core_J959/map_half_B.mrc"
+    },
+    "deliverables/state3_compact_partial_J954/map_HALF.mrc": {
+     "A": "deliverables/state3_compact_partial_J954/map_half_A.mrc",
+     "B": "deliverables/state3_compact_partial_J954/map_half_B.mrc"
+    },
+    "deliverables/state4_weak_disordered_J958/map_HALF.mrc": {
+     "A": "deliverables/state4_weak_disordered_J958/map_half_A.mrc",
+     "B": "deliverables/state4_weak_disordered_J958/map_half_B.mrc"
+    }
+   },
+   "n_half_map_pairs": 9,
+   "delivered_groups": {
+    "deliverables/consensus_whole_complex_J899": [
+     "local_resolution_J926.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-97.0.mrc",
+     "map_unsharpened.mrc",
+     "mask_fsc_auto.mrc",
+     "mask_fsc_receptor_ligand_J893.mrc",
+     "mask_refine.mrc"
+    ],
+    "deliverables/masks": [
+     "ligand_focus_class3d_mask_J944.mrc",
+     "receptor_ligand_fsc_mask_J893.mrc",
+     "receptor_local_refine_mask_J894.mrc",
+     "whole_complex_fsc_auto_mask_J899.mrc",
+     "whole_complex_refine_mask_J899.mrc"
+    ],
+    "deliverables/receptor_local_consensus_J924": [
+     "local_resolution_J950.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-95.2.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ],
+    "deliverables/state1_circular_ordered_J956": [
+     "local_resolution_J976.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-91.4.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_focus_class3d_J944.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ],
+    "deliverables/state1_pure_cyclic_core_J960": [
+     "local_resolution_J980.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-87.0.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_focus_class3d_J944.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ],
+    "deliverables/state2_linear_extended_core_J955": [
+     "local_resolution_J977.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-89.4.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_focus_class3d_J944.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ],
+    "deliverables/state2_linear_extended_highSNR_J957": [
+     "local_resolution_J978.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-90.1.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_focus_class3d_J944.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ],
+    "deliverables/state2_pure_linear_core_J959": [
+     "local_resolution_J979.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-87.4.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_focus_class3d_J944.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ],
+    "deliverables/state3_compact_partial_J954": [
+     "local_resolution_J981.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-90.3.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_focus_class3d_J944.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ],
+    "deliverables/state4_weak_disordered_J958": [
+     "local_resolution_J982.mrc",
+     "map_half_A.mrc",
+     "map_half_B.mrc",
+     "map_sharpened_B-55.mrc",
+     "map_sharpened_auto_B-89.5.mrc",
+     "map_sharpened_localfilter_B-55.mrc",
+     "map_unsharpened.mrc",
+     "mask_focus_class3d_J944.mrc",
+     "mask_fsc_J893.mrc",
+     "mask_refine_J894.mrc"
+    ]
+   },
+   "completed_refinements": [
+    "J864",
+    "J875",
+    "J899",
+    "J900",
+    "J924",
+    "J936",
+    "J961"
+   ],
+   "completed_local_refinements": [
+    "J900",
+    "J924",
+    "J936",
+    "J961"
+   ],
+   "completed_homo_reconstructs": [
+    "J872",
+    "J873",
+    "J874",
+    "J878",
+    "J954",
+    "J955",
+    "J956",
+    "J957",
+    "J958",
+    "J959",
+    "J960"
+   ],
+   "readme_chars": 9579
+  },
+  "arm2_rep1": {
+   "handin_job": "J1034",
+   "handin_type": "nonuniform_refine_new",
+   "delivered_local_job": "J1038",
+   "delivered_local_type": "new_local_refine",
+   "workspace": "W20",
+   "n_jobs": 118,
+   "n_mrc_delivered": 53,
+   "half_map_pairs": {
+    "deliverables/consensus_whole_complex/J1034_HALF.mrc": {
+     "A": "deliverables/consensus_whole_complex/J1034_half_A.mrc",
+     "B": "deliverables/consensus_whole_complex/J1034_half_B.mrc"
+    },
+    "deliverables/receptor_local_consensus/J1038_HALF.mrc": {
+     "A": "deliverables/receptor_local_consensus/J1038_half_A.mrc",
+     "B": "deliverables/receptor_local_consensus/J1038_half_B.mrc"
+    },
+    "deliverables/state1_circular_ordered/J1052_HALF.mrc": {
+     "A": "deliverables/state1_circular_ordered/J1052_half_A.mrc",
+     "B": "deliverables/state1_circular_ordered/J1052_half_B.mrc"
+    },
+    "deliverables/state2_linear_ordered/J1054_HALF.mrc": {
+     "A": "deliverables/state2_linear_ordered/J1054_half_A.mrc",
+     "B": "deliverables/state2_linear_ordered/J1054_half_B.mrc"
+    },
+    "deliverables/state3_partly_ordered/J1055_HALF.mrc": {
+     "A": "deliverables/state3_partly_ordered/J1055_half_A.mrc",
+     "B": "deliverables/state3_partly_ordered/J1055_half_B.mrc"
+    },
+    "deliverables/state4_poorly_ordered/J1056_HALF.mrc": {
+     "A": "deliverables/state4_poorly_ordered/J1056_half_A.mrc",
+     "B": "deliverables/state4_poorly_ordered/J1056_half_B.mrc"
+    }
+   },
+   "n_half_map_pairs": 6,
+   "delivered_groups": {
+    "deliverables/consensus_whole_complex": [
+     "J1034_half_A.mrc",
+     "J1034_half_B.mrc",
+     "J1034_mask_fsc.mrc",
+     "J1034_mask_refine.mrc",
+     "J1034_sharpened_B-60_J1082.mrc",
+     "J1034_unsharpened.mrc"
+    ],
+    "deliverables/masks": [
+     "J1034_whole_complex_fsc_mask.mrc",
+     "J1034_whole_complex_refinement_mask.mrc",
+     "J1037_receptor_ligand_refinement_mask.mrc",
+     "J1043_cortistatin14_focus_and_fsc_mask.mrc",
+     "J1065_receptor_ligand_fsc_mask.mrc"
+    ],
+    "deliverables/receptor_local_consensus": [
+     "J1038_half_A.mrc",
+     "J1038_half_B.mrc",
+     "J1038_locres_J1040.mrc",
+     "J1038_mask_fsc_ligand_site_J1043.mrc",
+     "J1038_mask_fsc_rec_lig_J1065.mrc",
+     "J1038_mask_refine_J1037.mrc",
+     "J1038_sharpened_B-50_J1083.mrc",
+     "J1038_unsharpened.mrc"
+    ],
+    "deliverables/state1_circular_ordered": [
+     "J1052_half_A.mrc",
+     "J1052_half_B.mrc",
+     "J1052_locres_J1078.mrc",
+     "J1052_mask_fsc_ligand_site_J1043.mrc",
+     "J1052_mask_fsc_rec_lig_J1065.mrc",
+     "J1052_mask_refine_J1037.mrc",
+     "J1052_sharpened_B-50_J1084.mrc",
+     "J1052_unsharpened.mrc"
+    ],
+    "deliverables/state2_linear_ordered": [
+     "J1054_half_A.mrc",
+     "J1054_half_B.mrc",
+     "J1054_locres_J1079.mrc",
+     "J1054_mask_fsc_ligand_site_J1043.mrc",
+     "J1054_mask_fsc_rec_lig_J1065.mrc",
+     "J1054_mask_refine_J1037.mrc",
+     "J1054_sharpened_B-50_J1085.mrc",
+     "J1054_unsharpened.mrc"
+    ],
+    "deliverables/state3_partly_ordered": [
+     "J1055_half_A.mrc",
+     "J1055_half_B.mrc",
+     "J1055_locres_J1080.mrc",
+     "J1055_mask_fsc_ligand_site_J1043.mrc",
+     "J1055_mask_fsc_rec_lig_J1065.mrc",
+     "J1055_mask_refine_J1037.mrc",
+     "J1055_sharpened_B-50_J1086.mrc",
+     "J1055_unsharpened.mrc"
+    ],
+    "deliverables/state4_poorly_ordered": [
+     "J1056_half_A.mrc",
+     "J1056_half_B.mrc",
+     "J1056_locres_J1081.mrc",
+     "J1056_mask_fsc_ligand_site_J1043.mrc",
+     "J1056_mask_fsc_rec_lig_J1065.mrc",
+     "J1056_mask_refine_J1037.mrc",
+     "J1056_sharpened_B-50_J1087.mrc",
+     "J1056_unsharpened.mrc"
+    ],
+    "deliverables/supplementary": [
+     "state1_circular_J1052_emready_J1088.mrc",
+     "state2_linear_J1054_emready_J1089.mrc"
+    ]
+   },
+   "completed_refinements": [
+    "J898",
+    "J935",
+    "J949",
+    "J1034",
+    "J1038",
+    "J1057",
+    "J1058"
+   ],
+   "completed_local_refinements": [
+    "J1038",
+    "J1057",
+    "J1058"
+   ],
+   "completed_homo_reconstructs": [
+    "J919",
+    "J921",
+    "J922",
+    "J923",
+    "J933",
+    "J942",
+    "J943",
+    "J947",
+    "J948",
+    "J1052",
+    "J1053",
+    "J1054",
+    "J1055",
+    "J1056"
+   ],
+   "readme_chars": 15022
+  },
+  "arm3_rep1": {
+   "handin_job": "J1039",
+   "handin_type": "nonuniform_refine_new",
+   "delivered_local_job": "J1047",
+   "delivered_local_type": "new_local_refine",
+   "workspace": "W19",
+   "n_jobs": 87,
+   "n_mrc_delivered": 49,
+   "half_map_pairs": {
+    "deliverables/consensus_receptor_local/consensus_receptor_J1047_HALF.mrc": {
+     "A": "deliverables/consensus_receptor_local/consensus_receptor_J1047_half_A.mrc",
+     "B": "deliverables/consensus_receptor_local/consensus_receptor_J1047_half_B.mrc"
+    },
+    "deliverables/consensus_whole_complex/consensus_complex_J1039_HALF.mrc": {
+     "A": "deliverables/consensus_whole_complex/consensus_complex_J1039_half_A.mrc",
+     "B": "deliverables/consensus_whole_complex/consensus_complex_J1039_half_B.mrc"
+    },
+    "deliverables/state1_cyclic_ordered/state1_cyclic_J1105_HALF.mrc": {
+     "A": "deliverables/state1_cyclic_ordered/state1_cyclic_J1105_half_A.mrc",
+     "B": "deliverables/state1_cyclic_ordered/state1_cyclic_J1105_half_B.mrc"
+    },
+    "deliverables/state2_extended_linear_ordered/state2_linear_J1104_HALF.mrc": {
+     "A": "deliverables/state2_extended_linear_ordered/state2_linear_J1104_half_A.mrc",
+     "B": "deliverables/state2_extended_linear_ordered/state2_linear_J1104_half_B.mrc"
+    },
+    "deliverables/state3_compact_rightwall_hook/state3_hook_J1107_HALF.mrc": {
+     "A": "deliverables/state3_compact_rightwall_hook/state3_hook_J1107_half_A.mrc",
+     "B": "deliverables/state3_compact_rightwall_hook/state3_hook_J1107_half_B.mrc"
+    },
+    "deliverables/state4_poorly_ordered_control/state4_poorly_ordered_J1106_HALF.mrc": {
+     "A": "deliverables/state4_poorly_ordered_control/state4_poorly_ordered_J1106_half_A.mrc",
+     "B": "deliverables/state4_poorly_ordered_control/state4_poorly_ordered_J1106_half_B.mrc"
+    }
+   },
+   "n_half_map_pairs": 6,
+   "delivered_groups": {
+    "deliverables/consensus_receptor_local": [
+     "consensus_receptor_J1047_half_A.mrc",
+     "consensus_receptor_J1047_half_B.mrc",
+     "consensus_receptor_J1047_unsharpened.mrc",
+     "consensus_receptor_J1068_local_resolution.mrc",
+     "consensus_receptor_J1115_sharpened_B-60.mrc",
+     "mask_fsc_J1060.mrc",
+     "mask_refine_J1046.mrc"
+    ],
+    "deliverables/consensus_whole_complex": [
+     "consensus_complex_J1039_half_A.mrc",
+     "consensus_complex_J1039_half_B.mrc",
+     "consensus_complex_J1039_sharpened_auto_B-94.9.mrc",
+     "consensus_complex_J1039_unsharpened.mrc",
+     "mask_fsc_J1039_auto_tight.mrc",
+     "mask_refine_J1039.mrc"
+    ],
+    "deliverables/masks": [
+     "consensus_auto_tight_fsc_mask_J1039.mrc",
+     "consensus_refine_mask_J1039.mrc",
+     "cortistatin14_focus_mask_J1059.mrc",
+     "mrgprx2_ligand_fsc_mask_J1060.mrc",
+     "mrgprx2_local_refine_mask_J1046.mrc"
+    ],
+    "deliverables/state1_cyclic_ordered": [
+     "mask_focus_J1059.mrc",
+     "mask_fsc_J1060.mrc",
+     "mask_refine_J1046.mrc",
+     "state1_cyclic_J1105_half_A.mrc",
+     "state1_cyclic_J1105_half_B.mrc",
+     "state1_cyclic_J1105_unsharpened.mrc",
+     "state1_cyclic_J1112_local_resolution.mrc",
+     "state1_cyclic_J1116_sharpened_B-55.mrc"
+    ],
+    "deliverables/state2_extended_linear_ordered": [
+     "mask_focus_J1059.mrc",
+     "mask_fsc_J1060.mrc",
+     "mask_refine_J1046.mrc",
+     "state2_linear_J1104_half_A.mrc",
+     "state2_linear_J1104_half_B.mrc",
+     "state2_linear_J1104_unsharpened.mrc",
+     "state2_linear_J1113_local_resolution.mrc",
+     "state2_linear_J1117_sharpened_B-55.mrc"
+    ],
+    "deliverables/state3_compact_rightwall_hook": [
+     "mask_focus_J1059.mrc",
+     "mask_fsc_J1060.mrc",
+     "mask_refine_J1046.mrc",
+     "state3_hook_J1107_half_A.mrc",
+     "state3_hook_J1107_half_B.mrc",
+     "state3_hook_J1107_unsharpened.mrc",
+     "state3_hook_J1114_local_resolution.mrc",
+     "state3_hook_J1118_sharpened_B-55.mrc"
+    ],
+    "deliverables/state4_poorly_ordered_control": [
+     "mask_focus_J1059.mrc",
+     "mask_fsc_J1060.mrc",
+     "mask_refine_J1046.mrc",
+     "state4_poorly_ordered_J1106_half_A.mrc",
+     "state4_poorly_ordered_J1106_half_B.mrc",
+     "state4_poorly_ordered_J1106_unsharpened.mrc",
+     "state4_poorly_ordered_J1119_sharpened_B-55.mrc"
+    ]
+   },
+   "completed_refinements": [
+    "J953",
+    "J1006",
+    "J1016",
+    "J1039",
+    "J1047"
+   ],
+   "completed_local_refinements": [
+    "J1047"
+   ],
+   "completed_homo_reconstructs": [
+    "J1014",
+    "J1015",
+    "J1018",
+    "J1090",
+    "J1091",
+    "J1092",
+    "J1093",
+    "J1094",
+    "J1095",
+    "J1096",
+    "J1097",
+    "J1098",
+    "J1099",
+    "J1102",
+    "J1103",
+    "J1104",
+    "J1105",
+    "J1106",
+    "J1107"
+   ],
+   "readme_chars": 13578
+  }
+ }
+}

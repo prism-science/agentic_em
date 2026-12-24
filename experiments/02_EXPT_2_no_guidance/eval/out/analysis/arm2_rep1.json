@@ -1,0 +1,1564 @@
+{
+ "run": "arm2_rep1",
+ "arm": "arm2",
+ "warnings": [
+  "GPU sampler never saw a GPU process (nvidia-smi shows no PIDs in the pod): standalone GPU-h unmeasured, idle = allocated - CryoSPARC GPU-h is an upper bound"
+ ],
+ "convergence": {
+  "final_map_job": "J567",
+  "deliverable_jobs": [
+   "J567",
+   "J511",
+   "J514",
+   "J545",
+   "J547",
+   "J559",
+   "J560",
+   "J566",
+   "J568",
+   "J569"
+  ],
+  "basis": "uids in deliverables/ file names",
+  "run_started": "2026-12-01 18:32:55+00:00",
+  "final_map_completed": "2026-12-03 11:11:39.117000+00:00",
+  "hours_to_final_map_wall": 40.646,
+  "hours_to_final_map_active": 20.056,
+  "hours_to_last_deliverable_job_active": 20.092,
+  "run_hours_wall": 41.972,
+  "run_hours_active": 21.382,
+  "account_paused_hours_total": 20.589,
+  "continuations": 0,
+  "exit_reason": "DONE (hand-in check passed)"
+ },
+ "gpu_hours": {
+  "cryosparc_total": 30.939,
+  "cryosparc_productive": 24.128,
+  "cryosparc_diagnostic": 0.0,
+  "cryosparc_dead_end_completed": 6.811,
+  "cryosparc_dead_end_failed_killed": 0.0,
+  "cryosparc_dead_end_share": 0.22,
+  "cryosparc_jobs_unmeasured": 4,
+  "standalone_sampled": 0,
+  "cryosparc_sampled": 0.0,
+  "sampler_blind": true,
+  "idle_sampled": 53.005,
+  "allocated": 83.943,
+  "samples": 1220
+ },
+ "tokens": {
+  "total": {
+   "input_tokens": 1018,
+   "output_tokens": 7212,
+   "cache_read_input_tokens": 28562155,
+   "cache_creation_input_tokens": 9074406
+  },
+  "total_all_kinds": 37644791,
+  "model_calls": 501,
+  "per_agent": {
+   "lead": {
+    "input_tokens": 46,
+    "output_tokens": 903,
+    "cache_read_input_tokens": 669052,
+    "cache_creation_input_tokens": 249214,
+    "calls": 22
+   },
+   "task-specialist-01": {
+    "input_tokens": 160,
+    "output_tokens": 849,
+    "cache_read_input_tokens": 3622150,
+    "cache_creation_input_tokens": 1385244,
+    "calls": 76
+   },
+   "task-specialist-02": {
+    "input_tokens": 322,
+    "output_tokens": 2040,
+    "cache_read_input_tokens": 7386828,
+    "cache_creation_input_tokens": 3185834,
+    "calls": 160
+   },
+   "task-specialist-03": {
+    "input_tokens": 340,
+    "output_tokens": 2714,
+    "cache_read_input_tokens": 10497346,
+    "cache_creation_input_tokens": 3735083,
+    "calls": 168
+   },
+   "task-specialist-04": {
+    "input_tokens": 150,
+    "output_tokens": 706,
+    "cache_read_input_tokens": 6386779,
+    "cache_creation_input_tokens": 519031,
+    "calls": 75
+   }
+  },
+  "by_path_approx": {
+   "setup": {
+    "input_tokens": 40,
+    "output_tokens": 237,
+    "cache_read_input_tokens": 520870,
+    "cache_creation_input_tokens": 62151,
+    "calls": 20
+   },
+   "productive": {
+    "input_tokens": 410,
+    "output_tokens": 2383,
+    "cache_read_input_tokens": 10077454,
+    "cache_creation_input_tokens": 3897097,
+    "calls": 201
+   },
+   "dead_end": {
+    "input_tokens": 266,
+    "output_tokens": 1455,
+    "cache_read_input_tokens": 8066024,
+    "cache_creation_input_tokens": 3337632,
+    "calls": 132
+   },
+   "dead_end_failed": {
+    "input_tokens": 136,
+    "output_tokens": 817,
+    "cache_read_input_tokens": 3563994,
+    "cache_creation_input_tokens": 865342,
+    "calls": 68
+   },
+   "wrap_up": {
+    "input_tokens": 166,
+    "output_tokens": 2320,
+    "cache_read_input_tokens": 6333813,
+    "cache_creation_input_tokens": 912184,
+    "calls": 80
+   }
+  },
+  "dead_end_share_approx": 0.421,
+  "dead_end_output_share_approx": 0.315,
+  "session_totals": {
+   "api_equiv_cost_usd": 57.18,
+   "outputTokens": 259120,
+   "thinkingTokens": 56338,
+   "inputTokens": 18091,
+   "cacheReadInputTokens": 28952349,
+   "cacheCreationInputTokens": 9076502
+  },
+  "matches_run_meta": true
+ },
+ "job_counts": {
+  "productive": 46,
+  "dead_end": 28,
+  "dead_end_failed": 6
+ },
+ "jobs": [
+  {
+   "uid": "J425",
+   "type": "curate_exposures_v2",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-01 18:35:25.181000+00:00",
+   "completed_at": "2026-12-01 18:35:53.628000+00:00",
+   "parents": [
+    "J5",
+    "J6"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J427",
+   "type": "exposure_sets",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-01 18:36:23.834000+00:00",
+   "completed_at": "2026-12-01 18:36:33.203000+00:00",
+   "parents": [
+    "J425"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J428",
+   "type": "blob_picker_gpu",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.098,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-01 18:36:39.436000+00:00",
+   "completed_at": "2026-12-01 18:42:39.282000+00:00",
+   "parents": [
+    "J427"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J430",
+   "type": "inspect_picks_v2",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 10:02:45.285000+00:00",
+   "completed_at": "2026-12-02 10:03:10.382000+00:00",
+   "parents": [
+    "J428"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J432",
+   "type": "extract_micrographs_multi",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 2,
+   "gpu_hours": 0.18,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 10:03:17.629000+00:00",
+   "completed_at": "2026-12-02 10:08:48.338000+00:00",
+   "parents": [
+    "J430"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J433",
+   "type": "class_2D_new",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 2,
+   "gpu_hours": 0.234,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 10:09:05.582000+00:00",
+   "completed_at": "2026-12-02 10:16:11.922000+00:00",
+   "parents": [
+    "J432"
+   ],
+   "notebook_mentions": 3
+  },
+  {
+   "uid": "J435",
+   "type": "select_2D",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 10:17:04.698000+00:00",
+   "completed_at": "2026-12-02 10:17:19.443000+00:00",
+   "parents": [
+    "J433"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J436",
+   "type": "template_picker_gpu",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 1.804,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 10:17:26.408000+00:00",
+   "completed_at": "2026-12-02 12:05:47.721000+00:00",
+   "parents": [
+    "J425",
+    "J435"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J444",
+   "type": "inspect_picks_v2",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 12:10:16.557000+00:00",
+   "completed_at": "2026-12-02 12:21:46.776000+00:00",
+   "parents": [
+    "J436"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J445",
+   "type": "extract_micrographs_multi",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 2,
+   "gpu_hours": 2.116,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 12:22:07.731000+00:00",
+   "completed_at": "2026-12-02 13:25:44.070000+00:00",
+   "parents": [
+    "J444"
+   ],
+   "notebook_mentions": 6
+  },
+  {
+   "uid": "J449",
+   "type": "class_2D_new",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 2,
+   "gpu_hours": 2.22,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 13:25:50.466000+00:00",
+   "completed_at": "2026-12-02 14:32:31.809000+00:00",
+   "parents": [
+    "J445"
+   ],
+   "notebook_mentions": 5
+  },
+  {
+   "uid": "J451",
+   "type": "select_2D",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 14:34:29.592000+00:00",
+   "completed_at": "2026-12-02 14:35:07.727000+00:00",
+   "parents": [
+    "J449"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J453",
+   "type": "class_2D_new",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 2,
+   "gpu_hours": 1.026,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 14:35:27.497000+00:00",
+   "completed_at": "2026-12-02 15:06:20.206000+00:00",
+   "parents": [
+    "J451"
+   ],
+   "notebook_mentions": 4
+  },
+  {
+   "uid": "J456",
+   "type": "select_2D",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 15:16:18.631000+00:00",
+   "completed_at": "2026-12-02 15:16:43.654000+00:00",
+   "parents": [
+    "J453"
+   ],
+   "notebook_mentions": 5
+  },
+  {
+   "uid": "J457",
+   "type": "extract_micrographs_multi",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 2,
+   "gpu_hours": 2.264,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-01",
+   "created_at": "2026-12-02 15:16:51.914000+00:00",
+   "completed_at": "2026-12-02 16:24:52.952000+00:00",
+   "parents": [
+    "J445",
+    "J456"
+   ],
+   "notebook_mentions": 6
+  },
+  {
+   "uid": "J460",
+   "type": "particle_sets",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 16:25:52.636000+00:00",
+   "completed_at": "2026-12-02 16:26:07.010000+00:00",
+   "parents": [
+    "J456"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J461",
+   "type": "particle_sets",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 16:26:15.709000+00:00",
+   "completed_at": "2026-12-02 16:26:39.874000+00:00",
+   "parents": [
+    "J445"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J462",
+   "type": "homo_abinit",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.481,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 16:26:43.527000+00:00",
+   "completed_at": "2026-12-02 16:55:41.980000+00:00",
+   "parents": [
+    "J460"
+   ],
+   "notebook_mentions": 7
+  },
+  {
+   "uid": "J463",
+   "type": "homo_abinit",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.575,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 16:26:44.279000+00:00",
+   "completed_at": "2026-12-02 17:01:21.969000+00:00",
+   "parents": [
+    "J461"
+   ],
+   "notebook_mentions": 6
+  },
+  {
+   "uid": "J465",
+   "type": "hetero_refine",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 1.696,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 17:01:40.203000+00:00",
+   "completed_at": "2026-12-02 18:43:45.565000+00:00",
+   "parents": [
+    "J456",
+    "J462",
+    "J463"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J466",
+   "type": "hetero_refine",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 2.944,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 17:01:45.892000+00:00",
+   "completed_at": "2026-12-02 19:58:38.776000+00:00",
+   "parents": [
+    "J445",
+    "J462",
+    "J463"
+   ],
+   "notebook_mentions": 7
+  },
+  {
+   "uid": "J470",
+   "type": "hetero_refine",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.861,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 18:55:48.884000+00:00",
+   "completed_at": "2026-12-02 19:47:36.657000+00:00",
+   "parents": [
+    "J465"
+   ],
+   "notebook_mentions": 11
+  },
+  {
+   "uid": "J471",
+   "type": "particle_sets",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 18:55:58.253000+00:00",
+   "completed_at": "2026-12-02 18:56:20.079000+00:00",
+   "parents": [
+    "J457",
+    "J465"
+   ],
+   "notebook_mentions": 0
+  },
+  {
+   "uid": "J477",
+   "type": "particle_sets",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 20:09:11.516000+00:00",
+   "completed_at": "2026-12-02 20:09:34.660000+00:00",
+   "parents": [
+    "J457",
+    "J470"
+   ],
+   "notebook_mentions": 3
+  },
+  {
+   "uid": "J478",
+   "type": "nonuniform_refine_new",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.411,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 20:09:43.170000+00:00",
+   "completed_at": "2026-12-02 20:34:26.896000+00:00",
+   "parents": [
+    "J470",
+    "J477"
+   ],
+   "notebook_mentions": 11
+  },
+  {
+   "uid": "J479",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 20:11:31.373000+00:00",
+   "completed_at": "2026-12-02 20:11:53.464000+00:00",
+   "parents": [
+    "J466"
+   ],
+   "notebook_mentions": 4
+  },
+  {
+   "uid": "J480",
+   "type": "hetero_refine",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 2.28,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 20:11:59.825000+00:00",
+   "completed_at": "2026-12-02 22:28:57.406000+00:00",
+   "parents": [
+    "J466",
+    "J470",
+    "J479"
+   ],
+   "notebook_mentions": 8
+  },
+  {
+   "uid": "J484",
+   "type": "ctf_refine_global",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.121,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 20:34:44.359000+00:00",
+   "completed_at": "2026-12-02 20:42:06.282000+00:00",
+   "parents": [
+    "J478"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J485",
+   "type": "ctf_refine_local",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.056,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 20:42:16.362000+00:00",
+   "completed_at": "2026-12-02 20:45:45.367000+00:00",
+   "parents": [
+    "J478",
+    "J484"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J486",
+   "type": "nonuniform_refine_new",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.345,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 20:45:54.619000+00:00",
+   "completed_at": "2026-12-02 21:06:43.533000+00:00",
+   "parents": [
+    "J478",
+    "J485"
+   ],
+   "notebook_mentions": 22
+  },
+  {
+   "uid": "J504",
+   "type": "particle_sets",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 22:29:47.406000+00:00",
+   "completed_at": "2026-12-02 22:30:09.375000+00:00",
+   "parents": [
+    "J479",
+    "J480"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J505",
+   "type": "particle_sets",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 22:30:11.078000+00:00",
+   "completed_at": "2026-12-02 22:30:35.244000+00:00",
+   "parents": [
+    "J480",
+    "J486"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J506",
+   "type": "extract_micrographs_multi",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 2,
+   "gpu_hours": 2.302,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-02 22:30:43.885000+00:00",
+   "completed_at": "2026-12-02 23:39:52.407000+00:00",
+   "parents": [
+    "J445",
+    "J504"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J507",
+   "type": "nonuniform_refine_new",
+   "status": "failed",
+   "class": "dead_end_failed",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": true,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-03 01:01:22.286000+00:00",
+   "completed_at": "None",
+   "parents": [
+    "J486",
+    "J505",
+    "J506"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J509",
+   "type": "ctf_refine_global",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.182,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-03 01:01:56.154000+00:00",
+   "completed_at": "2026-12-03 01:12:58.624000+00:00",
+   "parents": [
+    "J486",
+    "J505",
+    "J506"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J510",
+   "type": "ctf_refine_local",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.073,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-03 01:13:06.246000+00:00",
+   "completed_at": "2026-12-03 01:17:36.331000+00:00",
+   "parents": [
+    "J486",
+    "J509"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J511",
+   "type": "nonuniform_refine_new",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.52,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-03 01:17:40.548000+00:00",
+   "completed_at": "2026-12-03 01:48:58.460000+00:00",
+   "parents": [
+    "J486",
+    "J510"
+   ],
+   "notebook_mentions": 35
+  },
+  {
+   "uid": "J512",
+   "type": "orientation_diagnostics",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-02",
+   "created_at": "2026-12-03 01:17:47.002000+00:00",
+   "completed_at": "2026-12-03 01:19:03.934000+00:00",
+   "parents": [
+    "J486"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J514",
+   "type": "import_volumes",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 01:57:24.604000+00:00",
+   "completed_at": "2026-12-03 01:57:36.415000+00:00",
+   "parents": [],
+   "notebook_mentions": 19
+  },
+  {
+   "uid": "J515",
+   "type": "import_volumes",
+   "status": "failed",
+   "class": "dead_end_failed",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 01:58:09.300000+00:00",
+   "completed_at": "None",
+   "parents": [],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J516",
+   "type": "import_volumes",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 01:58:28.030000+00:00",
+   "completed_at": "2026-12-03 01:58:39.366000+00:00",
+   "parents": [],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J517",
+   "type": "import_volumes",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 01:59:13.592000+00:00",
+   "completed_at": "2026-12-03 01:59:25.023000+00:00",
+   "parents": [],
+   "notebook_mentions": 3
+  },
+  {
+   "uid": "J518",
+   "type": "particle_subtract",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.483,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 01:59:44.586000+00:00",
+   "completed_at": "2026-12-03 02:28:48.721000+00:00",
+   "parents": [
+    "J511",
+    "J517"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J519",
+   "type": "new_local_refine",
+   "status": "killed",
+   "class": "dead_end_failed",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": true,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 01:59:46.760000+00:00",
+   "completed_at": "None",
+   "parents": [
+    "J511",
+    "J514"
+   ],
+   "notebook_mentions": 5
+  },
+  {
+   "uid": "J524",
+   "type": "new_local_refine",
+   "status": "killed",
+   "class": "dead_end_failed",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": true,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 02:28:56.757000+00:00",
+   "completed_at": "None",
+   "parents": [
+    "J511",
+    "J514",
+    "J518"
+   ],
+   "notebook_mentions": 3
+  },
+  {
+   "uid": "J545",
+   "type": "new_local_refine",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.761,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 03:47:57.784000+00:00",
+   "completed_at": "2026-12-03 04:33:45.961000+00:00",
+   "parents": [
+    "J511",
+    "J514",
+    "J518"
+   ],
+   "notebook_mentions": 33
+  },
+  {
+   "uid": "J546",
+   "type": "new_local_refine",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.754,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 03:48:00.694000+00:00",
+   "completed_at": "2026-12-03 04:33:26.370000+00:00",
+   "parents": [
+    "J511",
+    "J514"
+   ],
+   "notebook_mentions": 3
+  },
+  {
+   "uid": "J547",
+   "type": "import_volumes",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 06:02:34.054000+00:00",
+   "completed_at": "2026-12-03 06:02:46.800000+00:00",
+   "parents": [],
+   "notebook_mentions": 7
+  },
+  {
+   "uid": "J548",
+   "type": "class_3D",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.61,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 06:03:02.850000+00:00",
+   "completed_at": "2026-12-03 06:39:43.306000+00:00",
+   "parents": [
+    "J514",
+    "J545",
+    "J547"
+   ],
+   "notebook_mentions": 11
+  },
+  {
+   "uid": "J549",
+   "type": "class_3D",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.871,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 06:03:05.112000+00:00",
+   "completed_at": "2026-12-03 06:55:29.845000+00:00",
+   "parents": [
+    "J514",
+    "J545",
+    "J547"
+   ],
+   "notebook_mentions": 9
+  },
+  {
+   "uid": "J551",
+   "type": "import_volumes",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 06:54:52.555000+00:00",
+   "completed_at": "2026-12-03 06:55:05.069000+00:00",
+   "parents": [],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J552",
+   "type": "class_3D",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.583,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 06:55:09.849000+00:00",
+   "completed_at": "2026-12-03 07:30:13.479000+00:00",
+   "parents": [
+    "J514",
+    "J545",
+    "J551"
+   ],
+   "notebook_mentions": 11
+  },
+  {
+   "uid": "J554",
+   "type": "new_local_refine",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.208,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 07:34:38.390000+00:00",
+   "completed_at": "2026-12-03 07:47:14.963000+00:00",
+   "parents": [
+    "J514",
+    "J545",
+    "J552"
+   ],
+   "notebook_mentions": 5
+  },
+  {
+   "uid": "J555",
+   "type": "new_local_refine",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.206,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 07:34:40.581000+00:00",
+   "completed_at": "2026-12-03 07:47:14.591000+00:00",
+   "parents": [
+    "J514",
+    "J545",
+    "J552"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J556",
+   "type": "new_local_refine",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.203,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 07:34:42.766000+00:00",
+   "completed_at": "2026-12-03 07:59:29.153000+00:00",
+   "parents": [
+    "J514",
+    "J545",
+    "J552"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J557",
+   "type": "new_local_refine",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.207,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 07:34:44.932000+00:00",
+   "completed_at": "2026-12-03 07:59:45.246000+00:00",
+   "parents": [
+    "J514",
+    "J545",
+    "J552"
+   ],
+   "notebook_mentions": 4
+  },
+  {
+   "uid": "J559",
+   "type": "local_resolution",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.026,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 08:02:12.444000+00:00",
+   "completed_at": "2026-12-03 08:03:54.788000+00:00",
+   "parents": [
+    "J514",
+    "J545"
+   ],
+   "notebook_mentions": 6
+  },
+  {
+   "uid": "J560",
+   "type": "local_resolution",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.025,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 08:02:13.629000+00:00",
+   "completed_at": "2026-12-03 08:03:56.182000+00:00",
+   "parents": [
+    "J511",
+    "J514"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J561",
+   "type": "var_3D",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 2.365,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 08:04:59.208000+00:00",
+   "completed_at": "2026-12-03 10:26:59.149000+00:00",
+   "parents": [
+    "J545",
+    "J547"
+   ],
+   "notebook_mentions": 6
+  },
+  {
+   "uid": "J564",
+   "type": "var_3D_disp",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.04,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:07:32.461000+00:00",
+   "completed_at": "2026-12-03 11:10:04.586000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 3
+  },
+  {
+   "uid": "J565",
+   "type": "var_3D_disp",
+   "status": "killed",
+   "class": "dead_end_failed",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": true,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:07:33.756000+00:00",
+   "completed_at": "None",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J566",
+   "type": "sharpen",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-04",
+   "created_at": "2026-12-03 11:10:40.972000+00:00",
+   "completed_at": "2026-12-03 11:11:33.802000+00:00",
+   "parents": [
+    "J514",
+    "J545"
+   ],
+   "notebook_mentions": 5
+  },
+  {
+   "uid": "J567",
+   "type": "sharpen",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-04",
+   "created_at": "2026-12-03 11:10:42.244000+00:00",
+   "completed_at": "2026-12-03 11:11:39.117000+00:00",
+   "parents": [
+    "J514",
+    "J545"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J568",
+   "type": "local_filter",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.009,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-04",
+   "created_at": "2026-12-03 11:10:43.275000+00:00",
+   "completed_at": "2026-12-03 11:11:29.922000+00:00",
+   "parents": [
+    "J559"
+   ],
+   "notebook_mentions": 4
+  },
+  {
+   "uid": "J569",
+   "type": "local_filter",
+   "status": "completed",
+   "class": "productive",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.035,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-04",
+   "created_at": "2026-12-03 11:10:44.036000+00:00",
+   "completed_at": "2026-12-03 11:13:47.517000+00:00",
+   "parents": [
+    "J559"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J570",
+   "type": "snowflake",
+   "status": "failed",
+   "class": "dead_end_failed",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:43:13.080000+00:00",
+   "completed_at": "2026-12-03 11:43:33.113000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J571",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:44:19.581000+00:00",
+   "completed_at": "2026-12-03 11:44:35.305000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J572",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:44:35.868000+00:00",
+   "completed_at": "2026-12-03 11:44:52.687000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J573",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:44:53.263000+00:00",
+   "completed_at": "2026-12-03 11:45:09.070000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J574",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:45:09.646000+00:00",
+   "completed_at": "2026-12-03 11:45:26.891000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J575",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:45:27.465000+00:00",
+   "completed_at": "2026-12-03 11:45:43.386000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J576",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:45:43.954000+00:00",
+   "completed_at": "2026-12-03 11:45:59.571000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J577",
+   "type": "snowflake",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 0,
+   "gpu_hours": 0.0,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:00.154000+00:00",
+   "completed_at": "2026-12-03 11:46:16.882000+00:00",
+   "parents": [
+    "J561"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J578",
+   "type": "homo_reconstruct",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.116,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:20.884000+00:00",
+   "completed_at": "2026-12-03 11:53:35.624000+00:00",
+   "parents": [
+    "J514",
+    "J571"
+   ],
+   "notebook_mentions": 2
+  },
+  {
+   "uid": "J579",
+   "type": "homo_reconstruct",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.12,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:22.864000+00:00",
+   "completed_at": "2026-12-03 11:53:56.316000+00:00",
+   "parents": [
+    "J514",
+    "J572"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J580",
+   "type": "homo_reconstruct",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.117,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:24.605000+00:00",
+   "completed_at": "2026-12-03 12:00:56.921000+00:00",
+   "parents": [
+    "J514",
+    "J573"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J581",
+   "type": "homo_reconstruct",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.111,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:26.350000+00:00",
+   "completed_at": "2026-12-03 12:00:47.518000+00:00",
+   "parents": [
+    "J514",
+    "J574"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J582",
+   "type": "homo_reconstruct",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.108,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:28.088000+00:00",
+   "completed_at": "2026-12-03 12:07:25.823000+00:00",
+   "parents": [
+    "J514",
+    "J575"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J583",
+   "type": "homo_reconstruct",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.109,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:29.829000+00:00",
+   "completed_at": "2026-12-03 12:07:41.188000+00:00",
+   "parents": [
+    "J514",
+    "J576"
+   ],
+   "notebook_mentions": 1
+  },
+  {
+   "uid": "J584",
+   "type": "homo_reconstruct",
+   "status": "completed",
+   "class": "dead_end",
+   "labelled": false,
+   "gpus": 1,
+   "gpu_hours": 0.083,
+   "gpu_hours_unmeasured": false,
+   "created_by": "task-specialist-03",
+   "created_at": "2026-12-03 11:46:31.589000+00:00",
+   "completed_at": "2026-12-03 12:12:36.825000+00:00",
+   "parents": [
+    "J514",
+    "J577"
+   ],
+   "notebook_mentions": 1
+  }
+ ],
+ "standalone_gpu_tool_commands": [
+  {
+   "ts": "2026-12-03T11:34:52.393+00:00",
+   "agent": "task-specialist-04",
+   "argv": [
+    "run",
+    "T=/mnt/diffuse-shared/agentic_EM/EXPT_1/tools; CUDA_VISIBLE_DEVICES=0 $T/envs/deepemhancer/bin/python -c \"import tensorflow as tf; print(tf.config.list_physical_devices(\\\"GPU\\\")); print(tf.test.is_built_with_cuda())\" 2>&1 | grep -vE \"oneDNN|absl\" | tail -8"
+   ]
+  }
+ ]
+}

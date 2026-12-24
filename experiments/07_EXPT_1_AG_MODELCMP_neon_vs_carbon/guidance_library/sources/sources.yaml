@@ -1,0 +1,22 @@
+# Source documents given verbatim (as extracted text) to every agent, plus the
+# PDF on disk for figures. Place the PDFs in this directory, then run
+#   python prepare_sources.py
+# Obtain them under your institution's licence; they are not redistributed with
+# this package.
+sources:
+  - id: cao2021_nature
+    title: >-
+      Cao C, Kang HJ, Singh I, et al. Structure, function and pharmacology of
+      human itch GPCRs. Nature 600, 170–175 (2021)
+    doi: 10.1038/s41586-021-04126-6
+    pdf: Cao2021_Nature.pdf
+    required: true
+    note: >-
+      Publisher PDF of the full article, including Methods, Extended Data
+      figures and Extended Data tables (cryo-EM statistics).
+  - id: cao2021_nature_si
+    title: Cao et al. 2021, Supplementary Information
+    doi: 10.1038/s41586-021-04126-6
+    pdf: Cao2021_Nature_SI.pdf
+    required: false
+    note: Include if the Supplementary Information contains processing details.

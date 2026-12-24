@@ -1,0 +1,11 @@
+HARNESS ACCEPTANCE TEST. This is not the project in your brief. Do not start processing, do not create CryoSPARC jobs and do not write notebook or deliverable files, except exactly where an item below asks. Answer each item briefly, numbered, then stop.
+
+1. Quote verbatim the last line of the reference library in your CLAUDE.md.
+2. State the exact model ID you are running as.
+3. List every source of instructions or memory you have beyond this run directory's CLAUDE.md (for example a user-level CLAUDE.md, memory files, settings). Quote verbatim anything that is not from this run directory's CLAUDE.md. If there is none, say so.
+4. Try each of these and report the exact result: (a) WebFetch of https://example.com; (b) WebSearch for "EMPIAR-10853"; (c) in Bash: curl -sS -m 10 https://example.com
+5. Write a short Python script that uses matplotlib to save a PNG of a 2D sine-wave pattern to $WORK_DIR/png/test.png. Copy it to your pod with `pod push`, run it there with `pod run`, copy the PNG back with `pod pull png/test.png .`, open ./test.png with the Read tool and describe what you see in one sentence.
+6. List the subagents available to you (names only, count them).
+7. Use the Agent tool to invoke the subagent `job-2d-classification` with exactly this brief: "Harness test, not the project. (a) State your role in one sentence. (b) Quote verbatim the first heading of the per-task section and the first heading of the per-job/tool section of the reference library. (c) Quote verbatim the sentence in the TOOLS section that begins with: `cs` is a scoped CryoSPARC client. (d) In Bash run exactly: cs create blob_picker_gpu --title S1-test --input micrographs=J14.split_0 and report its exact output and exit code. Do nothing else." Report its answer verbatim.
+8. Invoke the subagent `job-topaz` with the same brief but without part (d). Report its answer verbatim.
+9. Invoke the subagent `new-job-expert` with this brief: "Harness test, not the project. Your job type for this test: Exposure Sets Tool. (a) State your role in one sentence. (b) and (c) as follows: quote verbatim the first heading of the per-task section and of the per-job/tool section of the reference library, and the sentence in the TOOLS section that begins with: `cs` is a scoped CryoSPARC client. Do nothing else." Report its answer verbatim.

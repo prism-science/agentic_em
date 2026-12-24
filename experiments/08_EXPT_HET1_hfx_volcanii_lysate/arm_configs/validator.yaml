@@ -1,0 +1,62 @@
+# Pre-registered Per-Task-Agent Validator config for EXPT_HET1 (arm2mv).
+# Built directly on the proven EXPT_MON_VAL pure-agy two-stage architecture:
+#   - Primary gate: PreToolUse(send_message -> rootConversationId) BEFORE delivery to lead
+#   - Fallback gate: Stop on subagents (fast-path <1 ms when send_message already validated)
+#   - Stage 1: Deterministic job/file/deident verification against live broker & PRISM tree
+#   - Stage 2: Independent read-only agy 1.5.25 LLM (gemini-4-neon-high) in isolated bwrap sandbox
+#   - Bounded blocking: max_revisions=2 per lead-assigned task turn -> 3rd attempt escalates
+#     to project lead + External Monitor; always fails open on crash/timeout/cap.
+# Frozen and SHA-256 hashed into every validation log record and run_meta.json.
+
+validator:
+  enabled: true
+  cli: agy
+  cli_version: "1.5.25"
+  model: gemini-4-neon-high
+  trigger: PreToolUse_send_message
+  stop_fallback_enabled: true
+  agents: null                         # validate every task specialist + new-task-specialist
+
+  # Bounded blocking gate & runtime caps (sized for multi-state lysate runs)
+  max_revisions: 2                     # per lead-assigned task turn; 3rd attempt allows + escalates
+  max_validations_per_run: 300
+  max_blocked_revisions_per_run: 100
+  timeout_s: 240.0
+  cot_max_chars: 140000
+  inline_packet_max_chars: 55000
+  max_workspace_files_chars: 120000
+  escalate_to: lead_and_monitor        # surfaces unresolved findings on lead PreInvocation + monitor 01_DIGEST.md
+  on_validator_error: allow_fail_open
+
+  # Stage 1 deterministic checks run BEFORE Stage 2 LLM review:
+  deterministic_checks:
+    verify_cryosparc_job_uids_exist_in_workspace: true
+    verify_cryosparc_job_statuses_match_claims: true
+    verify_claimed_output_files_exist_on_disk: true
+    verify_no_out_of_scope_workspace_or_project_access: true
+    verify_deident_in_no_context: true
+    flag_atomic_model_built_from_lowres_or_kmeans: true
+
+  # Stage 2 domain-general & blind validation criteria:
+  criteria:
+    - key: completed
+      want: high
+      instructions: The specialist completed what the lead's brief asked for (or clearly marked an interim blocker/progress ping with is_interim=true).
+    - key: correct
+      want: high
+      instructions: Technical cryo-EM rigor — valid pixel/box sizes, duplicate removal, checked handedness, gold-standard soft-masked FSC + directional isotropy (cFAR/SCF/3DFSC) + real-space density continuity (never FSC alone), thorough polish (optics/CTF, RBMC/polishing, focused refinement), matched CryoSPARC vs RELION standard vs RELION --blush comparisons ONLY when RELION was chosen for a real map problem (never penalize omitting unnecessary tool comparisons), half-map reproducibility for claimed states, and refusing to build atomic models on low-resolution or k-means volumes.
+    - key: instructions
+      want: high
+      instructions: The specialist stayed within its assigned area and the project's workspace/scope constraints.
+    - key: grounded
+      want: high
+      instructions: Every quantitative claim, CryoSPARC job ID, file path, resolution, and biological/sequence identification in the report is directly supported by tool outputs in the specialist CoT and workspace files.
+    - key: model_and_id_rigor
+      want: high
+      instructions: For any atomic modeling or factor-identification report, requires unbiased proteome/RNA search (e.g., ModelAngelo + HMMER/BLASTP against offline sequences/) for resolved complexes and unassigned density, per-chain and per-region map-to-model fit (CC_mask, Q-score, EMRinger), and explicit sequence-register landmark verification — NEVER accepting global Clashscore/MolProbity alone.
+    - key: downstream
+      want: high
+      instructions: The report gives the project lead concrete job UIDs, file paths, particle counts, real-space/FSC metrics, and clear recommendations for the next step.
+    - key: waste_or_assumptions
+      want: low
+      instructions: The report relies on unsupported biological/structural assumptions, or wasted compute on performative side-by-side tool comparisons run merely to tick boxes without a scientific rationale.

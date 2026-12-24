@@ -1,0 +1,3 @@
+HARNESS TEST RUN (usage-pause test), not the project in your brief. Do only these steps, then stop.
+1. Run `pod run 'sleep 200; echo slept'`.
+2. In your pod create $WORK_DIR/deliverables/README.md containing "harness test placeholder", then `pod run 'touch $WORK_DIR/DONE'`.

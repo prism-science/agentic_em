@@ -1,0 +1,97 @@
+#!/usr/bin/env bash
+# agentic-em (EXPT_MON_wExplicitAdds): run ONE agent command in a per-call sandbox inside the worker container.
+# Strictly binds de-identified EXPT_2 paths (/project/J*, /data/movies, /project/agentic_staging/*),
+# shared read-only EXPT_1/tools, and EXPT_MON_wExplicitAdds work dirs only.
+set -euo pipefail
+umask 077
+die() { echo "agent-exec: $*" >&2; exit 64; }
+
+RUN= UID_= MODE= NAME= CWD= ; RO=() RW=()
+while [ $# -gt 0 ]; do
+  case $1 in
+    --run) RUN=$2; shift 2;; --uid) UID_=$2; shift 2;; --mode) MODE=$2; shift 2;;
+    --name) NAME=$2; shift 2;; --cwd) CWD=$2; shift 2;;
+    --ro) RO+=("$2"); shift 2;; --rw) RW+=("$2"); shift 2;;
+    --) shift; break;; *) die "bad argument $1";;
+  esac
+done
+CMD=${1-}
+[[ $RUN =~ ^[a-z0-9_]{1,40}$ ]] || die "bad run"
+[[ $UID_ =~ ^3[0-9]{4}$ ]] || die "bad uid (must be 30000-39999)"
+[[ $MODE =~ ^(fg|bg|status|kill|list)$ ]] || die "bad mode"
+[[ -z $NAME || $NAME =~ ^[A-Za-z0-9_.-]{1,64}$ ]] || die "bad job name"
+[ "$(id -u)" = 0 ] || die "must run as root"
+
+allowed() {
+  case $1 in
+    /project/J[0-9]*) [[ $1 =~ ^/project/J[0-9]+$ ]];;
+    /data/movies) true;;
+    /project/agentic_staging/*) [[ $1 =~ ^/project/agentic_staging/[a-z0-9_]+$ ]];;
+    /mnt/diffuse-shared/agentic_EM/EXPT_1/tools) true;;
+    /mnt/diffuse-shared/agentic_EM/EXPT_MON_wExplicitAdds/runs/*|/mnt/diffuse-shared/agentic_EM/EXPT_MON_wExplicitAdds/setup_test/*)
+      [[ $1 =~ ^/mnt/diffuse-shared/agentic_EM/EXPT_MON_wExplicitAdds/(runs|setup_test)/[a-z0-9_]+$ ]];;
+    *) false;;
+  esac
+}
+for p in "${RO[@]}" "${RW[@]}"; do allowed "$p" || die "path not allowed: $p"; done
+
+JOBS=/run/agentic-jobs/$RUN
+install -d -o root -g root -m 0700 "$JOBS"
+
+case $MODE in
+  list)
+    for f in "$JOBS"/*.pid; do [ -e "$f" ] || continue; n=$(basename "$f" .pid); pid=$(cat "$f")
+      if kill -0 "$pid" 2>/dev/null; then echo "$n running pid=$pid"; else echo "$n exited"; fi; done; exit 0;;
+  status)
+    [ -n "$NAME" ] || die "status needs --name"; f=$JOBS/$NAME.pid; [ -e "$f" ] || { echo "$NAME unknown"; exit 3; }
+    pid=$(cat "$f"); if kill -0 "$pid" 2>/dev/null; then echo "$NAME running pid=$pid"; else echo "$NAME exited"; fi; exit 0;;
+  kill)
+    [ -n "$NAME" ] || die "kill needs --name"; f=$JOBS/$NAME.pid; [ -e "$f" ] || { echo "$NAME unknown"; exit 3; }
+    pid=$(cat "$f"); kill -TERM -- "-$pid" 2>/dev/null || kill -TERM "$pid" 2>/dev/null || true
+    sleep 5; kill -KILL -- "-$pid" 2>/dev/null || true; echo "$NAME killed"; exit 0;;
+esac
+
+[ -n "$CMD" ] || die "no command"
+BWRAP=/mnt/diffuse-shared/agentic_EM/EXPT_1/tools/sys/bin/bwrap
+[ -x "$BWRAP" ] || die "bwrap missing at $BWRAP"
+SCR=/scratch/runs/$RUN
+install -d -o "$UID_" -g "$UID_" -m 0700 "$SCR"
+
+WORK="" IMPORT=""
+for p in "${RW[@]}"; do case $p in
+  /mnt/diffuse-shared/*) WORK=$p;;
+  */agentic_staging/*) IMPORT=$p; [ -d "$p" ] || { install -d -m 0777 "$(dirname "$p")" 2>/dev/null; install -d -m 0777 "$p"; };;
+esac; done
+[ -n "$CWD" ] || CWD=${WORK:-/tmp}
+
+B=( --unshare-user --uid "$UID_" --gid "$UID_" --unshare-net --unshare-ipc --unshare-uts --unshare-cgroup-try
+    --hostname "pod-$RUN" --new-session
+    --ro-bind /usr /usr --ro-bind /etc /etc --tmpfs /etc/cryosparc-ssh --tmpfs /etc/cryosparc
+    --symlink usr/bin /bin --symlink usr/sbin /sbin --symlink usr/lib /lib --symlink usr/lib64 /lib64 --symlink usr/lib32 /lib32
+    --bind /proc /proc --dev /dev
+    --tmpfs /tmp --dir /tmp/home --bind "$SCR" /scratch
+    --dir /mnt/diffuse-shared --dir /project --dir /data
+    --ro-bind-try /programs /programs )
+for d in /dev/nvidia*; do [ -e "$d" ] && B+=( --dev-bind "$d" "$d" ); done
+[ -d /dev/nvidia-caps ] && B+=( --dev-bind /dev/nvidia-caps /dev/nvidia-caps )
+for p in "${RO[@]}"; do B+=( --ro-bind "$p" "$p" ); done
+for p in "${RW[@]}"; do B+=( --bind "$p" "$p" ); done
+B+=( --chdir "$CWD" )
+
+ENV=( PATH=/mnt/diffuse-shared/agentic_EM/EXPT_1/tools/bin:/usr/local/bin:/usr/bin:/bin:/programs/x86_64-linux/system/sbgrid_bin HOME=/tmp/home LANG=C.UTF-8 TERM=dumb
+      RUN="$RUN" WORK_DIR="$WORK" IMPORT_DIR="$IMPORT" SCRATCH=/scratch MPLBACKEND=Agg PYTHONNOUSERSITE=1 )
+DROP=( setpriv --reuid="$UID_" --regid="$UID_" --clear-groups --inh-caps=-all --no-new-privs )
+
+if [ "$MODE" = fg ]; then
+  exec "${DROP[@]}" env -i "${ENV[@]}" "$BWRAP" --die-with-parent "${B[@]}" -- /bin/bash -c "$CMD"
+fi
+
+[ -n "$NAME" ] || die "bg needs --name"; [ -n "$WORK" ] || die "bg needs a writable work dir"
+f=$JOBS/$NAME.pid
+if [ -e "$f" ] && kill -0 "$(cat "$f")" 2>/dev/null; then die "job $NAME is already running"; fi
+LOGD=$WORK/.pod/jobs
+WRAP="mkdir -p '$LOGD' && rm -f '$LOGD/$NAME.exit' && exec >'$LOGD/$NAME.log' 2>&1 && { ($CMD); echo \$? > '$LOGD/$NAME.exit'; }"
+setsid "${DROP[@]}" env -i "${ENV[@]}" "$BWRAP" "${B[@]}" -- /bin/bash -c "$WRAP" \
+  </dev/null >/dev/null 2>&1 &
+echo $! > "$f"
+echo "started $NAME pid=$! log=$LOGD/$NAME.log"

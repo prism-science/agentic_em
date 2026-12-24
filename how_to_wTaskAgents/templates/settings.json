@@ -1,0 +1,32 @@
+{
+  "_comment": [
+    "Permission denials for the lead session and every specialist.",
+    "KEEP the generic-subagent denials: they stop the lead routing work to an",
+    "agent that has not read the project brief.",
+    "The WebFetch/WebSearch denials below are OPT-IN. A lead that can read the",
+    "CryoSPARC job documentation is better off than one that cannot, so delete",
+    "those two lines unless you have a reason to keep the run offline.",
+    "settings.json denials are a second layer. The authoritative tool set is the",
+    "--tools flag on the launch command."
+  ],
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Agent(general-purpose)",
+      "Task(general-purpose)",
+      "Agent(Explore)",
+      "Task(Explore)",
+      "Agent(Plan)",
+      "Task(Plan)",
+      "Agent(claude)",
+      "Task(claude)",
+      "Agent(claude-code-guide)",
+      "Task(claude-code-guide)",
+      "Agent(statusline-setup)",
+      "Task(statusline-setup)",
+      "Agent(fork)",
+      "Task(fork)"
+    ]
+  }
+}

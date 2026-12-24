@@ -1,0 +1,49 @@
+# EXPT_MON_wExplicitAdds experiment design:
+# EXPT_2 (no guidance library, de-identified X2_C14, neutral 15+1 task specialists)
+# + External Supervisory Monitor (`arm2m`)
+# + Explicit deliverables & workflow requirements:
+#   1. Mandatory atomic model building (at least MRGPRX2 + cortistatin-14, full 6-chain complex preferred),
+#      refinement with Phenix/CCP4, model-guided map improvement loop, and full model quality reporting.
+#   2. Mandatory multi-tool exploration (RELION, cryoDRGN, Topaz/crYOLO/cryoFILTER, DeepEMhancer/EMReady/LocScale, etc.)
+#      across major stages before concluding CryoSPARC-only is optimal.
+
+experiment:
+  name: EXPT_MON_wExplicitAdds
+  replicates: 3                      # run --reps 1 first (e2x_rep1)
+  launch_order_seed: 91733           # neutral seed
+
+schedule:
+  arms_in_parallel: true
+  replicates_within_arm: sequential
+
+arms:
+  e2x_arm2m: expt2_arm2_monitor_explicit_adds
+
+roster:
+  arm2_slots: 15                     # task-specialist-01..15 + new-task-specialist
+
+agent:
+  cli: agy
+  cli_version: "1.5.25"
+  model: gemini-4-neon-high
+  subagents_inherit_gemini_md: true
+  monitor_disclosure: false          # byte-identical Arm2 org note; orchestrator learns of monitor on first steering note
+
+limits:
+  gpu_hours: none
+  tokens: none
+  wall_clock_hours: none
+  max_continuations: 3
+  max_swept_restarts: 30
+  max_crash_restarts: 5
+  max_limit_restarts: 500
+  max_token_lapse_freezes: 500
+  account_pause_at_utilization: 0.98
+
+accounting:
+  gpu_hours: per CryoSPARC job and standalone GPU tools (RELION, cryoDRGN, Topaz, crYOLO, DeepEMhancer, EMReady)
+  tokens: per agent (lead, every specialist, and external monitor separately) and per model call
+  wall_clock: start, end, total; reported raw and net of freezes (account_gate + token_lapse)
+  cryosparc_jobs: count and types
+  monitor_metrics: checkpoints, compactions_detected, interventions_created, interventions_acked, ack_latency_s, monitor_tokens
+  explicit_add_metrics: external_tools_exercised, atomic_model_files, phenix_refinement_calls

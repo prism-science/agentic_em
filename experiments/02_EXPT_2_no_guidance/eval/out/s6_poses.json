@@ -1,0 +1,95 @@
+{
+ "arm1_J469": {
+  "set": "local",
+  "arm": "arm1",
+  "job": "J469",
+  "flip": false,
+  "inherited_from": "arm1_J513",
+  "local_refined_cc": 0.8639,
+  "model_pos": [
+   [
+    -0.9869905309648394,
+    0.1575662727030128,
+    0.031976765280754604,
+    210.96839375431225
+   ],
+   [
+    0.15992054654527715,
+    0.9826288489015883,
+    0.09415877653286808,
+    -27.256596306813083
+   ],
+   [
+    -0.016585068804347427,
+    0.09804756874002377,
+    -0.9950435424825492,
+    218.2573651820338
+   ]
+  ],
+  "provenance": "PRODUCED tier; inherited arm1_J513 pose, receptor locally refined (identical method to out/poses.json local maps)",
+  "source": "sp_poses.json"
+ },
+ "arm2_J545": {
+  "set": "local",
+  "arm": "arm2",
+  "job": "J545",
+  "flip": false,
+  "inherited_from": "arm2_J511",
+  "local_refined_cc": 0.8824,
+  "model_pos": [
+   [
+    -0.9972887057087458,
+    0.07263866467211404,
+    -0.011782573077162347,
+    240.9446903150044
+   ],
+   [
+    0.0734948688844956,
+    0.9912313370345027,
+    -0.10981315002568874,
+    19.795839545619213
+   ],
+   [
+    0.0037025763076433743,
+    -0.11038137344966169,
+    -0.9938824075299452,
+    256.3019853174237
+   ]
+  ],
+  "provenance": "inherited arm2_J511 pose, receptor locally refined (EXPT_1 method)",
+  "source": "poses.json"
+ },
+ "arm3_J743": {
+  "set": "consensus",
+  "arm": "arm3",
+  "job": "J743",
+  "flip": false,
+  "map_to_published_cc": 0.9835,
+  "margin_next_pose": 0.4339,
+  "reference": "raw_half_average",
+  "search": 2000,
+  "local_refined_cc": 0.905,
+  "model_pos": [
+   [
+    0.9488843726336769,
+    -0.30145293269713763,
+    0.093512532791485,
+    30.147960317147856
+   ],
+   [
+    0.3002735698971262,
+    0.9534773439175008,
+    0.02677329266903097,
+    -32.31115559626524
+   ],
+   [
+    -0.09723297241013147,
+    0.0026745968122251656,
+    0.9952580663740208,
+    11.314576320736846
+   ]
+  ],
+  "provenance": "validated global fit from eval_rep1/out/arm3rep3_bigsearch.json; model placed by inverse transform; receptor locally refined",
+  "source": "poses.json"
+ }
+}

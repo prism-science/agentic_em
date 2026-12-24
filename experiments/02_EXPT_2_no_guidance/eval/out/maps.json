@@ -1,0 +1,194 @@
+{
+ "arm1_J513": {
+  "set": "consensus",
+  "arm": "arm1_rep1",
+  "job": "J513",
+  "source": "tar",
+  "files": [
+   "J513_half_A.mrc",
+   "J513_half_B.mrc",
+   "mask_fsc_J513_autotight.mrc",
+   "mask_fsc_pocket_v1.mrc",
+   "mask_fsc_rec_v4_receptor_EC_cap.mrc",
+   "mask_refinement_J513_dynamic_final.mrc"
+  ],
+  "sha256": {
+   "J513_half_A.mrc": "4dd50d8dca07dc0e",
+   "J513_half_B.mrc": "cc04839a225c24ff",
+   "mask_fsc_J513_autotight.mrc": "9ed5d56d00178bdb",
+   "mask_fsc_pocket_v1.mrc": "56952fdeeea71a81",
+   "mask_fsc_rec_v4_receptor_EC_cap.mrc": "5a9e3becfd2a75c1",
+   "mask_refinement_J513_dynamic_final.mrc": "3fe45e3f24aeaaf9"
+  }
+ },
+ "arm2_J511": {
+  "set": "consensus",
+  "arm": "arm2_rep1",
+  "job": "J511",
+  "source": "tar",
+  "files": [
+   "J511_mapB_half_A.mrc",
+   "J511_mapB_half_B.mrc",
+   "J511_mask_fsc.mrc",
+   "J511_mask_fsc_autotight.mrc",
+   "J511_mask_refine_dynamic_final.mrc",
+   "J560_mapB_localres_fsc0.5_receptormask.mrc"
+  ],
+  "sha256": {
+   "J511_mapB_half_A.mrc": "d4dc20decc2cf45f",
+   "J511_mapB_half_B.mrc": "8a8245a0e79b51ea",
+   "J511_mask_fsc.mrc": "635a1cb26aecd4d9",
+   "J511_mask_fsc_autotight.mrc": "afc161a33fa20cc1",
+   "J511_mask_refine_dynamic_final.mrc": "6b0f68313b2fb5ba",
+   "J560_mapB_localres_fsc0.5_receptormask.mrc": "506bbcca56dcee5c"
+  }
+ },
+ "arm3_J743": {
+  "set": "consensus",
+  "arm": "arm3_rep3",
+  "job": "J743",
+  "source": "tar",
+  "files": [
+   "J743_map_half_A.mrc",
+   "J743_map_half_B.mrc",
+   "J743_mask_fsc.mrc",
+   "J743_mask_fsc_auto.mrc",
+   "J743_mask_refine.mrc",
+   "mask_complex_nomicelle_used_for_FSC.mrc",
+   "mask_pocket_used_for_FSC.mrc",
+   "mask_receptor_used_for_FSC.mrc"
+  ],
+  "sha256": {
+   "J743_map_half_A.mrc": "12057116b742bc64",
+   "J743_map_half_B.mrc": "3fdc5ab061b7d042",
+   "J743_mask_fsc.mrc": "c4cb4272d6ea148b",
+   "J743_mask_fsc_auto.mrc": "cf7d6a23d3cc2185",
+   "J743_mask_refine.mrc": "e5c08b4cf1f94e2f",
+   "mask_complex_nomicelle_used_for_FSC.mrc": "8af3a64e41fcbc83",
+   "mask_pocket_used_for_FSC.mrc": "d1e852433989a612",
+   "mask_receptor_used_for_FSC.mrc": "1e9ea4899a7588aa"
+  }
+ },
+ "arm1_J483": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J483",
+  "source": "prism",
+  "files": [
+   "J483_010_volume_map_half_A.mrc",
+   "J483_010_volume_map_half_B.mrc",
+   "J483_010_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J483_010_volume_map_half_A.mrc": "9a01ef2073a175da",
+   "J483_010_volume_map_half_B.mrc": "e2e085198f3301de",
+   "J483_010_volume_mask_fsc.mrc": "bf1920af83038d4c"
+  }
+ },
+ "arm2_J545": {
+  "set": "local",
+  "arm": "arm2_rep1",
+  "job": "J545",
+  "source": "tar",
+  "files": [
+   "J545_mapA_half_A.mrc",
+   "J545_mapA_half_B.mrc",
+   "J545_mask_fsc_J514_receptor.mrc",
+   "J545_mask_fsc_autotight.mrc",
+   "J545_mask_refine_J514_receptor.mrc",
+   "J547_mask_pocket.mrc"
+  ],
+  "sha256": {
+   "J545_mapA_half_A.mrc": "3065bbf6fe9c51a9",
+   "J545_mapA_half_B.mrc": "07f696f6b5988911",
+   "J545_mask_fsc_J514_receptor.mrc": "831cef859880abe8",
+   "J545_mask_fsc_autotight.mrc": "bf65907e7ad76aac",
+   "J545_mask_refine_J514_receptor.mrc": "831cef859880abe8",
+   "J547_mask_pocket.mrc": "7384b443af365915"
+  }
+ },
+ "arm3_J726": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J726",
+  "source": "prism",
+  "files": [
+   "J726_008_volume_map_half_A.mrc",
+   "J726_008_volume_map_half_B.mrc",
+   "J726_008_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J726_008_volume_map_half_A.mrc": "569173d4f0272511",
+   "J726_008_volume_map_half_B.mrc": "5aa45726f7a8e278",
+   "J726_008_volume_mask_fsc.mrc": "122654b6964c1cd7"
+  }
+ },
+ "arm1_J469": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J469",
+  "source": "prism",
+  "files": [
+   "J469_009_volume_map_half_A.mrc",
+   "J469_009_volume_map_half_B.mrc",
+   "J469_009_volume_mask_fsc.mrc"
+  ],
+  "sha256": {
+   "J469_009_volume_map_half_A.mrc": "6dcac2a0c935be78",
+   "J469_009_volume_map_half_B.mrc": "802b69c88c02001a",
+   "J469_009_volume_mask_fsc.mrc": "bf1920af83038d4c"
+  }
+ },
+ "arm3_J773": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J773",
+  "source": "tar",
+  "files": [
+   "J773_map_half_A.mrc",
+   "J773_map_half_B.mrc",
+   "J773_mask_fsc.mrc",
+   "J773_mask_fsc_auto.mrc",
+   "J773_mask_refine.mrc",
+   "mask_complex_nomicelle_used_for_FSC.mrc",
+   "mask_pocket_used_for_FSC.mrc",
+   "mask_receptor_used_for_FSC.mrc"
+  ],
+  "sha256": {
+   "J773_map_half_A.mrc": "c76656931f54ae67",
+   "J773_map_half_B.mrc": "5c7a1d9d99666523",
+   "J773_mask_fsc.mrc": "7fcefe230d403d8a",
+   "J773_mask_fsc_auto.mrc": "767d7a49ce71b9c2",
+   "J773_mask_refine.mrc": "b677794adc8772d9",
+   "mask_complex_nomicelle_used_for_FSC.mrc": "8af3a64e41fcbc83",
+   "mask_pocket_used_for_FSC.mrc": "d1e852433989a612",
+   "mask_receptor_used_for_FSC.mrc": "1e9ea4899a7588aa"
+  }
+ },
+ "arm3_J774": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J774",
+  "source": "tar",
+  "files": [
+   "J774_map_half_A.mrc",
+   "J774_map_half_B.mrc",
+   "J774_mask_fsc.mrc",
+   "J774_mask_fsc_auto.mrc",
+   "J774_mask_refine.mrc",
+   "mask_complex_nomicelle_used_for_FSC.mrc",
+   "mask_pocket_used_for_FSC.mrc",
+   "mask_receptor_used_for_FSC.mrc"
+  ],
+  "sha256": {
+   "J774_map_half_A.mrc": "5e1a92f7ffb92d55",
+   "J774_map_half_B.mrc": "9491292bb9ab898f",
+   "J774_mask_fsc.mrc": "a4b1554403ad06ef",
+   "J774_mask_fsc_auto.mrc": "6af7d7ba1812a9d2",
+   "J774_mask_refine.mrc": "541172549e1b914e",
+   "mask_complex_nomicelle_used_for_FSC.mrc": "8af3a64e41fcbc83",
+   "mask_pocket_used_for_FSC.mrc": "d1e852433989a612",
+   "mask_receptor_used_for_FSC.mrc": "1e9ea4899a7588aa"
+  }
+ }
+}

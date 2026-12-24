@@ -1,0 +1,8 @@
+# Upstream data and preprocessing
+
+- The micrographs come from two collection sessions with different gain references and total doses: 50.74 e/Å² for movies prefixed 20210311 and 47.87 e/Å² for movies prefixed 20210312. Whether the preprocessed micrographs keep these as two exposure groups can be read from their exposure-group metadata.
+- Separate sessions matter mainly where a job assumes one total dose per input, such as CryoSPARC Reference Based Motion Correction. When sessions share frame count, doses are within about 10% and gain references look alike, treating them as one group is usually acceptable for other steps.
+- In the CryoSPARC case study the two sessions were imported as separate Import Movies jobs (gain reference flipped in Y; 0.91 Å pixel, 200 kV, Cs 2.7 mm), then motion-corrected together with Patch Motion Correction (16-bit float output) and CTF-estimated with Patch CTF Estimation at default settings.
+- Problems introduced upstream, such as a wrong gain-reference orientation or a wrong dose, show up as fixed-pattern artefacts in micrographs and power spectra, or as poor CTF fits. A look at a few preprocessed micrographs, their power spectra and the CTF statistics catches these early.
+- Many motion-corrected micrographs from these data show faint darker stripes along the left and right edges, most likely from gain correction. In the case study, regenerating a gain reference from the movies with other software did not improve the final map.
+- RELION is an alternative processing package. CryoSPARC particle and micrograph metadata can be converted to RELION STAR files and back (for example with pyem's csparc2star.py), so parts of a route can be done in either package.

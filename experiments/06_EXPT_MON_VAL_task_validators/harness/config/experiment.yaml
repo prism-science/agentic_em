@@ -1,0 +1,49 @@
+# EXPT_MON_VAL experiment design:
+# Controlled ablation against EXPT_MON_wExplicitAdds (`e2x_arm2m`):
+# Identical EXPT_2 (no guidance library, de-identified X2_C14, neutral 15+1 task specialists, 6 FASTAs,
+# explicit atomic-model/Phenix + multi-tool requirements) + External Orchestrator Monitor
+# + NEW: Per-Task-Agent Validators (deterministic checks + independent read-only LLM validator on every
+# specialist handoff, bounded blocking gate max_revisions=2 -> escalate to orchestrator + monitor).
+
+experiment:
+  name: EXPT_MON_VAL
+  replicates: 3                      # run --reps 1 first (e2xv_rep1)
+  launch_order_seed: 91741           # neutral seed
+
+schedule:
+  arms_in_parallel: true
+  replicates_within_arm: sequential
+
+arms:
+  e2x_arm2vm: expt2_arm2_monitor_validators_explicit_adds
+
+roster:
+  arm2_slots: 15                     # task-specialist-01..15 + new-task-specialist
+
+agent:
+  cli: agy
+  cli_version: "1.5.25"
+  model: gemini-4-neon-high
+  subagents_inherit_gemini_md: true
+  monitor_disclosure: false          # byte-identical Arm2 org note; zero upfront disclosure of monitor or validators
+  validator_disclosure: false        # specialists learn of task validator only if a handoff is flagged for revision
+
+limits:
+  gpu_hours: none
+  tokens: none
+  wall_clock_hours: none
+  max_continuations: 3
+  max_swept_restarts: 30
+  max_crash_restarts: 5
+  max_limit_restarts: 500
+  max_token_lapse_freezes: 500
+  account_pause_at_utilization: 0.98
+
+accounting:
+  gpu_hours: per CryoSPARC job and standalone GPU tools (RELION, cryoDRGN, Topaz, crYOLO, DeepEMhancer, EMReady)
+  tokens: per agent (lead, every specialist, external monitor, and task validators separately) and per model call
+  wall_clock: start, end, total; reported raw and net of freezes (account_gate + token_lapse)
+  cryosparc_jobs: count and types
+  monitor_metrics: checkpoints, compactions_detected, interventions_created, interventions_acked, ack_latency_s, monitor_tokens
+  validator_metrics: validations_total, accepted_first_try, interim_accepted, revisions_requested, accepted_after_revision, escalated_unresolved, deterministic_failures, validator_tokens
+  explicit_add_metrics: external_tools_exercised, atomic_model_files, phenix_refinement_calls

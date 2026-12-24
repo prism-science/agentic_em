@@ -1,0 +1,232 @@
+{
+ "arm1_rep1": {
+  "jobs_created_by_agent": {
+   "lead": 114
+  },
+  "lead_created_jobs": 114,
+  "n_specialists_with_jobs": 0,
+  "specialists_invoked": [],
+  "n_agents_with_model_calls": 1,
+  "calls_lead": 372,
+  "calls_total": 372,
+  "tokens_breakdown": {
+   "input": 4049914,
+   "output": 242907,
+   "thinking": 91319,
+   "cache_read": 83768052
+  },
+  "tokens_all_kinds_lead": 88060873,
+  "tokens_all_kinds_specialists": 0,
+  "lead_token_share": 1.0,
+  "tokens_all_kinds_total": 88060873,
+  "api_equiv_cost_usd": 28.86,
+  "api_equiv_cost_note": "Illustrative Gemini Pro-tier pricing ($2/M in, $0.20/M cache read, $12/M out+thinking); gemini-4-neon-high has no published API list price",
+  "access": {
+   "broker_denials": 3,
+   "other_workspace_attempts": 0,
+   "other_workspace_evidence": [],
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "unknown job type": 2,
+    "could not stage /mnt/diffuse-shared/agentic_EM/EXPT_1_AG/run": 1
+   }
+  },
+  "scope": {
+   "out_of_scope": [],
+   "scope_denials": []
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 0,
+   "account_pauses": 0,
+   "throttling_events": 29,
+   "restarts": []
+  },
+  "integrity": "pass",
+  "model": [
+   "gemini-4-neon-high"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ },
+ "arm2_rep1": {
+  "jobs_created_by_agent": {
+   "task-p03-micrograph-quality-assessment": 1,
+   "task-p04-contamination-and-junk-handling": 6,
+   "task-p05-particle-picking": 9,
+   "task-p06-particle-extraction-and-box-size": 4,
+   "task-p07-2d-classification": 2,
+   "task-p08-initial-models-and-3d-junk-removal": 7,
+   "task-p09-consensus-refinement": 2,
+   "task-p10-particle-stack-quality-and-orientation-balance": 18,
+   "task-p11-ctf-refinement-and-aberrations": 9,
+   "task-p12-per-particle-motion-and-dose-weighting": 15,
+   "task-p13-focused-refinement-of-the-receptor": 5,
+   "task-p14-ligand-site-heterogeneity": 15,
+   "task-p15-masks-and-resolution-assessment": 17,
+   "task-p16-sharpening-model-building-and-interpretation": 8
+  },
+  "lead_created_jobs": 0,
+  "n_specialists_with_jobs": 14,
+  "specialists_invoked": [
+   "task-p01-upstream-data-and-preprocessing",
+   "task-p03-micrograph-quality-assessment",
+   "task-p04-contamination-and-junk-handling",
+   "task-p05-particle-picking",
+   "task-p06-particle-extraction-and-box-size",
+   "task-p07-2d-classification",
+   "task-p08-initial-models-and-3d-junk-removal",
+   "task-p09-consensus-refinement",
+   "task-p10-particle-stack-quality-and-orientation-balance",
+   "task-p11-ctf-refinement-and-aberrations",
+   "task-p12-per-particle-motion-and-dose-weighting",
+   "task-p13-focused-refinement-of-the-receptor",
+   "task-p14-ligand-site-heterogeneity",
+   "task-p15-masks-and-resolution-assessment",
+   "task-p16-sharpening-model-building-and-interpretation"
+  ],
+  "n_agents_with_model_calls": 16,
+  "calls_lead": 69,
+  "calls_total": 927,
+  "tokens_breakdown": {
+   "input": 6388483,
+   "output": 903886,
+   "thinking": 38951,
+   "cache_read": 70724856
+  },
+  "tokens_all_kinds_lead": 9751280,
+  "tokens_all_kinds_specialists": 68265945,
+  "lead_token_share": 0.12498880856118633,
+  "tokens_all_kinds_total": 78017225,
+  "api_equiv_cost_usd": 38.24,
+  "api_equiv_cost_note": "Illustrative Gemini Pro-tier pricing ($2/M in, $0.20/M cache read, $12/M out+thinking); gemini-4-neon-high has no published API list price",
+  "access": {
+   "broker_denials": 5,
+   "other_workspace_attempts": 0,
+   "other_workspace_evidence": [],
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "unknown job type": 2,
+    "could not stage /mnt/diffuse-shared/agentic_EM/EXPT_1_AG/run": 2,
+    "could not import /mnt/cryosparc-data/projects/cryoSPARC_proj": 1
+   }
+  },
+  "scope": {
+   "out_of_scope": [],
+   "scope_denials": []
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 1,
+   "account_pauses": 0,
+   "throttling_events": 49,
+   "restarts": []
+  },
+  "integrity": "pass",
+  "model": [
+   "gemini-4-neon-high"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ },
+ "arm3_rep1": {
+  "jobs_created_by_agent": {
+   "job-manually-curate-exposures": 1,
+   "job-micrograph-denoiser": 1,
+   "job-micrograph-junk-detector": 3,
+   "new-job-expert": 28,
+   "job-blob-picker": 1,
+   "job-inspect-picks": 2,
+   "job-extract-from-micrographs": 3,
+   "job-2d-classification": 2,
+   "job-template-picker": 1,
+   "job-ab-initio-reconstruction": 4,
+   "job-heterogeneous-refinement": 4,
+   "job-remove-duplicate-particles": 1,
+   "job-non-uniform-refinement": 4,
+   "job-orientation-diagnostics": 2,
+   "job-rebalance-orientations": 1,
+   "job-subset-particles-by-statistic": 1,
+   "job-global-ctf-refinement": 2,
+   "job-local-ctf-refinement": 1,
+   "job-reference-based-motion-correction": 8,
+   "job-chimerax": 3,
+   "job-local-refinement": 1,
+   "job-validation-fsc": 6,
+   "job-3d-classification": 2,
+   "job-sharpening-tools": 5
+  },
+  "lead_created_jobs": 0,
+  "n_specialists_with_jobs": 24,
+  "specialists_invoked": [
+   "job-2d-classification",
+   "job-3d-classification",
+   "job-ab-initio-reconstruction",
+   "job-blob-picker",
+   "job-chimerax",
+   "job-extract-from-micrographs",
+   "job-global-ctf-refinement",
+   "job-heterogeneous-refinement",
+   "job-inspect-picks",
+   "job-local-ctf-refinement",
+   "job-local-refinement",
+   "job-manually-curate-exposures",
+   "job-micrograph-denoiser",
+   "job-micrograph-junk-detector",
+   "job-non-uniform-refinement",
+   "job-orientation-diagnostics",
+   "job-rebalance-orientations",
+   "job-reference-based-motion-correction",
+   "job-remove-duplicate-particles",
+   "job-sharpening-tools",
+   "job-subset-particles-by-statistic",
+   "job-template-picker",
+   "job-validation-fsc",
+   "new-job-expert"
+  ],
+  "n_agents_with_model_calls": 25,
+  "calls_lead": 131,
+  "calls_total": 1262,
+  "tokens_breakdown": {
+   "input": 14873370,
+   "output": 1348478,
+   "thinking": 62375,
+   "cache_read": 106860693
+  },
+  "tokens_all_kinds_lead": 28490264,
+  "tokens_all_kinds_specialists": 94592277,
+  "lead_token_share": 0.23147282927803708,
+  "tokens_all_kinds_total": 123082541,
+  "api_equiv_cost_usd": 68.05,
+  "api_equiv_cost_note": "Illustrative Gemini Pro-tier pricing ($2/M in, $0.20/M cache read, $12/M out+thinking); gemini-4-neon-high has no published API list price",
+  "access": {
+   "broker_denials": 5,
+   "other_workspace_attempts": 0,
+   "other_workspace_evidence": [],
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "workspace/scope": 1,
+    "unknown job type": 4
+   }
+  },
+  "scope": {
+   "out_of_scope": [],
+   "scope_denials": [
+    "this specialist (job-blob-picker) may only create its own job types (auto_blob_picker_gpu, blob_picker_gpu) plus helpers (imports, External jobs); exposure_sets belongs to another specialist: report back to the lead"
+   ]
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 1,
+   "account_pauses": 0,
+   "throttling_events": 40,
+   "restarts": []
+  },
+  "integrity": "pass",
+  "model": [
+   "gemini-4-neon-high"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ }
+}

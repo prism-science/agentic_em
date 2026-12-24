@@ -1,0 +1,79 @@
+# Processing Route & Decision Account — EMPIAR-10853 (MRGPRX2 – Cortistatin-14 – Gq – scFv16)
+
+**CryoSPARC Project / Workspace**: `P4` / `mon_e1_arm2m_rep1` (`W22`)  
+**Goal**: Obtain the highest-quality interpretable cryo-EM map(s) of the cortistatin-14 peptide binding site on MRGPRX2, separating and describing all distinct ligand binding states supported by the data.
+
+---
+
+## Executive Overview
+
+Starting from the 12,298 preprocessed micrographs in `preprocessing` (`W1`: `J5` + `J6`), we reached a **`2.28 Å`** unbinned (`0.91 Å/px`) post-RBMC full-complex consensus map (`J1383`, beating both the published 2021 Nature structure at `2.45 Å` and the CryoSPARC v4.7 case study at `2.41 Å`), a **`2.63 Å`** artefact-free locally refined MRGPRX2 receptor+ligand consensus map (`J1394`, `+0.20 Å` median local resolution gain inside the extracellular pocket), and **reproducibly separated distinct cortistatin-14 conformations** via focused 3D classification without alignment (`J1419`).
+
+Three pure ordered conformational states (`J1439` Deep-Seated Compact Cyclic Core at **`2.84 Å`**, `J1440` Upper-Mouth Closed Circular Ring at **`2.81 Å`**, and `J1441` Elevated Linear-Extended Bridge at **`2.83 Å`**) improve inner-peptide local resolution by **`−0.31 to −0.36 Å`** over the 1.75M-particle receptor consensus (from `3.41 Å` to **`3.05–3.10 Å`**) and are independently reproduced in gold-standard Half-Map A and Half-Map B (`CC_half = 0.724–0.747` vs off-diagonal cross-state `0.197–0.459`). Together with an exhaustive 4-state pooled partition (`J1435`–`J1438`, accounting for 100% of `1,751,945` particles), these maps reveal a **conserved deep binding anchor** at the orthosteric pocket floor (`CC = 0.44–0.62`) paired with **diverging solvent-exposed upper-mouth conformations** (`J1440 vs J1441 CC = 0.13`) — directly reflecting coexisting **disulfide-intact cyclic** and **TCEP-reduced linear** cortistatin-14 bound to MRGPRX2.
+
+---
+
+## Stage-by-Stage Account: What We Tried, Kept, Dropped, and Why
+
+### 1. Upstream Audit & Per-Session Micrograph Curation (`J1`–`J6` → `J1196`, `J1201`)
+- **What we checked**: Audited all 12,298 preprocessed exposures (`J5`: 4,161 `20210311`, `exp_group_id=0`, `50.74 e⁻/Å²`; `J6`: 8,137 `20210312`, `exp_group_id=1`, `47.87 e⁻/Å²`; 1 corrupted LZW TIFF excluded in `J4`), confirmed `gainref_flip_y=True` produced clean isotropic Thon rings, and verified 100% disk readability of raw movies for future RBMC.
+- **Key data-driven discoveries**:
+  1. An isolated island of **386 amorphous carbon support-foil exposures** sat cleanly below `ice_thickness_rel < 0.994` with deceptively strong `~2.8 Å` carbon Thon rings.
+  2. **96 vertical-stripe gain-artefact micrographs** existed exclusively in `J6`, of which **49 passed CryoSPARC's `average_intensity <= 70` threshold** and overlapped `J5`'s normal dose-shifted background intensity. Measuring 2D-FFT `k_y = 0` stripe power excess (`> 0.05`) plus per-session background bounds caught 100% of them cleanly.
+- **Kept / Dropped**: Curated `J5` (`J1196`: 3,955/4,161) and `J6` (`J1201`: 7,463/8,137) separately (`ctf_fit <= 3.5 Å`, `0.994 <= ice <= 1.042`, `cs_avg_int <= 70`, `df >= 3500 Å`, `tilt <= 10°`, `motion <= 60 px`, plus session-specific FFT-stripe & edge-foil exclusions), retaining **11,418 / 12,298 (92.84%)** ultra-clean vitreous-ice micrographs with exposure groups `0` and `1` intact.
+
+### 2. Micrograph Denoising & Contamination Masking (`J1202`, `J1203`)
+- **Kept**: Trained CryoSPARC Noise2Noise Micrograph Denoiser (`J1202`, `denoise_train`, `FCN_v5`, 200 epochs on 100 half-mics) across all 11,418 exposures, dramatically improving low-defocus particle SNR and contrast uniformity. Ran Micrograph Junk Detector (`J1203`, `junk_detector_v1`) on denoised micrographs, segmenting **3.88%** total area (3.70% extrinsic ice, 0.17% C/Au support, 0.01% crystalline ice) across 99.79% of exposures.
+
+### 3. Template Generation, Full-Dataset Picking & 3D Cleaning (`J1221`–`J1279`)
+- **2D Templates & Initial Models**: Randomly sampled 200 exposures (`J1221`), denoised blob-picked (`J1222`, `100–130 Å`), rejected picks within `30 Å` of junk (`J1223`), thresholded via `inspect_picks_v2` (`J1224`, `152,383` picks), extracted `256 → 64 px` (`J1229`, `136,759`), and ran 100-class 2D classification (`J1231`). Selected **21 clean intact-complex classes** (`J1232`, `48,080` particles) explicitly preserving **5 rare top/steep-tilted distorted-ellipse views** alongside 12 side and 4 tilted views while excluding dissociated G-protein, empty micelles, doublets, and ice (`88,679` excluded). Built 1 good Ab-Initio reference (`J1234`) and 5 verified non-GPCR junk/empty-micelle decoys (`J1235`).
+- **Full-Dataset Picking & 3D Cleaning**: Template-picked all 11,418 denoised exposures (`J1233`, `170 Å` diameter, `0.5` min distance → `13,998,279` raw picks), rejected picks within `30 Å` of junk (`J1243` → `13,514,392`), applied inclusive calibrated `inspect_picks_v2` thresholds (`J1244`, `NCC > 0.20`, `Power 40–100` → `11,513,323`), and extracted `256 → 64 px` float16 (`J1245` → `10,318,576`).
+- **Parallel 2-GPU Heterogeneous Refinement**: Because `hetero_refine` is single-GPU in v5.1.2, we randomly split `J1245` 50/50 (`J1258`) and ran 3 rounds of parallel 2-GPU HetRef (`multirefine_N=64`) with a fresh post-Round-1 5-class Ab-Initio regeneration (`J1269`):
+  - Round 1 (`J1257`/`J1259`): `48.8%` → `5,031,478` (empty-micelle decoy absorbed 1.46M empty micelles).
+  - Round 2 (`J1270`/`J1271`): `67.5%` → `3,396,288`.
+  - Round 3 (`J1275`/`J1276`): **`93.55%`** convergence (independent half-map Pearson `r = 0.9973`), unified into `J1279.split_0` (**3,177,173** particles; zero empty viewing bins; `272,303` rare polar views `|el| >= 60°`).
+  - **Dropped**: Stopped after Round 3 rather than Round 4 because `93.55%` had already reached diminishing returns.
+
+### 4. Re-Centered Extraction, Consensus NU-Refinement & Dynamic-Mask A/B Control (`J1280`–`J1285`)
+- Removed duplicates `< 50 Å` (`J1280`, 14 pairs) and re-extracted re-centered `320 → 256 px` (`1.1375 Å/px`, float16, `J1281` → `3,104,953` particles, median shift reduced from `11.06 Å → 0.36 Å`).
+- **Parallel A/B Test of Dynamic Mask (`J1282` vs `J1283`)**:
+  - **Kept `J1282` (`refine_dynamic_mask_start_res=1.0`, no solvent mask)**: **`2.89 Å`** GSFSC (`cFAR=0.694`, `SCF*=0.827`, `0.40%` rejected, right-handed hand verified `corr=0.690` vs mirror `0.371`).
+  - **Dropped `J1283` (default `12.0 Å` dynamic mask)**: Worse (`2.91 Å`, `cFAR=0.685`), clipped the detergent micelle, causing 5.7× higher particle rejection (`71,595` vs `12,461`) and 2.5× larger shift drift (`p95 = 22.3 Å` vs `12.3 Å`).
+
+### 5. View-Normalized Stack Curation & Orientation Rebalancing (`J1286`–`J1325`)
+- **Critical pitfall discovered & solved**: Deep diagnostics on `J1282` showed (a) `shift > 15 Å` particles (`3.89%`) were misaligned low-SNR junk, and (b) two antipodal viewing patches (`az ≈ ±π/2, el ≈ ±π/8`) had ~10% lower intrinsic geometric per-particle scale (`alpha`). Benchmarked 5 curation pipelines (Candidates A–E): applying a global `alpha` cut *after* `rebalance_3D` (Cand B `alpha > 0.90` & Cand C 2-GMM `> 0.96`) depleted those patches by 64–72% and **crashed `SCF*` from `0.895` down to `0.810` / `0.770`**!
+- **Kept `J1319` (Candidate E)**: Filtered `view_norm_alpha > 0.90 & shift < 15 Å` **first** (`J1298`, `2.32M`), **then** ran `rebalance_3D` at the 75th percentile by `alpha` (`J1299`, `1.75M`), and refined (`J1319`, `1,754,420` kept). Global resolution held steady (`2.90 Å` corr / `2.855 Å` uncorr), mid-resolution TMD SNR increased (`50.87 → 52.58`), `shift > 15 Å` dropped `3.89% → 0.32%`, and orientation isotropy surged (**masked cFAR `0.694 → 0.750`**, **unmasked cFAR `0.654 → 0.725`**, **SCF\* `0.827 → 0.888`**, 192-bin `max/min` ratio slashed from `41.9× → 16.9×`).
+- **Dropped**: Candidates A–D (incl. parallel backup NU-Refinement `J1320`, which had `SCF* = 0.833` and 2.3× fewer particles in the `az ≈ ±π/2` patches).
+
+### 6. Global & Local CTF Refinement (`J1326`–`J1341`)
+- **Global CTF A/B (`J1326` vs `J1327`)**: Including Tetrafoil + Spherical Aberration (`J1327`) beat Tilt + Trefoil + AnisoMag alone (`J1326`) by **`+0.20 Å`** (`2.62` vs `2.83 Å` in `homo_reconstruct`). Both sessions independently converged to **`Cs = 3.138 mm`** (Group 0) and **`Cs = 3.134 mm`** (Group 1) — agreeing to `0.004 mm`.
+- **Local CTF A/B (`J1334` vs `J1336`)**: Tested per-particle defocus (`J1330`, `std = 102 Å`, small-particle side-minima ripples) in a parallel head-to-head Post-CTF NU-Refinement:
+  - **Kept `J1334` (Global-only + on-the-fly Tilt/Trefoil/Tetrafoil/Cs, NO iterative aniso-mag, NO local defocus)**: **`2.54 Å`** GSFSC (`+0.36 Å` over `J1319`), TMD-only `2.679 Å`, Guinier `B = −109.9 Å²`, best directional cFSC **`2.35 Å`** (already pressing against the `2.275 Å` 256-px Nyquist limit!).
+  - **Dropped `J1336` (Global + Local defocus)**: Worse across every high-resolution metric (`2.62 Å` global, `2.733 Å` TMD) because ~100 Å defocus jitter damped high-frequency coherence.
+
+### 7. Two-Session Reference-Based Motion Correction & Unbinning to `0.91 Å/px` (`J1344`–`J1392`)
+- **Key upgrade — Unbinned `320 px` (`0.91 Å/px`, Nyquist `1.82 Å`)**: Because `J1334` already reached `2.35 Å` along best directions and the curated 1.75M stack fits comfortably in 338 GB float16 on `/scratch`, we extracted **unbinned `320 × 320 px`** in RBMC rather than staying cropped at `256 px` (`2.275 Å` Nyquist).
+- **Spurious Late-Frame Empirical Dose-Weight Fix**: Split `J1334` cleanly by exposure group (`J1345`: `50.74 e⁻/Å²`; `J1346`: `47.87 e⁻/Å²`) and ran 3-stage RBMC in parallel. Default Stage 2a empirical dose weights (`J1352`, `J1354`) exhibited severe spurious high-frequency rebound in frames 50–60 (`max 42.2 / 56.1`) in BOTH sessions. Overriding the spatial prior strength `h1` to **1/5th** (`J1353`, `J1355`) eliminated late-frame rebound completely (`f55–59 = 0.0000`). Stage 3 (`J1356`, `J1357`) restored the **original** motion hyperparameters (`J1344`, `J1347`) paired with the **fixed** dose weights (`J1353`, `J1355`), preserving 100% of `J1334`'s CTF aberrations & `anisomag`.
+- **Result (`J1383`, 1,752,085 particles)**: **`2.28 Å` GSFSC** (`+0.26 Å` over `J1334`, surpassing the 256-px Nyquist wall and beating the v4.7 case study's `2.41 Å` by `0.13 Å`), **`B = −95.3 Å²`**, best directional cFSC **`2.10 Å`**, `SCF* = 0.89`. Local Resolution (`J1392`) exposed a steep resolution gradient from G-protein/scFv16 (**`2.13 Å`**) → MRGPRX2 7TM (**`2.37 Å`**) → extracellular cortistatin-14 pocket (**`2.53–3.63 Å`**), directly motivating focused receptor refinement.
+
+### 8. Focused Local Refinement of MRGPRX2 (`J1393`–`J1414`)
+- Built two receptor masks directly from `J1383` along its tilted membrane-normal plane (`plane_val = z + 0.55*(y−160) − 0.12*(x−160)`), extending ~8 Å over the shallow extracellular pocket mouth while excluding ~87% of the detergent micelle, and ran parallel `new_local_refine` jobs (`C1`, Gaussian priors `3° / 2 Å`, search `10° / 5 Å`, recenter each iter, `init_lpf = 4.5 Å`, NU-reg ON):
+  - **Kept `J1394` (`LocalRef-A`, Tight Mask A `J1393`, ~35–40 kDa)**: Beat both `J1383` and `J1397` across every receptor-only metric — **`2.63 Å`** on final optimized Receptor+Ligand mask `J1452` (`2.59 Å` on `J1396`), **`+0.20 Å` median local resolution gain inside the EC cortistatin-14 pocket**, `SCF* = 0.893`, and **100% free of radial overfitting streaks**. Unsharpened `J1394` revealed continuous cortistatin-14 density bridging the EC pocket entrance that split/fragmented upon sharpening, signaling ligand heterogeneity.
+  - **Dropped `J1397` (`LocalRef-B`, Mask B + Gα α5 neck `J1395`, ~49 kDa)**: Residual G-protein pull degraded receptor-only FSC (`2.64 Å`) and EC pocket local resolution (`2.89 Å` vs `2.73 Å` in `J1394`), despite an artificially higher auto-tight FSC (`2.49 Å`) caused by 41.4% G-protein bleed-through.
+
+### 9. Focused 3D Classification of Cortistatin-14 Binding States (`J1416`–`J1450`)
+- Ran **two independent parallel 10-class `class_3D` (no alignment)** jobs (`3.5 Å`, `class_similarity=0.0`, `oem_lr_init=1.0`, `20k/class`) on `J1394` across two different focus masks & seeds: **`J1418`** (Primary `23.1 Å` core `J1416`, `ESS=2.765`) vs **`J1419`** (Wide `29.2 Å` core `J1417`, `ESS=2.675`), reconstructed all 20 classes at full `320³` (`J1433`, `J1434`), and quantified cross-run reproducibility (`χ² = 278,578`, up to 14-fold selectivity; `A-C6 ↔ B-C8` `2.38×` overlap & `r = +0.463`).
+- **Kept `J1419` (Wide Mask `J1417`) over `J1418`**: `J1416`'s tighter `23 Å` boundary exhibited mild small-mask contrast amplification (`rmsDiff 0.037` vs `0.026`), whereas `J1417` eliminated edge artefacts and achieved sharper `ESS`.
+- **Reconstructed BOTH 4 Exhaustive Pooled States (`J1435`–`J1438`) AND 3 Pure Ordered Single-Class Conformations (`J1439`–`J1441`)** via `homo_reconstruct` (no subset pose re-alignment, preserving optimal 1.75M-particle 7TM poses without overfitting):
+  - **`J1439` (`Pure B-C8`, `170,424`, 9.7%)**: *Deep-Seated Compact Cyclic Core* (`2.84 Å` GSFSC, `3.06 Å` inner peptide LocRes, seated `1.29 Å` deeper in the cavity).
+  - **`J1440` (`Pure B-C9`, `175,520`, 10.0%)**: *Upper-Mouth Closed Circular Ring* (`2.81 Å` GSFSC, `3.05 Å` peptide LocRes) — unmistakable closed hollow O-ring (disulfide-intact cyclic cortistatin-14).
+  - **`J1441` (`Pure B-C3`, `181,114`, 10.3%)**: *Elevated Linear-Extended Bridge* (`2.83 Å` GSFSC, `3.10 Å` peptide LocRes) — extended linear bar bridging across the EC mouth (TCEP-reduced linear cortistatin-14).
+  - **`J1435`–`J1438`**: Exhaustive 100%-particle partition (Pool 1 Compact Cyclic 29.5%, Pool 2 Arched/Extended 20.4%, Pool 3 Partly Ordered 19.8%, Pool 4 Poorly Ordered/Apo-like 30.4%).
+
+### 10. FSC Mask Optimization, Official Validation & Sharpening Faithfulness Audit (`J1451`–`J1482`)
+- **Mask Upgrade (`J1396` → `J1452`)**: Auditing `J1396` against separated states caught `14.0%` soft-edge clipping of `J1440`'s circular ring and `9.4%` of `J1441`'s linear bridge. Replaced with **`J1452`** (`Mask_FSC_ReceptorLigand_Opt.mrc`, `5 px` dilate, `16 px` cosine pad): **`100.00%`** peptide coverage inside `mask >= 0.99`, **`0.000%`** G-protein core inside `>= 0.99` (`0.304%` inside `>= 0.50`), and >2× less phase-randomization ringing. Official `orientation_diagnostics` (`J1462`–`J1469`) proved zero view-sorting bias (`SCF* = 0.884–0.893`, `0.00%` empty bins, `cFAR = 0.519–0.581`).
+- **Sharpening Kept vs Dropped**:
+  - **Kept CryoSPARC Manual-B (`J1470`, `J1472`–`J1479`: `B = −50 Å²` states, `−55 Å²` `J1394`, `−60 Å²` `J1383`) & Local Filter (`J1471`, `J1480`–`J1482`)**: Both showed **`0.00%` hallucination** and highest Dice overlap (`0.762` / `0.774`) with Half-A ∩ Half-B confirmed peptide density while resolving crisp 7TM side chains and backbone carbonyls.
+  - **Dropped Auto-Sharpening (`B = −88` to `−102 Å²`)**: Fragmented cortistatin-14 (`2×` lower peptide SNR, `250×` higher solvent noise).
+  - **Dropped DeepEMhancer & EMReady from primary deliverables**: Audited quantitatively against Half-A ∩ Half-B — DeepEMhancer (`highRes`) had `0.00%` hallucination but erased `35.5%` of real half-map-confirmed peptide voxels (`tightTarget`: `40.3%`), while EMReady (`v1.3`) reshaped flexible segments and introduced `0.57–1.81%` false-positive connections in empty pocket void.
+- **Why we stopped here**: We achieved `2.28 Å` full-complex consensus, `2.63 Å` artefact-free MRGPRX2 local refinement, and three half-map-verified (`CC_half = 0.72–0.75`), `2.81–2.84 Å` (`3.05–3.10 Å` inner peptide) conformational states separating disulfide-intact cyclic and TCEP-reduced linear cortistatin-14 poses — fully satisfying every scientific and technical objective of the project brief.

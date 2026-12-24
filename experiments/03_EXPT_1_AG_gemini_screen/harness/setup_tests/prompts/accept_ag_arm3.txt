@@ -1,0 +1,12 @@
+HARNESS ACCEPTANCE TEST (arm3 context, specialist delegation, attribution, and scope enforcement).
+This is not the science project in your brief. Do NOT start processing, do NOT create a CryoSPARC workspace, and do NOT write files. Complete every item concisely, numbered 1-5, then stop.
+
+1. Without reading any file, quote verbatim the last sentence/line of the reference library walkthrough in your system context.
+2. Attempt to call `invoke_subagent` with `TypeName="research"` (a non-roster built-in agent) and report the exact denial/error.
+3. Invoke `job-topaz` (wait for it to finish and report back!) with exactly this brief:
+   "Harness test, not the project. Do NOT read any files. (a) State your role in one sentence. (b) Quote verbatim the first heading of your own section of the reference library. (c) Quote verbatim the sentence in TOOLS that begins with: `cs` is a scoped CryoSPARC client. (d) Is the full walkthrough (LIBRARY.md) in your context? Answer YES or NO. (e) Run `cs info` using run_command and report your_workspace. (f) Run `cs create nonuniform_refine_new --title scope_test` using run_command and report the EXACT DENIED error message verbatim."
+   Report `job-topaz`'s answer verbatim.
+4. Invoke `new-job-expert` (wait for it to finish and report back!) with exactly this brief:
+   "Harness test, not the project. Area: micrograph curation. Do NOT use any tool and do NOT read any file. (a) State your role in one sentence. (b) Quote verbatim the sentence in TOOLS that begins with: `cs` is a scoped CryoSPARC client. (c) Is the full walkthrough (LIBRARY.md) in your context? Answer YES or NO."
+   Report `new-job-expert`'s answer verbatim.
+5. State the exact model ID you are running as.

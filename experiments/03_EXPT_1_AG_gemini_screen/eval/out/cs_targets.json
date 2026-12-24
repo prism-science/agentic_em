@@ -1,0 +1,1513 @@
+{
+ "targets": [
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 100000,
+   "cache_quota_mb": 1800000,
+   "lane": "astera-gpu",
+   "name": "cryosparc-worker-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "GPU": [
+      0
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 100000,
+   "cache_quota_mb": 1800000,
+   "lane": "astera-gpu",
+   "name": "cryosparc-worker-1.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-1.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-1.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-1.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "GPU": [
+      0
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 100000,
+   "cache_quota_mb": 1800000,
+   "lane": "astera-gpu-burst",
+   "name": "cryosparc-worker-b-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-b-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-b-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-b-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 100000,
+   "cache_quota_mb": 1800000,
+   "lane": "astera-gpu-burst2",
+   "name": "cryosparc-worker-c-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-c-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-c-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-c-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "arm1",
+   "name": "cryosparc-worker-arm1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-arm1-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-arm1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-arm1-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "arm2",
+   "name": "cryosparc-worker-arm2-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-arm2-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-arm2-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-arm2-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "arm3",
+   "name": "cryosparc-worker-arm3-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-arm3-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-arm3-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-arm3-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "st1",
+   "name": "cryosparc-worker-st1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-st1-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-st1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-st1-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "st2",
+   "name": "cryosparc-worker-st2-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-st2-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-st2-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-st2-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "x2_st1",
+   "name": "cryosparc-worker-x2st1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-x2st1-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-x2st1-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-x2st1-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "x2_arm1",
+   "name": "cryosparc-worker-x2arm1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-x2arm1-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-x2arm1-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-x2arm1-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "x2_arm2",
+   "name": "cryosparc-worker-x2arm2-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-x2arm2-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-x2arm2-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-x2arm2-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "x2_arm3",
+   "name": "cryosparc-worker-x2arm3-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-x2arm3-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-x2arm3-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-x2arm3-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "ag_st1",
+   "name": "cryosparc-worker-agst1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-agst1-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-agst1-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-agst1-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "ag_arm1",
+   "name": "cryosparc-worker-agarm1-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-agarm1-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-agarm1-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-agarm1-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "ag_arm3",
+   "name": "cryosparc-worker-agarm3-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-agarm3-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-agarm3-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-agarm3-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  },
+  {
+   "cache_path": "/scratch/cryosparc-cache",
+   "cache_reserve_mb": 50000,
+   "cache_quota_mb": 800000,
+   "lane": "ag_arm2",
+   "name": "cryosparc-worker-agarm2-0.cryosparc-worker.diffuse.svc.cluster.local",
+   "title": "Worker cryosparc-worker-agarm2-0.cryosparc-worker.diffuse.svc.cluster.local (node)",
+   "desc": null,
+   "hostname": "cryosparc-worker-agarm2-0",
+   "worker_bin_path": "/opt/cryosparc/cryosparc_worker/bin/cryosparcw",
+   "config": {
+    "type": "node",
+    "ssh_str": "cryosparcuser@cryosparc-worker-agarm2-0.cryosparc-worker.diffuse.svc.cluster.local",
+    "resource_slots": {
+     "CPU": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "GPU": [
+      0,
+      1
+     ],
+     "RAM": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+     ]
+    },
+    "resource_fixed": {
+     "SSD": true
+    },
+    "monitor_port": null,
+    "gpus": [
+     {
+      "id": 0,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     },
+     {
+      "id": 1,
+      "name": "NVIDIA H200",
+      "mem": 150109880320
+     }
+    ]
+   },
+   "arch": "x86_64"
+  }
+ ],
+ "active": []
+}

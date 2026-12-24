@@ -1,0 +1,81 @@
+# EXPT_2 egress lockdown.
+#
+# Scope: selects ONLY pods carrying app.kubernetes.io/part-of=agentic-em-expt2,
+# a label that exists on no pod outside EXPT_2. It adds a policy; it does not
+# touch cryosparc-worker, cryosparc-master or team-isolation, which stay exactly
+# as snapshotted in k8s/snapshots/networkpolicies_20261130T202953Z.*.yaml.
+#
+# Kubernetes NetworkPolicy semantics: policies are additive and deny-by-default
+# *per direction once selected*. The three existing policies declare only
+# policyTypes: [Ingress], so no pod in `diffuse` currently has any egress
+# restriction. This object is the first to declare Egress, and it applies that
+# restriction only to pods it selects.
+#
+# What is allowed out, and why each is required:
+#   1. DNS to kube-dns (UDP+TCP 53)       - without it the CryoSPARC worker cannot
+#                                           resolve the master's service name and
+#                                           no job can start.
+#   2. CryoSPARC master, ports 61000-61009 - the worker<->master command channel
+#                                           and SSH-based job dispatch (2222 is
+#                                           ingress TO the worker, not egress).
+#   3. Pod-to-pod within the namespace for the master only; nothing else.
+# Everything else - the public internet, PyPI, GitHub, other namespaces - is denied.
+#
+# NOT included: any outbound licence or telemetry endpoint. The original
+# assumption here was that CryoSPARC's licence check is performed by the MASTER,
+# not the worker, so a worker never calls out. THAT ASSUMPTION WAS WRONG, and
+# the way it was first "verified" was invalid: the trivial job ran on x2st1,
+# whose software PVC had already been populated BEFORE this policy existed, so
+# it needed no egress and proved nothing. A genuinely fresh worker pod
+# crash-loops reaching get.cryosparc.com - the WORKER downloads and installs its
+# own CryoSPARC software on first start, and that download is a licensed fetch.
+#
+# This is a BOOTSTRAP requirement, not a steady-state one. See SETUP_NOTES.md
+# section 16: open egress briefly, let each new worker install, verify closed
+# again. Do not add get.cryosparc.com as a standing rule - that would leave a
+# live route to a third party open for the whole run.
+#
+# Any OTHER host a job genuinely needs is a single additional egress rule naming
+# that host:port, recorded here with the evidence that made it necessary.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: agentic-em-expt2-egress
+  namespace: diffuse
+  labels:
+    app.kubernetes.io/part-of: agentic-em-expt2
+  annotations:
+    agentic-em/purpose: >-
+      EXPT_2 channel-3 closure: deny all egress from EXPT_2 worker pods except
+      DNS and the CryoSPARC master. Added by the EXPT_2 setup agent; safe to
+      delete (see rollback in SETUP_NOTES.md).
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/part-of: agentic-em-expt2
+  policyTypes:
+    - Egress
+  egress:
+    # 1. DNS
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              k8s-app: kube-dns
+      ports:
+        - protocol: UDP
+          port: 53
+        - protocol: TCP
+          port: 53
+    # 2. CryoSPARC master command channel
+    - to:
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/name: cryosparc
+              app.kubernetes.io/component: master
+      ports:
+        - protocol: TCP
+          port: 61000
+          endPort: 61009

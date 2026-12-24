@@ -1,0 +1,43 @@
+# Cryo-EM large binaries & structures
+*.mrc
+*.mrcs
+*.ccp4
+*.map
+*.cs
+*.star
+*.tif
+*.tiff
+*.npz
+*.npy
+*.geo
+
+# Archives & databases
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
+
+# Copyrighted paper PDFs & extracted texts
+**/sources/*.pdf
+**/sources/*.txt
+
+# Python & tooling caches
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
+.pydeps/
+.pytest_cache/
+.DS_Store
+
+# Runtime & secrets
+*.sock
+.env
+*.pem
+*.key
+.agentic_em_private/

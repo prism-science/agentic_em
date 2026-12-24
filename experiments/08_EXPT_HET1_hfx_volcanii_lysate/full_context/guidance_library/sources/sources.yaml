@@ -1,0 +1,60 @@
+# Source documents given verbatim (as extracted text) to every agent in the
+# full_context condition, plus the PDFs on disk for figures.
+# Run `python3 prepare_sources.py` after updating PDFs to regenerate .txt and manifest.json.
+sources:
+  - id: souza2026_aha
+    title: >-
+      Souza DP, May MB, Carrion J, Alva V, Bisson A, Davis JH. A conserved
+      archaeal ribosome-associated factor linking bacterial hibernation and
+      eukaryotic energy sensing. bioRxiv 2026.02.22.707292 (published in
+      The EMBO Journal 45(21):7564–7581, 2026)
+    doi: 10.1038/s44318-026-00918-6
+    pdf: Souza2026_AHA_preprint.pdf
+    required: true
+    category: dataset_publication
+    note: >-
+      Primary study on this Haloferax volcanii DS2 lysate dataset, detailing
+      sample preparation, Krios/K3 collection, CryoSPARC 70S classification
+      into six states, and ModelAngelo identification of AHA (HVO_2384).
+  - id: souza2026_aha_appendix
+    title: >-
+      Souza DP et al. Appendix for "A conserved archaeal protein with
+      evolutionary links to bacterial ribosome hibernation and eukaryotic
+      energy sensing". The EMBO Journal (2026)
+    doi: 10.1038/s44318-026-00918-6
+    pdf: Souza2026_EMBOJ_Appendix.pdf
+    required: true
+    category: dataset_publication
+    note: >-
+      Appendix Table S1 (cryo-EM statistics for all six 70S reconstructions
+      and PDB 12DM / EMD-76336) and Appendix Figure S1 (complete CryoSPARC
+      image-processing workflow, job parameters, particle counts, cFAR).
+  - id: may2026_cryoprism
+    title: >-
+      May MB, Lopez-Perez GS, Davis JH. Capturing ribosomal structures in
+      cellular extracts with cryoPRISM: A purification-free cryoEM approach
+      reveals novel structural states. PNAS 123(9):e2521210123 (2026)
+    doi: 10.1073/pnas.2521210123
+    pdf: May2026_cryoPRISM_PNAS.pdf
+    required: true
+    category: methodology_prior
+    note: >-
+      Companion cryoPRISM methodology study on clarified E. coli lysates,
+      establishing the heterogeneity prior (20+ ribosomal states across 70S,
+      free 30S, free 50S assembly intermediates, 100S-like disomes, plus
+      non-ribosomal GroEL) and the CryoSPARC + cryoDRGN + MAVEn + ModelAngelo
+      workflow.
+  - id: may2026_cryoprism_si
+    title: >-
+      May MB, Lopez-Perez GS, Davis JH. Supplementary Information for
+      "Capturing ribosomal structures in cellular extracts with cryoPRISM".
+      PNAS 123(9):e2521210123 (2026)
+    doi: 10.1073/pnas.2521210123
+    pdf: May2026_cryoPRISM_PNAS_SI.pdf
+    required: true
+    category: methodology_prior
+    note: >-
+      Full 22-page SI Appendix: Tables S1–S5 (MAVEn occupancy thresholds and
+      validation stats) and Figures S1–S17 (cFSC/cFAR, GroEL recovery from
+      junk classes, 100S-like disomes, and complete CryoSPARC + cryoDRGN +
+      MAVEn processing schematics for 37 °C and 25 °C lysates).

@@ -1,0 +1,10 @@
+# Non-Uniform Refinement
+
+- The case study's consensus refinements used CryoSPARC Non-Uniform Refinement with "minimize over per-particle scale" on and "dynamic mask start resolution" set to 1 Å.
+- Setting the dynamic mask start resolution to 1 Å means the dynamic mask never activates, so refinement runs without a solvent mask and relies on Non-Uniform regularisation to suppress noise. This sometimes gives slightly better maps; whether it does here can be checked against the default.
+- Per-particle scale compares each aligned particle's contrast with a projection of the current map. Minimising over it up-weights high-contrast, well-matching particles and down-weights poor ones, which often improves map quality slightly; the resulting values are also a useful particle-quality statistic.
+- A consensus refinement is judged from the unsharpened and sharpened maps, the real-space mask, the FSC and cFSC curves, and the viewing-direction distribution, not from the resolution number alone.
+- The case study's first consensus Non-Uniform refinement, on the de-duplicated, re-extracted particles from 3D cleaning, reported about 2.9 Å. The unsharpened map looked good; after sharpening, regions such as the intracellular end of the TMD became fragmented.
+- After Global CTF refinement, the case study's Non-Uniform refinements also optimised per-group CTF parameters with tetrafoil and spherical aberration, but not anisotropic magnification, alongside per-particle scale minimisation and dynamic mask start at 1 Å. This reached about 2.64 Å.
+- Anisotropic magnification changes little during processing, and refining it iteratively inside homogeneous or Non-Uniform refinement has occasionally been unstable, so the case study corrected it only in Global CTF Refinement.
+- Even after motion correction and CTF refinement, the case study's consensus map had poorer TMD density than G protein and scFv16 density, with the ligand site the weakest region. At the low contour levels needed to see the TMD, extra blobs appeared around the G protein, likely sharpening artefacts near well-ordered regions rather than real features.

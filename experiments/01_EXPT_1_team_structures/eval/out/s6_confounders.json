@@ -1,0 +1,88 @@
+{
+ "A_pools": {
+  "exposure_group": {
+   "cramers_v": 0.0013183491253104564,
+   "max_enrichment": 1.0022279614722256
+  },
+  "defocus_decile": {
+   "cramers_v": 0.0054687932429020114,
+   "max_enrichment": 1.013412047391506
+  },
+  "ice_thickness_decile": {
+   "cramers_v": 0.0027548864426494963,
+   "max_enrichment": 1.0090555200241502
+  },
+  "view_bin48": {
+   "cramers_v": 0.009948307465221885,
+   "max_enrichment": 1.0590350942610416
+  },
+  "_n": 1602963,
+  "_n_ice_missing": 0,
+  "_labels": [
+   "A",
+   "B",
+   "C"
+  ],
+  "_pass_all_v_lt_0.10": true
+ },
+ "A_classes_K10": {
+  "exposure_group": {
+   "cramers_v": 0.0043037502897691786,
+   "max_enrichment": 1.006465531919652
+  },
+  "defocus_decile": {
+   "cramers_v": 0.005678823187481746,
+   "max_enrichment": 1.0464224976720062
+  },
+  "ice_thickness_decile": {
+   "cramers_v": 0.002849983248364993,
+   "max_enrichment": 1.0234672301587664
+  },
+  "view_bin48": {
+   "cramers_v": 0.009619067618143507,
+   "max_enrichment": 1.2105633634407467
+  },
+  "_n": 1602963,
+  "_n_ice_missing": 0,
+  "_labels": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "_pass_all_v_lt_0.10": true
+ },
+ "B_J278_K4": {
+  "exposure_group": {
+   "cramers_v": 0.02546288398672707,
+   "max_enrichment": 1.0539338988859794
+  },
+  "defocus_decile": {
+   "cramers_v": 0.01833904141945954,
+   "max_enrichment": 1.0880326512237373
+  },
+  "ice_thickness_decile": {
+   "cramers_v": 0.00781255639960653,
+   "max_enrichment": 1.0345059388331823
+  },
+  "view_bin48": {
+   "cramers_v": 0.04058487181548405,
+   "max_enrichment": 1.2855825776650753
+  },
+  "_n": 2257401,
+  "_n_ice_missing": 0,
+  "_labels": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "_pass_all_v_lt_0.10": true
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "arm1_J899": {
+  "set": "consensus",
+  "cc_step1": 0.9943,
+  "other_hand_cc_step1": 0.4907,
+  "hand_margin": 0.5036,
+  "margin_next_distinct_step2": 0.4777,
+  "mirrored": false,
+  "verdict": "correct as delivered"
+ },
+ "arm2_J1034": {
+  "set": "consensus",
+  "cc_step1": 0.9935,
+  "other_hand_cc_step1": 0.521,
+  "hand_margin": 0.4725,
+  "margin_next_distinct_step2": 0.466,
+  "mirrored": true,
+  "verdict": "MIRRORED (needs z-flip)"
+ },
+ "arm3_J1039": {
+  "set": "consensus",
+  "cc_step1": 0.9937,
+  "other_hand_cc_step1": 0.5273,
+  "hand_margin": 0.4664,
+  "margin_next_distinct_step2": 0.4133,
+  "mirrored": false,
+  "verdict": "correct as delivered"
+ },
+ "arm1_J924": {
+  "set": "local",
+  "vs": "arm1_J899",
+  "cc_same_hand": 0.648,
+  "cc_opposite_hand": 0.2343,
+  "mirrored": false,
+  "verdict": "same hand as arm1_J899 (inherits flip=False)"
+ },
+ "arm2_J1038": {
+  "set": "local",
+  "vs": "arm2_J1034",
+  "cc_same_hand": 0.5203,
+  "cc_opposite_hand": 0.2047,
+  "mirrored": true,
+  "verdict": "same hand as arm2_J1034 (inherits flip=True)"
+ },
+ "arm3_J1047": {
+  "set": "local",
+  "vs": "arm3_J1039",
+  "cc_same_hand": 0.5563,
+  "cc_opposite_hand": 0.2241,
+  "mirrored": false,
+  "verdict": "same hand as arm3_J1039 (inherits flip=False)"
+ }
+}

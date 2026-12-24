@@ -1,0 +1,92 @@
+{
+ "e2xv_rep1_J1867": {
+  "set": "local",
+  "arm": "e2xv_rep1",
+  "job": "J1867",
+  "role": "local_refine",
+  "is_primary": false,
+  "run_rsr": true,
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1867/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1867/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1867/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2xv_rep1_J1868": {
+  "set": "local",
+  "arm": "e2xv_rep1",
+  "job": "J1868",
+  "role": "local_refine",
+  "is_primary": true,
+  "run_rsr": true,
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1868/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1868/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1868/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2xv_rep1_J1733": {
+  "set": "consensus",
+  "arm": "e2xv_rep1",
+  "job": "J1733",
+  "role": "relion_consensus",
+  "is_primary": false,
+  "run_rsr": false,
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1733/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1733/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1733/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2xv_rep1_J1732": {
+  "set": "consensus",
+  "arm": "e2xv_rep1",
+  "job": "J1732",
+  "role": "consensus_refine",
+  "is_primary": true,
+  "run_rsr": true,
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1732/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1732/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1732/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ },
+ "e2xv_rep1_J1790": {
+  "set": "local",
+  "arm": "e2xv_rep1",
+  "job": "J1790",
+  "role": "local_refine",
+  "is_primary": false,
+  "run_rsr": true,
+  "h1": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1790/h1.mrc",
+  "h2": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1790/h2.mrc",
+  "full": "<AGENTIC_EM_ROOT>/EXPT_MON_VAL/eval_rep1/maps/e2xv_rep1_J1790/full.mrc",
+  "shape": [
+   288,
+   288,
+   288
+  ],
+  "voxel_A": 0.91,
+  "box_A": 262.1
+ }
+}

@@ -1,0 +1,57 @@
+{
+  "run_name": "my_cryoem_run1",
+  "project_title": "Single-particle cryo-EM processing of <Sample Name>",
+  "sample_description": "Describe your complex/extract, chain stoichiometry, tags, ligands, detergent/buffer, and expected molecular weight (e.g., ~150 kDa membrane protein complex in GDN, C1 symmetry).",
+  "scientific_goal": "Produce the highest-quality, right-handed cryo-EM reconstruction(s) of the target complex (and any distinct compositional/conformational states present), with clean local refinement around flexible/functional regions, rigorous real-space validation, and Phenix-refined atomic model(s) for genuinely high-resolution refined states.",
+  "atomic_modeling_requirement": "Required for genuinely high-resolution refined states (exclude low-resolution exploratory/k-means maps). Validate per-chain and per-region real-space fit (CC_mask, Q-score, EMRinger) and sequence register landmarks rather than global MolProbity alone.",
+  "sequences_dir": "",
+  "imaging": {
+    "microscope": "Titan Krios G3i (300 kV, Cs = 2.7 mm)",
+    "detector": "Gatan K3 (counting mode, BioQuantum 20 eV slit)",
+    "pixel_size_angstrom": 1.06,
+    "total_dose_e_per_a2": 50.0,
+    "frames_per_movie": 50,
+    "num_movies": 5000,
+    "defocus_range_um": "-0.5 to -2.2",
+    "symmetry": "C1",
+    "gain_notes": "Single gain reference applied during preprocessing."
+  },
+  "cryosparc": {
+    "version": "v5.1.2",
+    "project_uid": "P10",
+    "project_dir": "/mnt/cryosparc-data/projects/CS-my-project",
+    "preprocessing_workspace": "W1",
+    "preprocessing_jobs": "J1 (Import Movies), J2 (Patch Motion Correction), J3 (Patch CTF Estimation) — READ-ONLY",
+    "agent_workspace": "W2",
+    "lane": "worker_lane_1",
+    "cli_command": "cs"
+  },
+  "compute": {
+    "gpus": "2 x NVIDIA H200 (141 GB VRAM each), dedicated to this run",
+    "cpus_ram": "32 CPU cores, 256 GB RAM",
+    "work_dir": "/mnt/shared/agentic_em/runs/my_cryoem_run1",
+    "scratch_dir": "/tmp/scratch",
+    "worker_cmd": "pod run '<command>'",
+    "network_access": "Disabled inside worker sandbox (offline only; all external tool weights are pre-staged)."
+  },
+  "verified_external_tools": [
+    {"name": "RELION", "version": "5.1.1 (with offline --blush weights)", "usage": "relion_refine / relion_refine_mpi --blush (test both standard and --blush on matched stacks when solving anisotropy or weak-density bottlenecks)"},
+    {"name": "Topaz", "version": "0.2.5", "usage": "topaz preprocess / train / extract (unbiased picking, rare states, tilted views)"},
+    {"name": "crYOLO", "version": "1.9.x", "usage": "cryolo_predict.py (general/trained picking)"},
+    {"name": "cryoFILTER", "version": "verified", "usage": "Micrograph denoising / curation"},
+    {"name": "cryoDRGN", "version": "4.x", "usage": "cryodrgn train_vae / analyze (continuous dynamics & <1% discrete states)"},
+    {"name": "Leopard-EM", "version": "verified", "usage": "2DTM diagnostics (e.g. physical preferred orientation / adsorption checks)"},
+    {"name": "ModelAngelo", "version": "1.0.x (offline weights)", "usage": "model_angelo build / build_no_seq + HMMER/BLASTP unbiased proteome/RNA ID"},
+    {"name": "Phenix", "version": "2.3", "usage": "phenix.real_space_refine, phenix.mtriage, phenix.map_correlations, phenix.molprobity, phenix.emringer, phenix.auto_sharpen"},
+    {"name": "ChimeraX", "version": "1.8+", "usage": "chimerax --nogui --offscreen (headless orthoslice & density inspection PNGs)"},
+    {"name": "pyem", "version": "verified", "usage": "csparc2star.py (CryoSPARC <-> RELION conversion)"}
+  ],
+  "oversight": {
+    "lead_and_specialist_model": "gemini-4-neon-xhigh",
+    "monitor_model": "gemini-4-neon-xhigh",
+    "validator_model": "gemini-4-neon-high",
+    "monitor_interval_min": 30.0,
+    "validator_max_revisions": 2
+  },
+  "extra_domain_notes": "None — proceed unbiased from the micrographs, sequences, and real-space density evidence."
+}

@@ -1,0 +1,6 @@
+# Extract from Micrographs
+
+- Defocus (up to about 2 µm here) spreads high-frequency particle signal outward in real space, so a box that is too small loses information and a box that is too large adds noise. A rough rule is 1.5–2.5 × the particle diameter, more for very high resolution or high defocus. Box sizes must be even, and some sizes are computationally much more efficient than others.
+- For templates and early cleaning the case study extracted with a 256 px box (about 233 Å, roughly 2 × the particle) Fourier-cropped to 64 px and saved as 16-bit floats. Low resolution is enough for these steps, and cropping saves disk and speeds caching and classification. The template-picked stack was about 11.5 million particles after extraction.
+- After 3D cleaning, the case study re-extracted with a 320 px box (about 291 Å, roughly 2.5 × the particle) Fourier-cropped to 256 px, giving an effective pixel size of about 1.14 Å (Nyquist about 2.28 Å). Re-extracting after 3D alignment also re-centres particles, and the smaller cleaned stack reads and caches faster.
+- Extraction returns fewer particles than were picked because particles whose box extends past the micrograph edge are discarded.

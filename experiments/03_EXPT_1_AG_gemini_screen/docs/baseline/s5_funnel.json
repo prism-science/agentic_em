@@ -1,0 +1,12 @@
+{
+ "_source": "CryoSPARC P4 job.json files (read-only copy in harness/tmp/s5_jobs), lineage traced by scripts/s5_lineage.py from each arm's final consensus job. No arm ran 2D classification; all three cleaned by heterogeneous refinement with decoy volumes.",
+ "arm1": {"micrographs_available": 12298, "micrographs_picked": 12057, "picked": 15931379, "after_pick_filter": 9844594, "extracted": 8834981,
+          "after_3D_hetero": 2730193, "hetero_rounds": 3, "after_dedup": 2730009, "after_reextract_consensus": 2660875,
+          "after_rebalance": 2128633, "after_scale_filter": 1623289, "final_consensus": 1621355, "final_job": "J189", "final_local": 1603097, "final_local_job": "J203"},
+ "arm2": {"micrographs_available": 12298, "micrographs_picked": 11587, "picked": 14040730, "after_pick_filter": 9650310, "extracted": 8786611,
+          "after_3D_hetero": 2547824, "hetero_rounds": 4, "after_dedup": 2547822, "after_reextract_consensus": 2483343,
+          "after_rebalance": 2134856, "after_scale_filter": 1737343, "final_consensus": 1733436, "final_job": "J264", "final_local": 1716088, "final_local_job": "J285"},
+ "arm3": {"micrographs_available": 12298, "micrographs_picked": 11919, "picked": 16029869, "after_pick_filter": 13217337, "extracted": 11791394,
+          "after_3D_hetero": 3385346, "hetero_rounds": 4, "after_dedup": 3385312, "after_reextract_consensus": 3296193,
+          "after_rebalance": 2822952, "after_scale_filter": 2258361, "final_consensus": 2255181, "final_job": "J265", "final_local": 2255181, "final_local_job": "J288"}
+}

@@ -1,0 +1,41 @@
+{
+ "arm1_J469": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J469",
+  "full": "eval_rep1/maps/arm1_J469/full.mrc",
+  "shape": [
+   208,
+   208,
+   208
+  ],
+  "voxel_A": 1.12,
+  "box_A": 233.0
+ },
+ "arm3_J773": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J773",
+  "full": "eval_rep1/maps/arm3_J773/full.mrc",
+  "shape": [
+   192,
+   192,
+   192
+  ],
+  "voxel_A": 1.2133,
+  "box_A": 233.0
+ },
+ "arm3_J774": {
+  "set": "local",
+  "arm": "arm3_rep3",
+  "job": "J774",
+  "full": "eval_rep1/maps/arm3_J774/full.mrc",
+  "shape": [
+   192,
+   192,
+   192
+  ],
+  "voxel_A": 1.2133,
+  "box_A": 233.0
+ }
+}

@@ -1,0 +1,86 @@
+arm	replicate	map_job	metric	value	method	source_file
+arm1	1	J899 (consensus)	s5_funnel_micrographs_available	12298	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_micrographs_picked	11891	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_picked	14654178	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_after_junk_filter	14099618	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_after_pick_filter	11934684	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_extracted	10668067	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_after_3D_hetero	2033422	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_after_dedup	2033421	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_after_reextract_consensus	1987705	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_first_consensus_nu	1983421	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_after_rebalance_scale	1368323	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_after_rbmc	1366862	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_final_consensus	1366267	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_final_local	1366267	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899 (consensus)	s5_funnel_hetero_rounds	4	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_micrographs_available	12298	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_micrographs_picked	11502	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_picked	14500812	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_after_junk_filter	13913240	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_after_pick_filter	11140019	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_extracted	10032820	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_after_3D_hetero	2667761	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_after_dedup	2667757	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_after_reextract_consensus	2607812	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_first_consensus_nu	2600168	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_after_rebalance_scale	1788698	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_after_rbmc	1787725	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_final_consensus	1786909	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_final_local	1786909	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm2	1	J1034 (consensus)	s5_funnel_hetero_rounds	4	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_micrographs_available	12298	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_micrographs_picked	11537	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_picked	13887986	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_after_junk_filter	13404603	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_after_pick_filter	11768020	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_extracted	10538975	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_after_3D_hetero	3090832	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_after_dedup	3090828	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_after_reextract_consensus	3021127	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_first_consensus_nu	3010450	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_after_rebalance_scale	1931220	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_after_rbmc	1929109	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_final_consensus	1927874	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_final_local	1927874	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm3	1	J1039 (consensus)	s5_funnel_hetero_rounds	4	particle lineage from P4 job.json (scripts/s5_funnel.py)	out/s5_funnel.json
+arm1	1	J899/J1034/J1039 (consensus)	s5_jaccard_arm1-arm2	0.5006	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm2	1	J899/J1034/J1039 (consensus)	s5_jaccard_arm1-arm2	0.5006	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm1	1	J899/J1034/J1039 (consensus)	s5_jaccard_arm1-arm3	0.4896	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm3	1	J899/J1034/J1039 (consensus)	s5_jaccard_arm1-arm3	0.4896	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm2	1	J899/J1034/J1039 (consensus)	s5_jaccard_arm2-arm3	0.6271	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm3	1	J899/J1034/J1039 (consensus)	s5_jaccard_arm2-arm3	0.6271	same micrograph, mutual nearest neighbours within 37.5 A (scripts/s5_jaccard.py)	out/s5_jaccard.json
+arm1	1	J1121 fixed-protocol arm1_p10 (consensus)	s5_fsc_corrected_0143	2.7982	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J1121 fixed-protocol arm1_p10 (consensus)	s5_n_particles	136627	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	J1126 fixed-protocol arm1_p100 (consensus)	s5_fsc_corrected_0143	2.3727	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J1126 fixed-protocol arm1_p100 (consensus)	s5_n_particles	1366267	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	J1123 fixed-protocol arm1_p25 (consensus)	s5_fsc_corrected_0143	2.6101	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J1123 fixed-protocol arm1_p25 (consensus)	s5_n_particles	341567	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	J1125 fixed-protocol arm1_p50 (consensus)	s5_fsc_corrected_0143	2.4691	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm1	1	J1125 fixed-protocol arm1_p50 (consensus)	s5_n_particles	683134	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J1135 fixed-protocol arm2_eqN (consensus)	s5_fsc_corrected_0143	2.3467	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J1135 fixed-protocol arm2_eqN (consensus)	s5_n_particles	1366267	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J1128 fixed-protocol arm2_p10 (consensus)	s5_fsc_corrected_0143	2.7150	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J1128 fixed-protocol arm2_p10 (consensus)	s5_n_particles	178691	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J1133 fixed-protocol arm2_p100 (consensus)	s5_fsc_corrected_0143	2.3161	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J1133 fixed-protocol arm2_p100 (consensus)	s5_n_particles	1786909	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J1130 fixed-protocol arm2_p25 (consensus)	s5_fsc_corrected_0143	2.5484	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J1130 fixed-protocol arm2_p25 (consensus)	s5_n_particles	446727	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm2	1	J1132 fixed-protocol arm2_p50 (consensus)	s5_fsc_corrected_0143	2.4370	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm2	1	J1132 fixed-protocol arm2_p50 (consensus)	s5_n_particles	893454	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J1144 fixed-protocol arm3_eqN (consensus)	s5_fsc_corrected_0143	2.3457	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J1144 fixed-protocol arm3_eqN (consensus)	s5_n_particles	1366267	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J1137 fixed-protocol arm3_p10 (consensus)	s5_fsc_corrected_0143	2.7277	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J1137 fixed-protocol arm3_p10 (consensus)	s5_n_particles	192787	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J1142 fixed-protocol arm3_p100 (consensus)	s5_fsc_corrected_0143	2.2986	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J1142 fixed-protocol arm3_p100 (consensus)	s5_n_particles	1927874	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J1139 fixed-protocol arm3_p25 (consensus)	s5_fsc_corrected_0143	2.5207	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J1139 fixed-protocol arm3_p25 (consensus)	s5_n_particles	481968	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm3	1	J1141 fixed-protocol arm3_p50 (consensus)	s5_fsc_corrected_0143	2.4321	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_fsc.json
+arm3	1	J1141 fixed-protocol arm3_p50 (consensus)	s5_n_particles	963937	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_jobs.json
+arm1	1	arm1 subsets 10/25/50/100 % (consensus)	s5_bfactor_A2	91.0953	B = 2/slope of 1/d^2 vs ln N, fixed-protocol NU per subset	out/s5_bfactor.json
+arm1	1	arm1 equal-N (1,366,267) (consensus)	s5_fsc_at_equal_N	2.3727	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_bfactor.json
+arm2	1	arm2 subsets 10/25/50/100 % (consensus)	s5_bfactor_A2	91.5364	B = 2/slope of 1/d^2 vs ln N, fixed-protocol NU per subset	out/s5_bfactor.json
+arm2	1	arm2 equal-N (1,366,267) (consensus)	s5_fsc_at_equal_N	2.3467	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_bfactor.json
+arm3	1	arm3 subsets 10/25/50/100 % (consensus)	s5_bfactor_A2	86.1990	B = 2/slope of 1/d^2 vs ln N, fixed-protocol NU per subset	out/s5_bfactor.json
+arm3	1	arm3 equal-N (1,366,267) (consensus)	s5_fsc_at_equal_N	2.3457	fixed-protocol NU (scripts/s5_cs_submit.py); our FSC: Section A code (whole-model mask 5+6 A, phase-rand corrected), native grid	out/s5_bfactor.json

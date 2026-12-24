@@ -1,0 +1,27 @@
+# Reference notes by tool
+
+- `general.md` — General context and principles
+- `relion.md` — RELION
+- `manually_curate_exposures.md` — Manually Curate Exposures
+- `micrograph_denoiser.md` — Micrograph Denoiser
+- `micrograph_junk_detector.md` — Micrograph Junk Detector
+- `cryofilter.md` — cryoFILTER
+- `inspect_picks.md` — Inspect Picks
+- `template_picker.md` — Template Picker
+- `topaz.md` — Topaz
+- `cryolo.md` — crYOLO
+- `2d_classification.md` — 2D Classification
+- `heterogeneous_refinement.md` — Heterogeneous Refinement
+- `non_uniform_refinement.md` — Non-Uniform Refinement
+- `orientation_diagnostics.md` — Orientation Diagnostics
+- `rebalance_orientations.md` — Rebalance Orientations
+- `subset_particles_by_statistic.md` — Subset Particles by Statistic
+- `global_ctf_refinement.md` — Global CTF Refinement
+- `reference_based_motion_correction.md` — Reference Based Motion Correction
+- `chimerax.md` — ChimeraX
+- `local_refinement.md` — Local Refinement
+- `3d_classification.md` — 3D Classification
+- `cryodrgn.md` — cryoDRGN
+- `validation_fsc.md` — Validation (FSC)
+- `sharpening_tools.md` — Sharpening Tools
+- `phenix.md` — Phenix

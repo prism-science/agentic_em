@@ -1,0 +1,44 @@
+{
+ "e2xv_rep1_J1732": {
+  "set": "consensus",
+  "cc_step1": 0.9929,
+  "other_hand_cc_step1": 0.5311,
+  "hand_margin": 0.4618,
+  "margin_next_distinct_step2": 0.4119,
+  "mirrored": false,
+  "verdict": "correct as delivered"
+ },
+ "e2xv_rep1_J1733": {
+  "set": "consensus",
+  "cc_step1": 0.8866,
+  "other_hand_cc_step1": 0.5088,
+  "hand_margin": 0.3778,
+  "margin_next_distinct_step2": 0.3877,
+  "mirrored": false,
+  "verdict": "correct as delivered"
+ },
+ "e2xv_rep1_J1790": {
+  "set": "local",
+  "vs": "e2xv_rep1_J1732",
+  "cc_same_hand": 0.6235,
+  "cc_opposite_hand": 0.2348,
+  "mirrored": false,
+  "verdict": "same hand as e2xv_rep1_J1732 (inherits flip=False)"
+ },
+ "e2xv_rep1_J1867": {
+  "set": "local",
+  "vs": "e2xv_rep1_J1732",
+  "cc_same_hand": 0.7871,
+  "cc_opposite_hand": 0.1634,
+  "mirrored": false,
+  "verdict": "same hand as e2xv_rep1_J1732 (inherits flip=False)"
+ },
+ "e2xv_rep1_J1868": {
+  "set": "local",
+  "vs": "e2xv_rep1_J1732",
+  "cc_same_hand": 0.586,
+  "cc_opposite_hand": 0.2205,
+  "mirrored": false,
+  "verdict": "same hand as e2xv_rep1_J1732 (inherits flip=False)"
+ }
+}

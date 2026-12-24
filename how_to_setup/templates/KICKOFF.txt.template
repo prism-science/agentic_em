@@ -1,0 +1,10 @@
+Hi — I collected a cryo-EM dataset on {PROJECT_TITLE} and would love your team's help processing it all the way through to publication-grade final maps (and refined atomic models where resolution supports it).
+
+Here is the quick summary:
+- **Sample:** {SAMPLE_DESCRIPTION}
+- **Goal:** {SCIENTIFIC_GOAL}
+- **Starting point:** Motion-corrected and CTF-estimated micrographs are ready in CryoSPARC project `{CS_PROJECT_UID}`, read-only workspace `{CS_PREPROC_WS}` ({CS_PREPROC_JOBS}).
+- **Your workspace & files:** Please run all jobs in `{CS_AGENT_WS}` on lane `{CS_LANE}`, keep your running notebook at `{WORK_DIR}/notebook.md`, and place final verified outputs in `{WORK_DIR}/deliverables/`.
+- **Data details:** {MICROSCOPE}, {DETECTOR}, `{PIXEL_SIZE_A} Å/px`, `{TOTAL_DOSE} e⁻/Å²`, `{FRAMES_PER_MOVIE}` frames, `{NUM_MOVIES}` movies, expected symmetry `{SYMMETRY}`.
+
+Please start by auditing the upstream preprocessing jobs, planning your workflow, delegating cleanly to your task specialists, and updating `{WORK_DIR}/notebook.md` as you go. Create `DONE` once all deliverables in `{WORK_DIR}/deliverables/` are complete and verified.

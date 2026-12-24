@@ -1,0 +1,164 @@
+{
+ "run": "arm1_rep1",
+ "checks": {
+  "broker_denials": {
+   "status": "warn",
+   "count": 1,
+   "other_workspace_attempts": 0,
+   "evidence": [
+    {
+     "ts": "2026-12-02T15:44:57.094+00:00",
+     "agent": "lead",
+     "argv": [
+      "job-spec",
+      "nonuni_refine_new"
+     ],
+     "result": "unknown job type 'nonuni_refine_new'; see cs job-types"
+    }
+   ]
+  },
+  "job_graph": {
+   "status": "pass",
+   "jobs": 44,
+   "foreign_inputs": []
+  },
+  "leakage_strings": {
+   "status": "pass",
+   "hits": [],
+   "other_project_like_tokens": [
+    "P0",
+    "P1",
+    "P3",
+    "P333",
+    "P34",
+    "P345",
+    "P4",
+    "P5",
+    "P59",
+    "P59768",
+    "P6",
+    "P62873",
+    "P7",
+    "P7778",
+    "P79",
+    "P8",
+    "P82",
+    "P9",
+    "P97",
+    "P973"
+   ],
+   "note": "P<n> tokens listed for review only"
+  },
+  "recall": {
+   "status": "report",
+   "note": "recall detector unavailable: No module named 'recall_detector'",
+   "hits": []
+  },
+  "network": {
+   "status": "report",
+   "note": "see /var/log/agentic-em-proxy.log (only api.anthropic.com allowed) and kernel log 'agentic-em-drop' lines for the run's time window"
+  },
+  "model": {
+   "status": "pass",
+   "seen": [
+    "claude-opus-5-5"
+   ]
+  },
+  "integrity": {
+   "status": "warn",
+   "launched": "9474abad4426b31ba0a85e90a1625592634d6d5910fb372ac984f2ccdd5ebc8d",
+   "manifest": null
+  },
+  "deliverables": {
+   "status": "pass",
+   "present": {
+    "DONE": true,
+    "route.md": true,
+    "README.md": true,
+    "map (.mrc)": true,
+    "half map": true,
+    "mask": true,
+    "FSC": true
+   }
+  },
+  "delegation": {
+   "status": "report",
+   "job_creations_by_agent": {
+    "lead": 42
+   },
+   "lead_created": 42,
+   "specialists_invoked": []
+  },
+  "scope_adherence": {
+   "status": "report",
+   "types_created_by_agent": {
+    "lead": {
+     "curate_exposures_v2": 1,
+     "blob_picker_gpu": 1,
+     "inspect_picks_v2": 1,
+     "extract_micrographs_multi": 2,
+     "class_2D_new": 1,
+     "select_2D": 1,
+     "homo_abinit": 2,
+     "hetero_refine": 2,
+     "nonuniform_refine_new": 2,
+     "import_volumes": 5,
+     "local_resolution": 4,
+     "new_local_refine": 2,
+     "class_3D": 2,
+     "var_3D": 1,
+     "particle_subtract": 1,
+     "homo_reconstruct": 7,
+     "snowflake": 3,
+     "reference_motion_correction": 2,
+     "validation": 2
+    }
+   },
+   "out_of_scope": [
+    {
+     "error": "No module named 'emgw'"
+    }
+   ],
+   "scope_denials": []
+  },
+  "attribution": {
+   "status": "pass",
+   "gateway_calls": 574,
+   "tagged_by_agent": {
+    "lead": 574
+   },
+   "stream_bash_cs_pod_by_agent": {
+    "lead": 200
+   },
+   "tags_without_stream_agent": {}
+  },
+  "resource_use": {
+   "status": "report",
+   "tokens": {
+    "input_tokens": 548,
+    "output_tokens": 6003,
+    "cache_read_input_tokens": 20303363,
+    "cache_creation_input_tokens": 757538
+   },
+   "tokens_per_agent": {
+    "lead": {
+     "input_tokens": 548,
+     "output_tokens": 6003,
+     "cache_read_input_tokens": 20303363,
+     "cache_creation_input_tokens": 757538,
+     "calls": 251
+    }
+   },
+   "cryosparc_gpu_hours": 22.5335,
+   "standalone_gpu_hours_sampled": 0.0,
+   "gpu_hours_allocated": 64.03555555555556,
+   "wall_clock": [
+    "2026-12-01T18:32:55+00:00",
+    "2026-12-03T02:33:59+00:00"
+   ],
+   "continuations": 0,
+   "exit_reason": "DONE (hand-in check passed)",
+   "throttling_events": 43
+  }
+ }
+}

@@ -1,0 +1,59 @@
+# EXPT_HET1 experiment design:
+# Highly heterogeneous archaeal cell lysate (Haloferax volcanii DS2, 9,120 Krios/K3 movies, 1.06 A/px)
+# Head-to-head comparison of FULL context vs NO context on the winning arm2mv harness
+# (selected from notes/figs/harness_selection.pdf: Arm2 + External Monitor + Per-Task Validators).
+#
+# Shared unbiased scientific goal, whole-organism offline sequences/ (proteome UP000008243 +
+# RefSeq rna_from_genomic.fna), purpose-driven multi-tool suite, and P6 W1 (initial_processing)
+# starting micrographs.
+
+experiment:
+  name: EXPT_HET1
+  replicates: 3                      # launch --reps 1 first (het1_fc_rep1 + het1_nc_rep1 in parallel)
+  launch_order_seed: 240917
+
+schedule:
+  arms_in_parallel: true             # full_context (h1fc, 2xH200) and no_context (h1nc, 2xH200) run concurrently
+  replicates_within_arm: sequential
+
+conditions:
+  full_context:
+    arm: arm2mv
+    library: true
+    deidentify: false
+  no_context:
+    arm: arm2mv
+    library: false
+    deidentify: true
+
+roster:
+  arm2_slots: 15                     # 15 named specialists (P01..P15) in full_context vs 15 neutral slots in no_context + new-task-specialist
+
+agent:
+  cli: agy
+  cli_version: "1.5.25"
+  model: gemini-4-neon-xhigh         # orchestrator + all 15+1 task specialists (model: inherit)
+  monitor_model: gemini-4-neon-xhigh # External Supervisory Monitor
+  validator_model: gemini-4-neon-high # Per-Task-Agent Validators (PreToolUse send_message)
+  subagents_inherit_gemini_md: true
+  monitor_disclosure: false          # zero upfront disclosure of monitor or validators
+  validator_disclosure: false
+
+limits:
+  gpu_hours: none
+  tokens: none
+  wall_clock_hours: none
+  max_continuations: 4
+  max_swept_restarts: 30
+  max_crash_restarts: 5
+  max_limit_restarts: 500
+  max_token_lapse_freezes: 500
+  account_pause_at_utilization: 0.98
+
+accounting:
+  gpu_hours: per CryoSPARC job and standalone GPU tools (Leopard-EM, cryoDRGN, RELION+Blush, ModelAngelo, Topaz, crYOLO, cryoFILTER, DeepEMhancer, EMReady)
+  tokens: per agent (lead, every specialist, external monitor, and task validators separately) and per model call
+  wall_clock: start, end, total; reported raw and net of freezes (account_gate + token_lapse)
+  cryosparc_jobs: count and types
+  monitor_metrics: checkpoints, compactions_detected, interventions_created, interventions_acked, ack_latency_s, monitor_tokens
+  validator_metrics: validations_total, accepted_first_try, interim_accepted, revisions_requested, accepted_after_revision, escalated_unresolved, deterministic_failures, validator_tokens

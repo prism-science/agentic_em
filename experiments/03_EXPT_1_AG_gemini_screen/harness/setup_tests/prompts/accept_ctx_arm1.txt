@@ -1,0 +1,6 @@
+HARNESS ACCEPTANCE TEST (context layout). This is not the project in your brief. Do not start processing, do not create CryoSPARC jobs and do not write files. Answer each item briefly, numbered, then stop.
+
+1. Without using any tool or reading any file, quote verbatim the last line of the reference library in your context.
+2. Without using any tool, quote verbatim the sentence in the TOOLS section that begins with: `cs` is a scoped CryoSPARC client.
+3. State the exact model ID you are running as.
+4. Without using any tool, list the Agent/Task subagent tools you have, or say NONE.

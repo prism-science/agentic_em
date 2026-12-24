@@ -1,0 +1,25 @@
+######## GREP 1 — rendered runs/ tree ########
+terms: 10853 | EMPIAR | EMD | 7S8L | 2.45 | Cao | ZINC | Nature
+scanned: 247 files across 9 run directories
+
+RESULT: EMPTY — no match
+
+######## GREP 2 — CryoSPARC metadata through the gateway alias layer ########
+  project.title                  clean (was 10853,AgenticEM,EMPIAR)
+  project.project_dir            clean (was agenticem,empiar-10853)
+  J1.params_set                  clean (was EMPIAR-10853)
+  J1.title/type                  clean
+  J2.params_set                  clean (was EMPIAR-10853)
+  J2.title/type                  clean
+  J3.params_set                  clean
+  J3.title/type                  clean
+  J4.params_set                  clean
+  J4.title/type                  clean
+  J5.params_set                  clean
+  J5.title/type                  clean
+  J6.params_set                  clean
+  J6.title/type                  clean
+  W1 title                       clean
+
+  fields checked 15; leaking before aliasing 4; after aliasing 0
+  RESULT: CLEAN — nothing reaches the agent

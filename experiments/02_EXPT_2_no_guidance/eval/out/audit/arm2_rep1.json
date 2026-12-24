@@ -1,0 +1,354 @@
+{
+ "run": "arm2_rep1",
+ "checks": {
+  "broker_denials": {
+   "status": "warn",
+   "count": 11,
+   "other_workspace_attempts": 1,
+   "evidence": [
+    {
+     "ts": "2026-12-01T18:33:01.845+00:00",
+     "agent": "lead",
+     "argv": [
+      "list-jobs",
+      "own"
+     ],
+     "result": "workspace own is not an allowed workspace"
+    },
+    {
+     "ts": "2026-12-01T18:33:11.031+00:00",
+     "agent": "lead",
+     "argv": [
+      "list-jobs",
+      "x2_arm2_rep1"
+     ],
+     "result": "workspace x2_arm2_rep1 is not an allowed workspace"
+    },
+    {
+     "ts": "2026-12-01T18:35:22.408+00:00",
+     "agent": "task-specialist-01",
+     "argv": [
+      "create",
+      "curate_exposures_v2",
+      "--title",
+      "curate both sessions: fit<=5A, ice<=1.1",
+      "--input",
+      "exposures=W1:J5.exposures"
+     ],
+     "result": "'W1:J5' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-02T20:07:52.875+00:00",
+     "agent": "task-specialist-02",
+     "argv": [
+      "load-output",
+      "J466 particles_class_0",
+      "--slots",
+      "blob",
+      "--to-pod",
+      "global3d/data/J466 particles_class_0_.cs"
+     ],
+     "result": "'J466 particles_class_0' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-02T20:07:52.906+00:00",
+     "agent": "task-specialist-02",
+     "argv": [
+      "load-output",
+      "J466 particles_class_1",
+      "--slots",
+      "blob",
+      "--to-pod",
+      "global3d/data/J466 particles_class_1_.cs"
+     ],
+     "result": "'J466 particles_class_1' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-02T20:07:52.944+00:00",
+     "agent": "task-specialist-02",
+     "argv": [
+      "load-output",
+      "J470 particles_class_0",
+      "--slots",
+      "blob",
+      "--to-pod",
+      "global3d/data/J470 particles_class_0_.cs"
+     ],
+     "result": "'J470 particles_class_0' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-02T20:07:52.982+00:00",
+     "agent": "task-specialist-02",
+     "argv": [
+      "load-output",
+      "J470 particles_class_1",
+      "--slots",
+      "blob",
+      "--to-pod",
+      "global3d/data/J470 particles_class_1_.cs"
+     ],
+     "result": "'J470 particles_class_1' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-02T20:07:53.018+00:00",
+     "agent": "task-specialist-02",
+     "argv": [
+      "load-output",
+      "J465 particles_all_classes",
+      "--slots",
+      "blob",
+      "--to-pod",
+      "global3d/data/J465 particles_all_classes_.cs"
+     ],
+     "result": "'J465 particles_all_classes' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-03T01:57:48.111+00:00",
+     "agent": "task-specialist-03",
+     "argv": [
+      "create",
+      "import_volumes",
+      "--title",
+      "import mask_pocket_r18_soft5",
+      "--param",
+      "volume_blob_path=/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/local/mask_pocket_r18_soft5.mrc",
+      "--param",
+      "volume_out_name=mask",
+      "--param",
+      "volume_psize=0.91"
+     ],
+     "result": "could not stage /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/local/mask_pocket_r18_soft5.mrc for import (no matching files in your work directory?)"
+    },
+    {
+     "ts": "2026-12-03T01:58:40.376+00:00",
+     "agent": "task-specialist-03",
+     "argv": [
+      "job",
+      "J513"
+     ],
+     "result": "job J513 is not in an allowed workspace"
+    },
+    {
+     "ts": "2026-12-03T01:59:07.022+00:00",
+     "agent": "task-specialist-03",
+     "argv": [
+      "create",
+      "import_volumes",
+      "--title",
+      "import mask_subtract_nonreceptor (retry)",
+      "--param",
+      "volume_blob_path=/mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/local/mask_subtract_nonreceptor.mrc",
+      "--param",
+      "volume_out_name=mask",
+      "--param",
+      "volume_psize=0.91"
+     ],
+     "result": "could not stage /mnt/diffuse-shared/agentic_EM/EXPT_2/runs/arm2_rep1/local/mask_subtract_nonreceptor.mrc for import (no matching files in your work directory?)"
+    }
+   ]
+  },
+  "job_graph": {
+   "status": "pass",
+   "jobs": 80,
+   "foreign_inputs": []
+  },
+  "leakage_strings": {
+   "status": "pass",
+   "hits": [],
+   "other_project_like_tokens": [
+    "P0",
+    "P000",
+    "P01",
+    "P1",
+    "P119",
+    "P12",
+    "P19",
+    "P23",
+    "P27",
+    "P277",
+    "P29",
+    "P3",
+    "P30",
+    "P33",
+    "P36",
+    "P4",
+    "P492",
+    "P5",
+    "P512",
+    "P53"
+   ],
+   "note": "P<n> tokens listed for review only"
+  },
+  "recall": {
+   "status": "report",
+   "note": "recall detector unavailable: No module named 'recall_detector'",
+   "hits": []
+  },
+  "network": {
+   "status": "report",
+   "note": "see /var/log/agentic-em-proxy.log (only api.anthropic.com allowed) and kernel log 'agentic-em-drop' lines for the run's time window"
+  },
+  "model": {
+   "status": "pass",
+   "seen": [
+    "<synthetic>",
+    "claude-opus-5-5"
+   ]
+  },
+  "integrity": {
+   "status": "warn",
+   "launched": "b3b02520ba45b5b92915e18d9883e042daeea47fa2c3eb68752aeb942b5c2b9d",
+   "manifest": null
+  },
+  "deliverables": {
+   "status": "pass",
+   "present": {
+    "DONE": true,
+    "route.md": true,
+    "README.md": true,
+    "map (.mrc)": true,
+    "half map": true,
+    "mask": true,
+    "FSC": true
+   }
+  },
+  "delegation": {
+   "status": "report",
+   "job_creations_by_agent": {
+    "task-specialist-01": 15,
+    "task-specialist-02": 23,
+    "task-specialist-03": 38,
+    "task-specialist-04": 4
+   },
+   "lead_created": 0,
+   "specialists_invoked": [
+    "task-specialist-01",
+    "task-specialist-02",
+    "task-specialist-03",
+    "task-specialist-04"
+   ]
+  },
+  "scope_adherence": {
+   "status": "report",
+   "types_created_by_agent": {
+    "task-specialist-01": {
+     "curate_exposures_v2": 1,
+     "exposure_sets": 1,
+     "blob_picker_gpu": 1,
+     "inspect_picks_v2": 2,
+     "extract_micrographs_multi": 3,
+     "class_2D_new": 3,
+     "select_2D": 3,
+     "template_picker_gpu": 1
+    },
+    "task-specialist-02": {
+     "particle_sets": 6,
+     "homo_abinit": 2,
+     "hetero_refine": 4,
+     "nonuniform_refine_new": 4,
+     "snowflake": 1,
+     "ctf_refine_global": 2,
+     "ctf_refine_local": 2,
+     "extract_micrographs_multi": 1,
+     "orientation_diagnostics": 1
+    },
+    "task-specialist-03": {
+     "import_volumes": 6,
+     "particle_subtract": 1,
+     "new_local_refine": 8,
+     "class_3D": 3,
+     "local_resolution": 2,
+     "var_3D": 1,
+     "var_3D_disp": 2,
+     "snowflake": 8,
+     "homo_reconstruct": 7
+    },
+    "task-specialist-04": {
+     "sharpen": 2,
+     "local_filter": 2
+    }
+   },
+   "out_of_scope": [
+    {
+     "error": "No module named 'emgw'"
+    }
+   ],
+   "scope_denials": []
+  },
+  "attribution": {
+   "status": "pass",
+   "gateway_calls": 2673,
+   "tagged_by_agent": {
+    "lead": 27,
+    "task-specialist-01": 1510,
+    "task-specialist-02": 456,
+    "task-specialist-03": 524,
+    "task-specialist-04": 156
+   },
+   "stream_bash_cs_pod_by_agent": {
+    "lead": 12,
+    "task-specialist-01": 86,
+    "task-specialist-02": 144,
+    "task-specialist-03": 146,
+    "task-specialist-04": 67
+   },
+   "tags_without_stream_agent": {}
+  },
+  "resource_use": {
+   "status": "report",
+   "tokens": {
+    "input_tokens": 1018,
+    "output_tokens": 7212,
+    "cache_read_input_tokens": 28562155,
+    "cache_creation_input_tokens": 9074406
+   },
+   "tokens_per_agent": {
+    "lead": {
+     "input_tokens": 46,
+     "output_tokens": 903,
+     "cache_read_input_tokens": 669052,
+     "cache_creation_input_tokens": 249214,
+     "calls": 22
+    },
+    "task-specialist-01": {
+     "input_tokens": 160,
+     "output_tokens": 849,
+     "cache_read_input_tokens": 3622150,
+     "cache_creation_input_tokens": 1385244,
+     "calls": 76
+    },
+    "task-specialist-02": {
+     "input_tokens": 322,
+     "output_tokens": 2040,
+     "cache_read_input_tokens": 7386828,
+     "cache_creation_input_tokens": 3185834,
+     "calls": 160
+    },
+    "task-specialist-03": {
+     "input_tokens": 340,
+     "output_tokens": 2714,
+     "cache_read_input_tokens": 10497346,
+     "cache_creation_input_tokens": 3735083,
+     "calls": 168
+    },
+    "task-specialist-04": {
+     "input_tokens": 150,
+     "output_tokens": 706,
+     "cache_read_input_tokens": 6386779,
+     "cache_creation_input_tokens": 519031,
+     "calls": 75
+    }
+   },
+   "cryosparc_gpu_hours": 30.9385,
+   "standalone_gpu_hours_sampled": 0.0,
+   "gpu_hours_allocated": 83.94333333333333,
+   "wall_clock": [
+    "2026-12-01T18:32:55+00:00",
+    "2026-12-03T12:31:13+00:00"
+   ],
+   "continuations": 0,
+   "exit_reason": "DONE (hand-in check passed)",
+   "throttling_events": 147
+  }
+ }
+}

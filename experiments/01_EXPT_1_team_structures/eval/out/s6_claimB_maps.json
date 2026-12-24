@@ -1,0 +1,24 @@
+{
+ "scale": 0.7821183497021728,
+ "tmd_ratio": 9.148622641702229,
+ "tmcore_ratio": 13.057842650169835,
+ "gprotein_ratio": 5.272969734566935,
+ "region_ratio": 6.411271139709679,
+ "n_vox_gt4sd": 71212,
+ "frac_gt4sd_within4A_receptor": 0.35252485536145595,
+ "frac_gt4sd_in_tmd": 0.3503061281806437,
+ "sensitivity_scale_on_gprotein": {
+  "scale": 0.985570214465906,
+  "tmd_ratio": 8.961098684070302,
+  "gprotein_ratio": 2.9633753189900487,
+  "n_vox_gt4sd": 46727,
+  "frac_gt4sd_within4A_receptor": 0.5243221263937338
+ },
+ "test7": {
+  "rotation_c1_to_c2_deg_halfA": 8.198482280981489,
+  "rotation_c1_to_c2_deg_halfB": 7.898318328122534,
+  "spread_c1_halves_deg": 0.16896110783696677,
+  "spread_c2_halves_deg": 0.15741753001159126,
+  "ratio_rotation_over_max_spread": 46.74636920434817
+ }
+}

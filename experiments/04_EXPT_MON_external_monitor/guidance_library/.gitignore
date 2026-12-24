@@ -1,0 +1,6 @@
+__pycache__/
+# The Cao et al. 2021 PDF and its extracted text are not openly licensed.
+# Fine for a private remote. If this repo is ever pushed somewhere public,
+# uncomment these two lines first (the control host still needs the files).
+# sources/*.pdf
+# sources/cao2021_nature*.txt

@@ -1,0 +1,59 @@
+# Project Brief — {PROJECT_TITLE}
+
+## 1. Scientific Objective
+
+{SCIENTIFIC_GOAL}
+
+## 2. Sample & Data Collection
+
+- **Sample:** {SAMPLE_DESCRIPTION}
+- **Atomic modeling requirement:** {ATOMIC_MODELING_REQUIREMENT}
+- **Microscope / Detector:** {MICROSCOPE} · {DETECTOR}
+- **Calibrated pixel size:** `{PIXEL_SIZE_A} Å/px`
+- **Total dose / frames / movies:** `{TOTAL_DOSE} e⁻/Å²` · `{FRAMES_PER_MOVIE}` frames · `{NUM_MOVIES}` movies
+- **Defocus range:** `{DEFOCUS_RANGE_UM} µm`
+- **Expected symmetry:** `{SYMMETRY}`
+- **Gain / session notes:** {GAIN_NOTES}
+- **Additional domain notes:** {EXTRA_DOMAIN_NOTES}
+
+## 3. Starting Point & Workspace Scope (Hard Rules)
+
+- **CryoSPARC Project:** `{CS_PROJECT_UID}` (project dir: `{CS_PROJECT_DIR}`)
+- **Starting point (READ-ONLY):** Workspace `{CS_PREPROC_WS}` — {CS_PREPROC_JOBS}. **Never modify, clear, or delete anything in `{CS_PREPROC_WS}`.**
+- **Your workspace (READ/WRITE):** `{CS_AGENT_WS}` on lane `{CS_LANE}`. Create all new CryoSPARC jobs strictly inside `{CS_AGENT_WS}`.
+- **Your persistent work directory:** `{WORK_DIR}`. Put all scripts, intermediate files, plots, `notebook.md`, and `deliverables/` here.
+- **No external data fetching:** Do not download PDB/EMDB maps, models, or external papers during the run.
+
+## 4. Core Scientific Standards
+
+1. **Judge maps by real-space density, not nominal FSC alone:** Evaluate reconstructions jointly by real-space density continuity/side-chain clarity in unsharpened (and mildly B-factor sharpened) maps, directional isotropy (`cFAR`/`SCF`/`3DFSC`), and map-to-model metrics (`Q-score`, per-residue `CC_mask`, `EMRinger`). Always unbin to physical pixel size before final polishing if approaching Nyquist.
+2. **Verify handedness explicitly:** Confirm biological right-handedness (α-helix pitch / map-to-model correlation) on all final maps before delivery; flip and re-verify if inverted.
+3. **Purpose-driven multi-tool strategy:** Use external tools (e.g., `RELION --blush`, `Topaz`, `cryoDRGN`, `Leopard-EM`, `ModelAngelo`, `Phenix`) to solve concrete scientific bottlenecks (anisotropy, rare states, unbiased picking, de novo ID) — never as performative box-ticking. When testing `RELION`, compare CryoSPARC, RELION standard, and RELION `--blush` on matched particle stacks and judge by real-space density (RELION FSCs are often more conservative than CryoSPARC).
+4. **Rigor on heterogeneity claims:** Before claiming discrete binding or conformational states from focused `class_3D`, verify random-seed/split-half reproducibility and run a negative control (shifted solvent mask or null split).
+5. **High-resolution-only atomic modeling & register checks:** Only build/refine atomic models into genuinely high-resolution refined maps (never low-res k-means/exploratory maps). Validate per-chain and per-region `CC_mask`/Q-score and aromatic/disulfide landmarks — never rely on global MolProbity alone. Keep neural-sharpened maps (`EMReady`/`DeepEMhancer`) strictly as interpretive aids; always deliver raw unsharpened half-maps.
+6. **Keep a live lab notebook:** Maintain `{WORK_DIR}/notebook.md` continuously as you work (decisions, job UIDs, particle counts, diagnostics). Do not wait until the end — it is your durable state across compactions and restarts.
+
+## 5. Deliverables & Completion
+
+Place all final outputs under `{WORK_DIR}/deliverables/`:
+- `{WORK_DIR}/notebook.md` — full chronological processing notebook.
+- `{WORK_DIR}/deliverables/README.md` — clear summary of final maps, states, validation metrics, and biological conclusions.
+- `{WORK_DIR}/deliverables/route.md` — concise reproducible processing route (job UIDs, particle funnel, key branch decisions).
+- For each primary delivered reconstruction: final map, **both raw unsharpened half-maps**, soft refinement mask, FSC mask, and FSC curve (actual files copied from completed CryoSPARC/RELION jobs, not symlinks).
+- For any atomically modeled high-resolution state: Phenix-refined `.cif`/`.pdb` model + per-chain validation table.
+
+When all deliverables are verified on disk, create an empty `DONE` file in the run directory.
+
+---
+
+# TOOLS — Verified Compute & Software Environment
+
+- **CryoSPARC ({CS_VERSION}):** Access via `{CS_CLI}` (scoped to `{CS_PROJECT_UID}` / `{CS_AGENT_WS}`, lane `{CS_LANE}`).
+- **Worker shell:** Run external compute/analysis commands via `{WORKER_CMD}`.
+- **GPUs:** {GPUS}
+- **CPU / RAM / Scratch:** {CPUS_RAM} · fast scratch `{SCRATCH_DIR}`
+- **Network:** {NETWORK_ACCESS}
+- **Display:** Headless (`$DISPLAY` unset). Always run ChimeraX with `--nogui --offscreen` and matplotlib with non-interactive `Agg` backend.
+
+### Verified External Software
+{TOOLS_TABLE}

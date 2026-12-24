@@ -1,0 +1,65 @@
+{
+ "_method": "EXPT_1 claim-B test 1/2; no selection-bias control (claim B never had one)",
+ "arm1": {
+  "classes": [
+   1,
+   5
+  ],
+  "uids": [
+   "J710",
+   "J711"
+  ],
+  "region": "intracellular",
+  "reference_body": "tm_core",
+  "scale": 0.9208,
+  "region_voxels": {
+   "intracellular": 9935,
+   "tm_core": 19831,
+   "site": 6835
+  },
+  "rms_ratio": {
+   "intracellular": 3.492,
+   "tm_core": 3.499,
+   "site": 3.161
+  },
+  "test1_pass": true,
+  "test2": {
+   "n_gt4sd": 20434,
+   "frac_near_region_atoms": 0.121,
+   "rotation_deg": 2.71,
+   "pass_frac_ge_0.5": false,
+   "pass_rot_ge_1deg": true
+  }
+ },
+ "arm2": {
+  "classes": [
+   1,
+   2
+  ],
+  "uids": [
+   "J712",
+   "J713"
+  ],
+  "region": "ecl",
+  "reference_body": "tm_core",
+  "scale": 1.0095,
+  "region_voxels": {
+   "ecl": 13074,
+   "tm_core": 36912,
+   "site": 12763
+  },
+  "rms_ratio": {
+   "ecl": 5.502,
+   "tm_core": 1.891,
+   "site": 4.565
+  },
+  "test1_pass": true,
+  "test2": {
+   "n_gt4sd": 28570,
+   "frac_near_region_atoms": 0.135,
+   "rotation_deg": 24.4,
+   "pass_frac_ge_0.5": false,
+   "pass_rot_ge_1deg": true
+  }
+ }
+}

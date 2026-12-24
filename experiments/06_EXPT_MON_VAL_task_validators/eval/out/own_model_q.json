@@ -1,0 +1,42 @@
+{
+ "e2xv_rep1__MRGPRX2_C14_full_6chain_J1732_RH": {
+  "run": "e2xv_rep1",
+  "map_key": "e2xv_rep1_J1732",
+  "q_overall": 0.5901,
+  "q_chain": {
+   "A": 0.6195,
+   "B": 0.5659,
+   "G": 0.564,
+   "P": 0.223,
+   "R": 0.5907,
+   "S": 0.6133
+  },
+  "q_chain_bb": {
+   "A": 0.6265,
+   "B": 0.5971,
+   "G": 0.6427,
+   "P": 0.164,
+   "R": 0.5943,
+   "S": 0.624
+  },
+  "pep_chain": "P",
+  "pep_q_mean": 0.223
+ },
+ "e2xv_rep1__MRGPRX2_C14_receptor_focused_J1790_RH": {
+  "run": "e2xv_rep1",
+  "map_key": "e2xv_rep1_J1790",
+  "q_overall": 0.6471,
+  "q_chain": {
+   "A": 0.6402,
+   "P": 0.673,
+   "R": 0.647
+  },
+  "q_chain_bb": {
+   "A": 0.6464,
+   "P": 0.7322,
+   "R": 0.662
+  },
+  "pep_chain": "P",
+  "pep_q_mean": 0.673
+ }
+}

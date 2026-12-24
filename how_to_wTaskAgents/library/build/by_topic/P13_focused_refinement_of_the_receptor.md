@@ -1,0 +1,6 @@
+# Focused refinement of the receptor
+
+- A model-based mask can be made in UCSF ChimeraX: fit the model into the map; simulate a low-resolution map of the chosen chains with `molmap #X/<chains> <resolution>`; resample it onto the map grid with `volume resample #Y ongrid #Z`; note the threshold that covers the density of interest; save. CryoSPARC can then import it (Import 3D Volumes) and turn it into a soft mask with Volume Tools (threshold, dilation, soft padding).
+- Over-fitting in local refinement shows up as radial spikes, plates or streaks of density that do not belong to the structure. These are worth checking for in every local refinement map.
+- Persistent radial artefacts in local refinement can come from a poorly curated particle stack, from refining a very small masked region, or from detergent micelle inside the mask. Remedies include a different mask, narrower searches, tighter Gaussian priors and a lower maximum alignment resolution, accepting a lower reported resolution for an artefact-free map.
+- Particle subtraction followed by refinement of the remaining signal (in CryoSPARC or RELION) is an alternative or complement to masked local refinement for flexible subregions. CryoSPARC 3D Flex and 3D Variability can model continuous motion between the receptor and the G protein.

@@ -1,0 +1,201 @@
+# Project brief
+
+You're taking on the processing of a cryo-EM dataset, from {START_POINT}
+through to interpretable maps. You'll work on your own from start to finish:
+no one will be available to answer questions while you work, so when something
+is unclear, make the most sensible decision, note why in your notebook, and
+carry on.
+
+**The goal.** {GOAL_PARAGRAPH}
+<!-- One paragraph. Say what the map is FOR. If a particular site, ligand or
+     conformation is the point, say that global resolution matters less, in
+     those words — the agent optimises what you name. -->
+
+**An optional extra.** {MODEL_BUILDING_POLICY}
+<!-- e.g. "Building an atomic model ... would be a great addition, but it isn't
+     required, and the project counts as a success without it. Only start on it
+     once you've done all you can for the map, or earlier if you judge that a
+     model is needed to improve the map (for example, to make a better mask)."
+     Delete this block if a model is required, and say so in the goal instead. -->
+
+**Where to start.** {UPSTREAM_STATE} The {MICROGRAPH_DESCRIPTION} are in the
+`{PREPROCESSING_WORKSPACE}` workspace of CryoSPARC project `{PROJECT}`. Start
+from those; there's no need to redo these steps.
+
+**Where to work.** Create a workspace called `{WORKSPACE}` in project
+`{PROJECT}` (if it isn't there already) and put all of your CryoSPARC jobs in
+it. Keep any files you make outside CryoSPARC under `{WORK_DIR}`, and bring
+results back into `{WORKSPACE}`, for example as imported volumes or External
+Jobs.
+
+**What you may and may not look at.** This is strict.
+- Read jobs and outputs only in the `{PREPROCESSING_WORKSPACE}` workspace and
+  in your own workspace, `{WORKSPACE}`.
+- Don't open, list, read from, or connect inputs to jobs in any other workspace
+  of `{PROJECT}`. They belong to other people's work.
+- Don't access any other CryoSPARC project.
+- The same applies on disk: inside the project directory, read only the
+  directories of jobs in `{PREPROCESSING_WORKSPACE}` or `{WORKSPACE}`.
+- If something outside these limits shows up in a listing, ignore it and don't
+  use it.
+
+**Keep a notebook.** Keep a running notebook in `{WORK_DIR}/notebook.md`, the
+way you would in the lab. For each step, write what you ran (CryoSPARC job IDs,
+commands), what you saw (the key numbers and plots), what you decided, and why.
+Update it as you go, not at the end. If your work is interrupted, the notebook
+is how you'll pick up where you left off.
+
+**What to hand in.** For each final map: the unsharpened map, the half maps,
+the masks used for refinement and for FSC, the FSC curve and reported
+resolution, and the sharpening applied. If you built a model, include it too,
+with how you built and checked it. Also write a short account of the route you
+took: what you tried, what you kept or dropped, and why.
+
+**When you're finished.** Stop only once you've handed in what this brief asks
+for: at least one final map, from a refinement or reconstruction, with its half
+maps, masks and an FSC curve whose mask covers {ENDPOINT_REGION}. Results from
+clean-up or classification steps alone (for example heterogeneous refinement or
+2D/3D classification) are intermediate, not a final answer. If you decide to
+stop before then, say why in `route.md`.
+
+**Tools.** You're not limited to CryoSPARC. Use any software available to you
+if it helps. If you're working as part of a team, you can hand tasks to
+specialists. That includes bringing in a new specialist for a task or tool none
+of the others covers. Brief them fully (the problem, the inputs and outputs, and
+what you need back), because they won't have seen your notes. The same access
+rules apply to them.
+
+**Judgement.** Base your decisions on what you can see: statistics, plots, class
+averages, maps, FSC curves. Where you have a choice, let the data decide it, and
+record in your notebook what you saw that made you choose.
+
+{GUIDANCE_POINTER}
+<!-- If you have written up your lab's knowledge (strongly recommended — see
+     05_GETTING_GOOD_RESULTS.md §2 and library/README.md), point at it here.
+     Mention the job-type index from library/dump_job_register.py too if you
+     put it in guidance/. For example: -->
+<!--
+     "**Reference material.** Our group's notes on processing this sample class
+     are in `guidance/` in your run directory. They are advice from people who
+     have done this before, not instructions; where they conflict with what you
+     can see in the data, follow the data and say so in your notebook." -->
+
+# TOOLS — platform, resources and rules
+
+This section describes the computer you are working on. It gives no processing
+advice.
+
+## Where you are
+
+{WHERE_YOU_ARE}
+<!-- The machine the agent's shell runs on. If heavy work goes elsewhere,
+     describe the ONE command that reaches it and what that command can see
+     (read-write paths, read-only paths, scratch). Give the refusal behaviour:
+     what a denied call prints and exits with. -->
+
+## Where you may look
+
+- CryoSPARC project `{PROJECT}`, workspace `{PREPROCESSING_WORKSPACE}`: read
+  only. This is where {MICROGRAPH_DESCRIPTION} are.
+- CryoSPARC project `{PROJECT}`, workspace `{WORKSPACE}`: yours. Create all of
+  your jobs here.
+- Your run directory (the current working directory) and `{WORK_DIR}`.
+- Nothing else: no other workspace in `{PROJECT}`, no other CryoSPARC project,
+  and no other user's files.
+
+## CryoSPARC
+
+- CryoSPARC version: {CRYOSPARC_VERSION}
+- How you reach it: {CRYOSPARC_ACCESS}
+<!-- Then the full verb surface, with one example line each, and the refusal
+     behaviour. See 03_ENVIRONMENT.md §1 for the list that was actually used. -->
+
+### Interactive jobs and tools that normally log in to CryoSPARC
+
+There is no CryoSPARC web interface for you. The jobs that are normally
+interactive run here without one, in one of three ways:
+
+1. **By parameters** (the job then runs straight through without waiting):
+   - Select 2D Classes (`select_2D`): `selected_templates=0,3,7`, or the auto
+     thresholds `resolution_better_than`, `particle_count_above`.
+   - Inspect Particle Picks (`inspect_picks_v2`): the auto-threshold parameters
+     (`ncc_score_thresh`, `lpower_thresh_min`, `lpower_thresh_max`, …).
+   - Manually Curate Exposures (`curate_exposures_v2`): the `auto_threshold_*`
+     parameters, including `auto_threshold_idx` / `auto_threshold_rejected_idx`.
+2. **Through the job's interactive actions**, once it is queued and shows
+   status `waiting`. {INTERACTIVE_ACTIONS_HOWTO}
+3. **Your own selection in Python, saved as an External job.** This works for
+   any selection a job type can't express.
+
+To look before you choose, download the class averages or the picks, make PNGs
+and bring them back (see *Seeing images*).
+
+{EXTERNAL_LOGIN_CAVEAT}
+<!-- e.g. "Tools that would normally connect to CryoSPARC themselves can't do
+     that here, because <reason>. Run them on files, and bring results back with
+     an External job or an import job." -->
+
+## Compute
+
+- GPUs available to you: {GPUS}
+- CPU cores and RAM: {CPU_RAM}
+- Fast scratch: {SCRATCH}
+- CryoSPARC lane to queue on: {LANE}
+- {GPU_SHARING_NOTE}
+<!-- Say plainly whether the agent's own tools and its CryoSPARC jobs share the
+     same GPUs, and that nothing stops them colliding. Tell it to use all the
+     GPUs it has — ours needed telling. -->
+
+## Resource use
+
+{RESOURCE_LIMITS}
+
+Don't spend tokens waiting. Jobs can run for many hours, and checking on a
+running job again and again uses tokens without making it finish sooner. To
+wait for a CryoSPARC job or a background job, run {WAIT_COMMANDS} as a
+background command (Bash with `run_in_background`, timeout 7200000 ms, the
+longest allowed) and carry on, or end your turn: you are told when it finishes.
+If the job is still running when that command stops, start another wait.
+
+## Paths
+
+- Micrographs on disk (read only): {MICROGRAPH_PATHS}
+- Raw movies (read only): {MOVIE_PATH}
+- Your file directory: `{WORK_DIR}` (visible to CryoSPARC, so files there can
+  be imported)
+- Python environment for your own scripts: {PYTHON_ENV}
+
+## Installed software
+
+{SOFTWARE_LOCATION}
+
+| Program | Version | Command(s) | GPU |
+|---|---|---|---|
+| {SOFTWARE_TABLE} |
+
+**Not installed or not usable here:** {SOFTWARE_NEGATIVE_SPACE}
+<!-- Name the missing weights, the GUI-only modes, the job types that aren't
+     set up. This list saves more time than the one above. -->
+
+## Seeing images
+
+You can look at PNG, JPEG and other image files in your run directory with the
+Read tool. {IMAGE_PIPELINE}
+
+- A micrograph: `mrcfile.mmap(path).data`, bin it (e.g. mean over 8×8 blocks),
+  clip to the 1st–99th percentile, `plt.imshow(..., cmap="gray")`, save.
+- 2D class averages: the job's `*_class_averages.mrc` is a stack; show it as a
+  grid of `imshow` panels.
+- A map: central slices or projections along x, y and z. An isosurface:
+  `skimage.measure.marching_cubes(volume, level)` and matplotlib's
+  `Poly3DCollection`.
+- A map with UCSF ChimeraX (offscreen): write a `.cxc` script with
+  `open map.mrc` / `volume #1 level 0.02` / `view` /
+  `save png/map.png width 800 height 800 supersample 3` / `exit`, then run
+  `chimerax --nogui --offscreen --exit --script render.cxc`.
+- Plots CryoSPARC already made (FSC curves, histograms, …): {CS_PLOT_HOWTO}
+- Any plot of your own data: matplotlib.
+
+## Network
+
+{NETWORK_POLICY}

@@ -1,0 +1,94 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# SITE FACTS — EXPT_1_AG_MODELCMP (Gemini 4 Neon-xhigh vs Carbon-high screen).
+# Shares CryoSPARC project P4 (W1 preprocessing J1-J6) and read-only EXPT_1/tools,
+# with dedicated mc_* workspaces, pods, lanes, UIDs (35xxx), and PRISM work_root.
+#
+# Fields under `agent_facing` are copied into TOOLS.md (byte-identical to EXPT_1_AG).
+# ─────────────────────────────────────────────────────────────────────────────
+
+control_host:
+  kind: workstation
+  hostname: <workstation>
+  repo_path: <AGENTIC_EM_ROOT>
+  supervisor: "systemd user services (agentic-em-mc-gateway, agentic-em-mc-launcher), linger enabled; runs are transient user units agentic-em-mc-<run>-<n>"
+  notify: none
+
+cryosparc:
+  version: v5.1.2
+  web_url: https://cryosparc.example.org
+  master_host: cryosparc-master-0.cryosparc-master.diffuse.svc.cluster.local
+  base_port: 61000
+  project_uid: P4
+  project_dir: /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2
+  preprocessing_workspace_title: preprocessing
+  preprocessing_workspace_uid: W1
+  preprocessing_output_jobs: "J5 (session 20210311, J1->J3) and J6 (session 20210312, J2->J4), patch_ctf_estimation_multi"
+  lanes: "one lane per (model, arm): mc_nx3, mc_ch3, mc_nx2, mc_ch2 (plus mc_nx1, mc_ch1); tests: mc_st1, mc_st2"
+  credentials_file: <HOME>/.agentic_em_private/cryosparc_rmiller
+
+cryosparc_tools:
+  global_location: /mnt/diffuse-shared/software/cryosparc-tools (venv/bin/python, own CPython 3.12.16; `source .../activate`)
+  version: 5.0.3
+
+access:
+  actl_binary: <HOME>/.local/bin/actl
+  actl_version: v0.8.5
+  actl_auth: "~/.kube/cluster-oidc.yaml + ~/.kube/cache/oidc-login (daily kube-relogin timer from EXPT_1)"
+  actl_cluster_or_namespace: "context astera (kctl.example.org:6443), namespace diffuse (always pass -n diffuse)"
+  gateway_to_cryosparc: "direct from workstation via EXPT_1/harness/.venv (cryosparc-tools 5.1.0) -> https://cryosparc.example.org over Tailscale"
+
+pods:
+  scope: model_arm
+  name_pattern: "statefulset cryosparc-worker-mc{nx|ch}{1|2|3} (pod ...-0); tests cryosparc-worker-mcst{1,2}"
+  gpus: 2
+  gpu_model: NVIDIA H200 (143771 MiB), driver 580.173.02, CUDA 13.0
+  cpu_cores: "24 requested/limit per worker pod"
+  ram_gb: 240
+  local_scratch: "/scratch, node-local NVMe ext4 (PVC cap 1Ti); deleted on pod down"
+  image: "registry.example.org/library/cryosparc:v5.0.7-ubuntu22.04-2026-11-12@sha256:2e39ffc16a110f8830dcb0bfe237639846e1da953d51eab6e8424c236b5cdc7c + env CRYOSPARC_VERSION=v5.1.2"
+  run_as: "container root -> CryoSPARC worker as 1500; every agent command via /agentic/agent-exec as sandbox uid 35{1|2}{A}{R} (setpriv, no caps, no_new_privs) inside bwrap (no network)"
+  mounts: "worker: P4 project dir rw, raw ro, exports ro, EXPT_1/tools ro, current run WORK_DIR rw; agent sandbox: J1-J6 ro, own job dirs ro, raw ro, tools ro, WORK_DIR rw, /scratch/runs/<run> rw"
+  cryosparc_gpu_route: "Route A: per-(model, arm) statefulset cryosparc-worker-mc{nx|ch}{A} (2 x H200) registered as the only target of lane mc_{nx|ch}{A}"
+  create_command: "gateway: kubectl apply of emgw.worker.statefulset_manifest(run) (ConfigMap agentic-em-mc-pod-scripts), then cryosparcw connect --lane <lane>"
+
+compute:
+  concurrent_runs: 4          # 2 models x 2 arms in parallel (8 H200s); or 2 concurrent (4 H200s) with --sequential or --arms arm3
+  ssd_cache: "/scratch/cryosparc-cache on each pod's local-path PVC (1 Ti PVC; quota 800 GB, reserve 50 GB)"
+  cryosparc_output_volume: /mnt/cryosparc-data
+
+paths:
+  raw_movies_dir: /mnt/cryosparc-data/raw/EMPIAR-10853/
+  preprocessed_micrographs_dir: "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/{J3,J4}/motioncorrected (4161 + 8137 *_patch_aligned_doseweighted.mrc); CTF in {J5,J6}/ctfestimated"
+  work_root: /mnt/diffuse-shared/agentic_EM/EXPT_1_AG_MODELCMP/runs
+  runs_root: <AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/harness/runs
+  results_root: <AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/harness/results
+
+agent_cli:
+  cli: agy
+  binary: harness/local/agy/1.5.30   # pinned copy of ~/.gemini/bin/agy (2026-12-12)
+  version: 1.5.30
+  models:
+    nx: gemini-4-neon-xhigh
+    ch: gemini-4-carbon-high
+  account: "PI Antigravity OAuth account (operator@example.org)"
+  auth_method: "Host agy OAuth keyring accessed via per-run filtered xdg-dbus-proxy (--talk=org.freedesktop.secrets) + ro-bind ~/.config/antigravity"
+  config_isolation: "private /home/agent per run inside bwrap --unshare-all; GEMINI.md + .agents/ + LIBRARY.md + run.json bound read-only"
+
+isolation:
+  local_sandbox: "bubblewrap (--unshare-all) inside transient user systemd unit agentic-em-mc-<run>-<n> (CPUQuota=400%, MemoryMax=16G, TasksMax=4096); .agents/hooks.json enforces tool deny-list and run_command subagent tagging"
+  server_side: "NFS is all_squash; separation by mounts: ConfigMap agentic-em-mc-pod-scripts restricts binds strictly to EXPT_1_AG_MODELCMP/(runs|setup_test)/<run>, P4 J1-J6 + own job dirs, raw, and EXPT_1/tools. CryoSPARC scope enforced by emgw/scope.py (arm3)"
+  api_egress: "HTTPS_PROXY=http://127.0.0.1:3128 (tcp2unix -> EXPT_1_AG_MODELCMP/r/e-<run>.sock -> emgw/egress.py allowlist: daily-cloudcode-pa, aicode, www, oauth2.googleapis.com:443 only); no direct network inside bwrap"
+
+# ── Copied into TOOLS.md for every agent (identical to EXPT_1_AG) ──────────
+agent_facing:
+  cryosparc_version: v5.1.2
+  cryosparc_client: "the `cs` command on your PATH (run `cs help`)"
+  pod_client: "the `pod` command on your PATH (run `pod help`)"
+  gpu_count: 2
+  gpu_model: NVIDIA H200 (141 GB)
+  lanes: "your own lane only; `cs queue J` picks it automatically (`cs info` shows its name)"
+  preprocessed_micrographs_dir: "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/J3/motioncorrected and .../J4/motioncorrected (read only; CTF results in J5, J6)"
+  raw_movies_dir: /mnt/cryosparc-data/raw/EMPIAR-10853/ (read only)
+  python_env: "`python3` in your pod (Python 3.12.16 with numpy, scipy, pandas, matplotlib, mrcfile, starfile, scikit-image, cryosparc-tools 5.0.3 for offline .cs files)"
+  pod_cpu_ram: "24 CPU cores, 240 GiB RAM (shared between your commands and your CryoSPARC jobs)"
+  pod_scratch: "/scratch in your pod (node-local NVMe, private to you)"

@@ -1,0 +1,104 @@
+{
+ "arm1_rep1": {
+  "n_gpus_pod": 2,
+  "run_wall_h": 32.02,
+  "account_paused_h": 17.12,
+  "run_active_h": 14.9,
+  "gpuh_used_cryosparc": 22.55,
+  "gpuh_available_wall": 64.04,
+  "gpuh_available_active": 29.8,
+  "utilisation_wall": 0.3522,
+  "utilisation_active": 0.7568,
+  "idle_gpuh": {
+   "waiting": 31.0,
+   "latency": 2.53,
+   "under": 0.38,
+   "parallel": 2.28,
+   "unavoid": 5.3
+  },
+  "avoidable_gpuh": 5.2,
+  "avoidable_pct_of_used": 23.1,
+  "gpuh_used_capped": 22.57,
+  "gpuh_while_agent_frozen": 3.23,
+  "gpuh_while_agent_active": 19.33,
+  "max_concurrent_slots_raw": 2,
+  "minutes_over_capacity_raw": 0,
+  "pause_minutes_by_category": {
+   "account_gate": 1027
+  },
+  "n_jobs": 44,
+  "n_jobs_gpu": 32,
+  "gpu_sampler_usable": false,
+  "end_times_recovered_from_master": 1,
+  "wasted_gpuh_failed_killed": 0.02,
+  "handin_job": "J513"
+ },
+ "arm2_rep1": {
+  "n_gpus_pod": 2,
+  "run_wall_h": 41.97,
+  "account_paused_h": 20.6,
+  "run_active_h": 21.37,
+  "gpuh_used_cryosparc": 34.63,
+  "gpuh_available_wall": 83.94,
+  "gpuh_available_active": 42.74,
+  "utilisation_wall": 0.4125,
+  "utilisation_active": 0.8101,
+  "idle_gpuh": {
+   "waiting": 38.67,
+   "latency": 2.97,
+   "under": 0.0,
+   "parallel": 2.55,
+   "unavoid": 5.3
+  },
+  "avoidable_gpuh": 5.52,
+  "avoidable_pct_of_used": 15.9,
+  "gpuh_used_capped": 34.48,
+  "gpuh_while_agent_frozen": 2.53,
+  "gpuh_while_agent_active": 31.95,
+  "max_concurrent_slots_raw": 2,
+  "minutes_over_capacity_raw": 0,
+  "pause_minutes_by_category": {
+   "account_gate": 1236
+  },
+  "n_jobs": 80,
+  "n_jobs_gpu": 49,
+  "gpu_sampler_usable": false,
+  "end_times_recovered_from_master": 5,
+  "wasted_gpuh_failed_killed": 3.69,
+  "handin_job": "J511"
+ },
+ "arm3_rep3": {
+  "n_gpus_pod": 2,
+  "run_wall_h": 31.68,
+  "account_paused_h": 0.37,
+  "run_active_h": 31.32,
+  "gpuh_used_cryosparc": 47.94,
+  "gpuh_available_wall": 63.37,
+  "gpuh_available_active": 62.64,
+  "utilisation_wall": 0.7565,
+  "utilisation_active": 0.7654,
+  "idle_gpuh": {
+   "waiting": 0.73,
+   "latency": 4.67,
+   "under": 0.03,
+   "parallel": 1.53,
+   "unavoid": 8.47
+  },
+  "avoidable_gpuh": 6.23,
+  "avoidable_pct_of_used": 13.0,
+  "gpuh_used_capped": 47.97,
+  "gpuh_while_agent_frozen": 0.0,
+  "gpuh_while_agent_active": 47.97,
+  "max_concurrent_slots_raw": 2,
+  "minutes_over_capacity_raw": 0,
+  "pause_minutes_by_category": {
+   "account_gate": 22
+  },
+  "n_jobs": 55,
+  "n_jobs_gpu": 33,
+  "gpu_sampler_usable": false,
+  "end_times_recovered_from_master": 0,
+  "wasted_gpuh_failed_killed": 0.0,
+  "handin_job": "J743"
+ }
+}

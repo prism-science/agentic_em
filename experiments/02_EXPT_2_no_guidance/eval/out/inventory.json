@@ -1,0 +1,213 @@
+{
+ "project": "P4",
+ "workspaces": {
+  "arm1_rep1": "W10",
+  "arm2_rep1": "W13",
+  "arm3_rep3": "W16"
+ },
+ "handin": {
+  "arm1_rep1": "J513",
+  "arm2_rep1": "J511",
+  "arm3_rep3": "J743"
+ },
+ "arms": {
+  "arm1_rep1": {
+   "handin_job": "J513",
+   "handin_type": "nonuniform_refine_new",
+   "workspace": "W10",
+   "n_jobs": 44,
+   "n_mrc_delivered": 11,
+   "half_map_pairs": {
+    "deliverables/final_map_J513/J513_HALF.mrc": {
+     "A": "deliverables/final_map_J513/J513_half_A.mrc",
+     "B": "deliverables/final_map_J513/J513_half_B.mrc"
+    }
+   },
+   "n_half_map_pairs": 1,
+   "delivered_groups": {
+    "deliverables/final_map_J513": [
+     "J513_deepemhancer_wideTarget.mrc",
+     "J513_half_A.mrc",
+     "J513_half_B.mrc",
+     "J513_local_resolution.mrc",
+     "J513_locscale_modelfree.mrc",
+     "J513_sharpened_B-160.8.mrc",
+     "J513_unsharpened.mrc",
+     "mask_fsc_J513_autotight.mrc",
+     "mask_fsc_pocket_v1.mrc",
+     "mask_fsc_rec_v4_receptor_EC_cap.mrc",
+     "mask_refinement_J513_dynamic_final.mrc"
+    ]
+   },
+   "completed_refinements": [
+    "J464",
+    "J469",
+    "J483",
+    "J513"
+   ],
+   "completed_local_refinements": [
+    "J469",
+    "J483"
+   ],
+   "readme_chars": 4661
+  },
+  "arm2_rep1": {
+   "handin_job": "J511",
+   "handin_type": "nonuniform_refine_new",
+   "workspace": "W13",
+   "n_jobs": 80,
+   "n_mrc_delivered": 24,
+   "half_map_pairs": {
+    "deliverables/mapA_receptor_local_J545/J545_mapA_HALF.mrc": {
+     "A": "deliverables/mapA_receptor_local_J545/J545_mapA_half_A.mrc",
+     "B": "deliverables/mapA_receptor_local_J545/J545_mapA_half_B.mrc"
+    },
+    "deliverables/mapB_consensus_J511/J511_mapB_HALF.mrc": {
+     "A": "deliverables/mapB_consensus_J511/J511_mapB_half_A.mrc",
+     "B": "deliverables/mapB_consensus_J511/J511_mapB_half_B.mrc"
+    }
+   },
+   "n_half_map_pairs": 2,
+   "delivered_groups": {
+    "deliverables/mapA_receptor_local_J545": [
+     "J545_mapA_half_A.mrc",
+     "J545_mapA_half_B.mrc",
+     "J545_mapA_sharpened_cs_B-121.7.mrc",
+     "J545_mapA_unsharpened.mrc",
+     "J545_mask_fsc_J514_receptor.mrc",
+     "J545_mask_fsc_autotight.mrc",
+     "J545_mask_refine_J514_receptor.mrc",
+     "J547_mask_pocket.mrc",
+     "J559_mapA_localres_fsc0.5.mrc"
+    ],
+    "deliverables/mapA_receptor_local_J545/interpretation": [
+     "J545_mapA_deepemhancer_highRes_VISUAL_ONLY.mrc",
+     "J545_mapA_deepemhancer_tightTarget_VISUAL_ONLY.mrc",
+     "J545_mapA_emready_VISUAL_ONLY.mrc",
+     "J566_mapA_sharpened_B-60.mrc",
+     "J567_mapA_sharpened_B-90.mrc",
+     "J568_mapA_localfiltered_J559_B-60.mrc",
+     "J569_mapA_localfiltered_J559_B-120.mrc"
+    ],
+    "deliverables/mapB_consensus_J511": [
+     "J511_mapB_half_A.mrc",
+     "J511_mapB_half_B.mrc",
+     "J511_mapB_sharpened_cs_B-130.6.mrc",
+     "J511_mapB_unsharpened.mrc",
+     "J511_mask_fsc.mrc",
+     "J511_mask_fsc_autotight.mrc",
+     "J511_mask_refine_dynamic_final.mrc",
+     "J560_mapB_localres_fsc0.5_receptormask.mrc"
+    ]
+   },
+   "completed_refinements": [
+    "J478",
+    "J486",
+    "J511",
+    "J545",
+    "J546",
+    "J554",
+    "J555",
+    "J556",
+    "J557"
+   ],
+   "completed_local_refinements": [
+    "J545",
+    "J546",
+    "J554",
+    "J555",
+    "J556",
+    "J557"
+   ],
+   "readme_chars": 9733
+  },
+  "arm3_rep3": {
+   "handin_job": "J743",
+   "handin_type": "nonuniform_refine_new",
+   "workspace": "W16",
+   "n_jobs": 55,
+   "n_mrc_delivered": 39,
+   "half_map_pairs": {
+    "deliverables/map1_consensus_J743/J743_map_HALF.mrc": {
+     "A": "deliverables/map1_consensus_J743/J743_map_half_A.mrc",
+     "B": "deliverables/map1_consensus_J743/J743_map_half_B.mrc"
+    },
+    "deliverables/map2_stateA_outerOrdered_J773/J773_map_HALF.mrc": {
+     "A": "deliverables/map2_stateA_outerOrdered_J773/J773_map_half_A.mrc",
+     "B": "deliverables/map2_stateA_outerOrdered_J773/J773_map_half_B.mrc"
+    },
+    "deliverables/map3_stateB_outerWeak_J774/J774_map_HALF.mrc": {
+     "A": "deliverables/map3_stateB_outerWeak_J774/J774_map_half_A.mrc",
+     "B": "deliverables/map3_stateB_outerWeak_J774/J774_map_half_B.mrc"
+    }
+   },
+   "n_half_map_pairs": 3,
+   "delivered_groups": {
+    "deliverables": [
+     "diff_c01_minus_c23_LP4.mrc"
+    ],
+    "deliverables/map1_consensus_J743": [
+     "J743_deepemhancer_tight_VISUALISATION_ONLY.mrc",
+     "J743_localres_J769.mrc",
+     "J743_locscale_VISUALISATION_ONLY.mrc",
+     "J743_map.mrc",
+     "J743_map_half_A.mrc",
+     "J743_map_half_B.mrc",
+     "J743_map_sharp.mrc",
+     "J743_mask_fsc.mrc",
+     "J743_mask_fsc_auto.mrc",
+     "J743_mask_refine.mrc",
+     "J743_sharpB80.mrc",
+     "mask_complex_nomicelle_used_for_FSC.mrc",
+     "mask_pocket_used_for_FSC.mrc",
+     "mask_receptor_used_for_FSC.mrc"
+    ],
+    "deliverables/map2_stateA_outerOrdered_J773": [
+     "J773_deepemhancer_tight_VISUALISATION_ONLY.mrc",
+     "J773_map.mrc",
+     "J773_map_half_A.mrc",
+     "J773_map_half_B.mrc",
+     "J773_map_sharp.mrc",
+     "J773_mask_fsc.mrc",
+     "J773_mask_fsc_auto.mrc",
+     "J773_mask_refine.mrc",
+     "J773_sharpB80.mrc",
+     "mask_complex_nomicelle_used_for_FSC.mrc",
+     "mask_pocket_used_for_FSC.mrc",
+     "mask_receptor_used_for_FSC.mrc"
+    ],
+    "deliverables/map3_stateB_outerWeak_J774": [
+     "J774_deepemhancer_tight_VISUALISATION_ONLY.mrc",
+     "J774_map.mrc",
+     "J774_map_half_A.mrc",
+     "J774_map_half_B.mrc",
+     "J774_map_sharp.mrc",
+     "J774_mask_fsc.mrc",
+     "J774_mask_fsc_auto.mrc",
+     "J774_mask_refine.mrc",
+     "J774_sharpB80.mrc",
+     "mask_complex_nomicelle_used_for_FSC.mrc",
+     "mask_pocket_used_for_FSC.mrc",
+     "mask_receptor_used_for_FSC.mrc"
+    ]
+   },
+   "completed_refinements": [
+    "J722",
+    "J726",
+    "J729",
+    "J730",
+    "J740",
+    "J741",
+    "J743",
+    "J748",
+    "J773",
+    "J774"
+   ],
+   "completed_local_refinements": [
+    "J726",
+    "J730"
+   ],
+   "readme_chars": 3402
+  }
+ }
+}

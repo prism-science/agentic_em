@@ -1,0 +1,132 @@
+#!/usr/bin/python3 -I
+"""Agent-side client for the gateway: installed as `cs` and `pod` (argv[0] picks the tool).
+
+Holds no credentials and chooses nothing: it sends its argv to the gateway socket; the gateway identifies
+the caller from the kernel (SO_PEERCRED) and decides scope. Standard library only.
+"""
+import io
+import json
+import os
+import socket
+import struct
+import sys
+import tarfile
+import threading
+
+SOCK = os.environ.get("EMGW_SOCKET", "/run/agentic-em/gw.sock")
+TOOL = os.path.basename(sys.argv[0])
+if TOOL not in ("cs", "pod"):
+    TOOL = sys.argv.pop(1) if len(sys.argv) > 1 else "cs"
+ARGV = sys.argv[1:]
+
+
+def send(s, t, data=b""):
+    s.sendall(t + struct.pack("!I", len(data)) + data)
+
+
+def recv(s):
+    h = readn(s, 5)
+    if not h:
+        return None
+    n = struct.unpack("!I", h[1:])[0]
+    return h[:1], (readn(s, n) if n else b"")
+
+
+def readn(s, n):
+    b = b""
+    while len(b) < n:
+        c = s.recv(n - len(b))
+        if not c:
+            return None
+        b += c
+    return b
+
+
+def main():
+    s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+    try:
+        s.connect(SOCK)
+    except OSError as e:
+        print(f"{TOOL}: gateway not reachable ({e})", file=sys.stderr)
+        return 75
+    op = ARGV[0] if ARGV else ""
+    streams_stdin = ((TOOL == "pod" and op == "run") or (TOOL == "cs" and op == "external-save" and "--from-pod" not in ARGV)) \
+        and sys.stdin is not None and not sys.stdin.isatty() and not os.environ.get("EMGW_NO_STDIN")
+    hdr = {"tool": TOOL, "argv": ARGV, "cwd": os.getcwd(), "stdin": streams_stdin or (TOOL == "pod" and op == "push"),
+           "agent": os.environ.get("EMGW_AGENT"), "agent_id": os.environ.get("EMGW_AGENT_ID")}
+    send(s, b"H", json.dumps(hdr).encode())
+
+    sink = sys.stdout.buffer
+    tar_buf = None
+    if TOOL == "pod" and op == "push":
+        if len(ARGV) < 3:
+            print("usage: pod push LOCAL... REMOTE_DIR", file=sys.stderr); return 2
+        w = SockWriter(s)
+        with tarfile.open(fileobj=w, mode="w|") as tf:
+            for p in ARGV[1:-1]:
+                tf.add(p, arcname=os.path.basename(os.path.normpath(p)))
+        send(s, b"E")
+    elif TOOL == "pod" and op == "pull":
+        if len(ARGV) < 3:
+            print("usage: pod pull REMOTE... LOCAL_DIR", file=sys.stderr); return 2
+        tar_buf = io.BytesIO(); sink = tar_buf
+        send(s, b"E")
+    elif streams_stdin:
+        threading.Thread(target=pump_stdin, args=(s,), daemon=True).start()
+    else:
+        send(s, b"E")
+
+    code = 1
+    while True:
+        m = recv(s)
+        if m is None:
+            print(f"{TOOL}: connection to gateway lost", file=sys.stderr); return 75
+        t, d = m
+        if t == b"O":
+            sink.write(d)
+        elif t == b"R":
+            sys.stderr.write(d.decode(errors="replace")); sys.stderr.flush()
+        elif t == b"X":
+            code = json.loads(d)["code"]; break
+    if hasattr(sink, "flush"):
+        sink.flush()
+    if tar_buf is not None and code == 0:
+        dest = ARGV[-1]
+        os.makedirs(dest, exist_ok=True)
+        tar_buf.seek(0)
+        with tarfile.open(fileobj=tar_buf, mode="r|") as tf:
+            n = 0
+            for mem in tf:
+                tf.extract(mem, dest, filter="data"); n += 1
+        print(f"pulled {n} item(s) into {dest}", file=sys.stderr)
+    return code
+
+
+class SockWriter(io.RawIOBase):
+    def __init__(self, s): self.s = s
+    def writable(self): return True
+    def write(self, b):
+        b = bytes(b)
+        for i in range(0, len(b), 1 << 20):
+            send(self.s, b"I", b[i:i + (1 << 20)])
+        return len(b)
+
+
+def pump_stdin(s):
+    try:
+        for chunk in iter(lambda: sys.stdin.buffer.read1(1 << 20), b""):
+            send(s, b"I", chunk)
+    except (OSError, ValueError):
+        pass
+    try:
+        send(s, b"E")
+    except OSError:
+        pass
+
+
+if __name__ == "__main__":
+    rc = main()
+    try:
+        sys.stdout.flush(); sys.stderr.flush()
+    finally:
+        os._exit(rc if isinstance(rc, int) else 1)   # no interpreter teardown while the stdin thread may block

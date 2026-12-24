@@ -1,0 +1,379 @@
+# Starter reference library for an agent-run cryo-EM project
+#
+# WHAT THIS IS. One unit = one piece of knowledge, readable on its own. build.py
+# renders these into per-topic and per-tool markdown docs that go into the run
+# directory and get inlined into each specialist's agent file.
+#
+# WHAT IS HERE. Tool capabilities, general processing principles, known pitfalls
+# and diagnostics - the parts that transfer between projects. About 40 units.
+#
+# WHAT IS NOT HERE, AND IS THE PART THAT MATTERS MOST. Everything specific to
+# YOUR sample, YOUR instrument and YOUR group's judgement: what a good 2D class
+# of your particle looks like, your box size and picking diameter, your
+# contaminant, the settings you actually use, what "good enough" means for this
+# project. An agent given only the units below knows the tools and nothing about
+# your problem. See ../05_GETTING_GOOD_RESULTS.md section 2.
+#
+# RULES FOR EDITING
+#  1. Voice: descriptive, never imperative. Write "X can be used to ..." or
+#     "Our group uses X with Y because Z", not "Run X with Y". The agent chooses
+#     its own route; this is reference knowledge, not a procedure.
+#  2. One unit = one piece of knowledge, readable on its own: no "as above".
+#     Restate values; name the upstream step in words.
+#  3. Every unit has exactly ONE topic and ONE tool ("_general" if none).
+#  4. Only `text` is rendered.
+#  5. `kind` is what lets you ship or withhold a whole category at once:
+#       context      facts about the sample, dataset, biology
+#       principle    general processing doctrine
+#       reference    what a previous run did, including parameter values
+#       rationale    why a choice is made, or when it applies
+#       diagnostic   what to inspect and how to read it
+#       pitfall      a known failure mode and its signature
+#       tool         what a tool can do: capabilities, inputs, outputs
+#       observation  outcomes and numbers seen along a previous route
+#       finding      scientific conclusions about a dataset
+#       literature   related published structures or datasets
+#     Only tool/principle/pitfall/diagnostic are shipped here. The other six are
+#     where your own project's knowledge goes.
+#
+# Source abbreviations: CS = CryoSPARC case study (guide.cryosparc.com, v4.7).
+# GK = general field knowledge; verify version-specific details against the
+# software you actually have.
+
+topics:
+  P00: Objective, sample and dataset
+  P01: Upstream data and preprocessing
+  P03: Micrograph quality assessment
+  P04: Contamination and junk handling
+  P05: Particle picking
+  P06: Particle extraction and box size
+  P07: 2D classification
+  P08: Initial models and 3D junk removal
+  P09: Consensus refinement
+  P10: Particle stack quality and orientation balance
+  P11: CTF refinement and aberrations
+  P12: Per-particle motion and dose weighting
+  P13: Focused refinement of the receptor
+  P14: Ligand-site heterogeneity
+  P15: Masks and resolution assessment
+  P16: Sharpening, model building and interpretation
+units:
+- id: G13
+  topic: P00
+  tool: _general
+  kind: principle
+  text: Rare views are easy to lose at any selection step. For detergent-solubilised GPCRs, views looking
+    down the receptor axis ("top views") are uncommon, and losing them degrades the 3D reconstruction.
+- id: G14
+  topic: P00
+  tool: _general
+  kind: principle
+  text: Steps that barely change the global resolution of a consensus map can still be decisive later.
+    A more carefully curated particle stack is often what allows local refinement and local classification
+    of a small region of interest to work without artefacts.
+- id: G15
+  topic: P00
+  tool: _general
+  kind: principle
+  text: An artefact-free map at somewhat lower resolution is preferable to, and easier to interpret than,
+    a higher-resolution map that contains obvious artefacts.
+- id: I04
+  topic: P01
+  tool: _general
+  kind: diagnostic
+  text: Problems introduced upstream, such as a wrong gain-reference orientation or a wrong dose, show
+    up as fixed-pattern artefacts in micrographs and power spectra, or as poor CTF fits. A look at a few
+    preprocessed micrographs, their power spectra and the CTF statistics catches these early.
+- id: M04
+  topic: P01
+  tool: RELION
+  kind: tool
+  text: RELION is an alternative processing package. CryoSPARC particle and micrograph metadata can be
+    converted to RELION STAR files and back (for example with pyem's csparc2star.py), so parts of a route
+    can be done in either package.
+- id: C03
+  topic: P03
+  tool: Manually Curate Exposures
+  kind: diagnostic
+  text: Good curation thresholds come from looking at the distribution of every available statistic for
+    outlier populations, and from browsing thumbnails, power spectra and CTF fits of micrographs on both
+    sides of each threshold. Defocus, astigmatism and full-frame motion distance can also be useful criteria
+    in other datasets.
+- id: D01
+  topic: P04
+  tool: Micrograph Denoiser
+  kind: tool
+  text: CryoSPARC Micrograph Denoiser produces denoised micrographs on which particles are much easier
+    to see, which matters for small particles, thick ice and low defocus. Contrast on denoised micrographs
+    is more uniform across the defocus range than on low-pass-filtered ones, which makes pick-score thresholds
+    easier to set. Denoised micrographs can be used for junk detection, blob picking, template picking
+    and pick inspection.
+- id: J01
+  topic: P04
+  tool: Micrograph Junk Detector
+  kind: tool
+  text: CryoSPARC Micrograph Junk Detector (new in v4.7) segments extrinsic ice junk (ethane contaminants,
+    ice crystals), crystalline ice, and carbon or gold support on micrographs. Given particle picks, it
+    rejects those within a set distance of detected junk.
+- id: CF01
+  topic: P04
+  tool: cryoFILTER
+  kind: tool
+  text: cryoFILTER (open source, GPL-3.0) segments contamination on motion-corrected micrographs — carbon,
+    crystalline ice, aggregates, ethane — combining real-space, Fourier-derived and non-local image features.
+    It outputs contamination probability maps and binary masks, optionally with subtype labels, and filters
+    particle picks near contaminated regions without modifying the micrographs or input particle files.
+- id: CF02
+  topic: P04
+  tool: cryoFILTER
+  kind: tool
+  text: cryoFILTER works with CryoSPARC (reads .cs/.csg inputs and creates External Jobs holding accepted
+    and rejected particles plus diagnostics) and with RELION (.star particle files). Command-line entry
+    points include `cryofilter infer --input <micrographs> --output-dir <dir> [--particle-file …]` and
+    `cryofilter filter-particles --mask-dir … --particle-file …`; `cryoFILTER app` serves a browser interface
+    (port 8765) for inspection, annotation and fine-tuning.
+- id: CF03
+  topic: P04
+  tool: cryoFILTER
+  kind: tool
+  text: cryoFILTER installs into a conda environment with a CUDA-matched PyTorch build and needs a GPU;
+    pretrained weights (segmentation ~688 MB, subtype classifier ~229 MB) come from Zenodo record 22700873.
+    Its fine-tuning recipe targets 24 GB GPUs. No peer-reviewed citation or published benchmark existed
+    at the time this guidance was written.
+- id: CF04
+  topic: P04
+  tool: cryoFILTER
+  kind: tool
+  text: Other published micrograph-contamination tools include MicrographCleaner, Miffi and ASOCEM; CryoSPARC's
+    Micrograph Junk Detector addresses the same problem inside CryoSPARC.
+- id: B03
+  topic: P05
+  tool: Inspect Picks
+  kind: diagnostic
+  text: 'In CryoSPARC Inspect Picks, raising the lower bounds of NCC and local power removes picks on
+    empty ice, and lowering the upper power bound removes picks on high-contrast features. Thresholds
+    are good when these disappear without losing good-looking particles, checked on micrographs at both
+    low and high defocus. Published values are not transferable: the right thresholds depend on the detector,
+    the pixel size and the particle, and are found by looking.'
+- id: TP02
+  topic: P05
+  tool: Template Picker
+  kind: pitfall
+  text: Template picking with too few or unrepresentative templates biases picks toward the template views
+    and can under-pick rare views. Including all distinct intact-complex views among the templates reduces
+    this.
+- id: TO01
+  topic: P05
+  tool: Topaz
+  kind: tool
+  text: Topaz is a neural-network particle picker trained from a modest number of example picks (positive-unlabelled
+    learning); it is available inside CryoSPARC (Topaz Train/Extract wrappers) and standalone. It often
+    finds more particles, including rare views, than template matching, at the cost of a training step.
+    Topaz-Denoise is a related micrograph denoiser.
+- id: CY01
+  topic: P05
+  tool: crYOLO
+  kind: tool
+  text: crYOLO is a deep-learning particle picker with a general pretrained model that can pick without
+    training, or be refined on a few labelled micrographs. It reads micrographs and writes coordinate
+    files that CryoSPARC or RELION can import.
+- id: K204
+  topic: P07
+  tool: 2D Classification
+  kind: diagnostic
+  text: 'EXAMPLE OF A SAMPLE-SPECIFIC UNIT - REPLACE THIS WITH YOURS. Good 2D classes of a detergent-solubilised
+    GPCR-G-protein complex show an ovoid micelle with an asymmetric protein domain (G protein + scFv16)
+    protruding from one side. Top views show the micelle as a distorted ellipse with little visible protrusion;
+    they are real and rare. Classes showing the G protein and scFv16 without a receptor or micelle are
+    dissociated complexes. Write the equivalent paragraph for your own particle: what a good class looks
+    like, what a rare-but-real view looks like, and what the common junk class is.'
+- id: K205
+  topic: P07
+  tool: 2D Classification
+  kind: principle
+  text: Views need not be equally represented, but a selection must stay diverse enough to support a reliable
+    3D reconstruction. 2D class selection is one of the places rare views are lost, which is a reason
+    to do the bulk of junk removal in 3D instead.
+- id: H06
+  topic: P08
+  tool: Heterogeneous Refinement
+  kind: principle
+  text: Repeated heterogeneous refinement reaches diminishing returns when about 95% of particles go to
+    the best class.
+- id: R04
+  topic: P09
+  tool: Non-Uniform Refinement
+  kind: diagnostic
+  text: A consensus refinement is judged from the unsharpened and sharpened maps, the real-space mask,
+    the FSC and cFSC curves, and the viewing-direction distribution, not from the resolution number alone.
+- id: R06
+  topic: P09
+  tool: Orientation Diagnostics
+  kind: tool
+  text: CryoSPARC Orientation Diagnostics reports cFAR and SCF scores and the directional resolution of
+    a refinement. It needs a mask; when the refinement ran without a solvent mask, the refinement's `volume.mask_fsc_auto`
+    output can be supplied by swapping the low-level mask input slot.
+- id: R08
+  topic: P09
+  tool: RELION
+  kind: tool
+  text: RELION 3D auto-refine with a soft solvent mask and Blush regularisation (RELION 5) is an alternative
+    consensus refinement. Map behaviour can differ between CryoSPARC and RELION on the same particles,
+    especially for small or flexible regions, so comparing them can be informative.
+- id: P02
+  topic: P10
+  tool: Rebalance Orientations
+  kind: tool
+  text: CryoSPARC Rebalance Orientations removes particles from over-represented viewing directions. Its
+    intra-bin exclusion criterion decides which particles go; `alignments3D/alpha` is CryoSPARC's internal
+    name for per-particle scale, so choosing it removes the lowest-scale particles in crowded views.
+- id: P05
+  topic: P10
+  tool: Subset Particles by Statistic
+  kind: diagnostic
+  text: A histogram of per-particle scale after refinement is informative. A second population or shoulder
+    at low scale usually consists of low-contrast or poorly matching particles that contribute nothing
+    or degrade the reconstruction. Two overlapping populations show up as a shoulder on the main peak.
+- id: P06
+  topic: P10
+  tool: Subset Particles by Statistic
+  kind: tool
+  text: CryoSPARC Subset Particles by Statistic (new in v4.7) splits particles on a per-particle statistic
+    such as per-particle scale, either by fitting Gaussians or by manual thresholds.
+- id: CT03
+  topic: P11
+  tool: Global CTF Refinement
+  kind: diagnostic
+  text: In Global CTF Refinement plots, a fit is more trustworthy the brighter and more consistent the
+    red and blue regions are in the data panel. Here tilt, trefoil and anisotropic magnification showed
+    clear patterns while spherical aberration was ambiguous by eye, so the reconstruction test decided.
+- id: RB01
+  topic: P12
+  tool: Reference Based Motion Correction
+  kind: tool
+  text: 'CryoSPARC Reference Based Motion Correction (RBMC) re-estimates per-particle motion and empirical
+    dose weights against a refined map. It requires all exposures in one job to share the same total dose,
+    so mixed-dose data are split first (for example with Exposure Group Utilities, splitting by exposure
+    group). It runs in stages: hyperparameter estimation, dose-weight estimation, then particle correction.
+    It reads the original movies, so it depends on the movie files referenced by the preprocessed micrographs
+    being accessible.'
+- id: RB02
+  topic: P12
+  tool: Reference Based Motion Correction
+  kind: pitfall
+  text: With 60-frame movies, high-frequency dose weight should be concentrated in the early frames. With
+    default hyperparameters, RBMC's empirical dose weights can spuriously put high-frequency weight back
+    into the last frames. This happens with small, noisy particles or many frames; applying such weights
+    gives poorer results and can cause over-fitting artefacts downstream.
+- id: RB05
+  topic: P12
+  tool: RELION
+  kind: tool
+  text: 'RELION Bayesian polishing is an alternative to RBMC: it estimates per-particle motion tracks
+    and B-factor-based dose weights, and can be trained on a subset to choose motion hyperparameters.
+    It works from RELION-format movies and particles.'
+- id: L02
+  topic: P13
+  tool: ChimeraX
+  kind: tool
+  text: 'A model-based mask can be made in UCSF ChimeraX: fit the model into the map; simulate a low-resolution
+    map of the chosen chains with `molmap #X/<chains> <resolution>`; resample it onto the map grid with
+    `volume resample #Y ongrid #Z`; note the threshold that covers the density of interest; save. CryoSPARC
+    can then import it (Import 3D Volumes) and turn it into a soft mask with Volume Tools (threshold,
+    dilation, soft padding).'
+- id: L07
+  topic: P13
+  tool: Local Refinement
+  kind: diagnostic
+  text: Over-fitting in local refinement shows up as radial spikes, plates or streaks of density that
+    do not belong to the structure. These are worth checking for in every local refinement map.
+- id: L08
+  topic: P13
+  tool: Local Refinement
+  kind: pitfall
+  text: Persistent radial artefacts in local refinement can come from a poorly curated particle stack,
+    from refining a very small masked region, or from detergent micelle inside the mask. Remedies include
+    a different mask, narrower searches, tighter Gaussian priors and a lower maximum alignment resolution,
+    accepting a lower reported resolution for an artefact-free map.
+- id: L10
+  topic: P13
+  tool: _general
+  kind: tool
+  text: Particle subtraction followed by refinement of the remaining signal (in CryoSPARC or RELION) is
+    an alternative or complement to masked local refinement for flexible subregions. CryoSPARC 3D Flex
+    and 3D Variability can model continuous motion between the receptor and the G protein.
+- id: K02
+  topic: P14
+  tool: 3D Classification
+  kind: pitfall
+  text: 'A focused-classification mask that is too small introduces artefacts: density inside the mask
+    that is either completely missing or stronger than the rest of the map.'
+- id: K08
+  topic: P14
+  tool: cryoDRGN
+  kind: tool
+  text: cryoDRGN trains a neural network on aligned particles (imported from CryoSPARC or RELION) to learn
+    a continuous latent space of conformations, from which volumes can be sampled; it can be run on a
+    masked or subtracted region. It suits heterogeneity that discrete classification spreads across classes,
+    and needs a GPU and a down-sampled particle stack.
+- id: K09
+  topic: P14
+  tool: RELION
+  kind: tool
+  text: RELION masked 3D classification without alignment (typically after signal subtraction of everything
+    outside the region) is the classic alternative for focused classification of a ligand site; regularisation
+    parameter T and the number of classes control how finely it separates states.
+- id: F01
+  topic: P15
+  tool: Validation (FSC)
+  kind: principle
+  text: CryoSPARC refinements auto-tighten the FSC mask and auto-sharpen with a global B-factor. Both
+    are worth inspecting, since either may need adjusting, especially for local refinements.
+- id: F02
+  topic: P15
+  tool: Validation (FSC)
+  kind: diagnostic
+  text: The auto-tightened FSC mask is the `mask_fsc_auto` in the Refined Volume outputs, not the Outputs
+    Group mask (the last-iteration mask before tightening). Viewing it at threshold 1 shows the binarisation
+    contour; its soft edge extends to about threshold 0.
+- id: F03
+  topic: P15
+  tool: Validation (FSC)
+  kind: diagnostic
+  text: A sudden dip in the corrected FSC curve relative to the tight curve suggests density outside the
+    mask. For local refinements this is common and expected, because the mask inevitably cuts through
+    surrounding density.
+- id: F05
+  topic: P15
+  tool: _general
+  kind: tool
+  text: Local resolution estimation (CryoSPARC Local Resolution Estimation, or blocres/ResMap) shows how
+    resolution varies across a map and is a more honest summary than a global number for a map whose region
+    of interest is weaker than its core. Map–model FSC and Q-scores assess agreement with a model.
+- id: SH01
+  topic: P16
+  tool: Sharpening Tools
+  kind: principle
+  text: Map quality in the region of interest matters more than the resolution number. At about 2.8 Å,
+    well-defined side chains, some backbone carbonyl density and possibly ordered waters in soluble regions
+    are expected; sharpened maps should show features consistent with the reported resolution.
+- id: SH03
+  topic: P16
+  tool: _general
+  kind: tool
+  text: Local or model-based sharpening (for example LocScale, or deep-learning post-processing such as
+    DeepEMhancer or EMReady) is an alternative to a single global B-factor when the ligand site and the
+    core differ in resolution. Deep learning post-processing can also introduce density that is not supported
+    by the data, so comparison with unsharpened and half maps is prudent.
+- id: SH04
+  topic: P16
+  tool: Phenix
+  kind: tool
+  text: Phenix real-space refinement fits an atomic model, including a modelled peptide, into a map; Phenix
+    also provides map–model validation (map–model FSC, model geometry).
+- id: SH05
+  topic: P16
+  tool: _general
+  kind: principle
+  text: The sample's biology and chemistry (for example additives such as reducing agents) help decide
+    whether an unexpected density feature is real or an artefact.

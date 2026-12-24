@@ -1,0 +1,45 @@
+# EXPT_MON experiment design: Arm2 + External Supervisory Monitor (`arm2m`)
+# Runs EXPT_1 (guidance library ON) and EXPT_2 (guidance library OFF, de-identified)
+# concurrently on Antigravity CLI (`agy` 1.5.25) + Gemini 4 Neon (High).
+
+experiment:
+  name: EXPT_MON
+  replicates: 3                      # run --reps 1 first (2 concurrent runs: e1_arm2m_rep1 + e2_arm2m_rep1)
+  launch_order_seed: 73191           # neutral seed (no accession number)
+
+schedule:
+  arms_in_parallel: true             # e1_arm2m and e2_arm2m run concurrently, one 2xH200 pod each (4 H200 total)
+  replicates_within_arm: sequential  # each replicate in a freshly created pod, own UID
+
+arms:
+  e1_arm2m: expt1_arm2_with_monitor  # EXPT_1 condition (library ON, named task specialists) + external monitor
+  e2_arm2m: expt2_arm2_with_monitor  # EXPT_2 condition (library OFF, neutral roster, de-identified) + external monitor
+
+roster:
+  arm2_slots: 15                     # EXPT_2 neutral slots: task-specialist-01..15 + new-task-specialist
+
+agent:
+  cli: agy
+  cli_version: "1.5.25"
+  model: gemini-4-neon-high
+  subagents_inherit_gemini_md: true
+  monitor_disclosure: false          # byte-identical Arm2 prompts; orchestrator learns of monitor on first steering note
+
+# Resource policy: identical across both conditions. Nothing capped; everything counted.
+limits:
+  gpu_hours: none
+  tokens: none
+  wall_clock_hours: none
+  max_continuations: 3
+  max_swept_restarts: 30
+  max_crash_restarts: 5
+  max_limit_restarts: 500
+  max_token_lapse_freezes: 500
+  account_pause_at_utilization: 0.98
+
+accounting:
+  gpu_hours: per CryoSPARC job (GPUs used x run time) and standalone GPU tools, summed per run
+  tokens: per agent (lead, every specialist, and external monitor separately) and per model call
+  wall_clock: start, end, total; reported raw and net of freezes (account_gate + token_lapse)
+  cryosparc_jobs: count and types
+  monitor_metrics: checkpoints, compactions_detected, interventions_created, interventions_acked, ack_latency_s, monitor_tokens

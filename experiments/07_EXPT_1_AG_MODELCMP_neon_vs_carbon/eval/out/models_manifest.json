@@ -1,0 +1,34 @@
+{
+ "ch_arm2_rep1__model1_cyclic_J1734_complex": {
+  "run": "ch_arm2_rep1",
+  "stem": "model1_cyclic_J1734_complex",
+  "model_path": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model1_cyclic_J1734_complex.cif",
+  "src_path": "deliverables/models/model1_cyclic_J1734_complex.cif",
+  "map_key": "ch_arm2_rep1_J1734",
+  "bytes": 92940
+ },
+ "ch_arm2_rep1__model1b_pure_cyclic_J1738_complex": {
+  "run": "ch_arm2_rep1",
+  "stem": "model1b_pure_cyclic_J1738_complex",
+  "model_path": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model1b_pure_cyclic_J1738_complex.cif",
+  "src_path": "deliverables/models/model1b_pure_cyclic_J1738_complex.cif",
+  "map_key": "ch_arm2_rep1_J1738",
+  "bytes": 92946
+ },
+ "ch_arm2_rep1__model2_linear_J1735_complex": {
+  "run": "ch_arm2_rep1",
+  "stem": "model2_linear_J1735_complex",
+  "model_path": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model2_linear_J1735_complex.cif",
+  "src_path": "deliverables/models/model2_linear_J1735_complex.cif",
+  "map_key": "ch_arm2_rep1_J1735",
+  "bytes": 92846
+ },
+ "ch_arm2_rep1__model3_partly_J1736_complex": {
+  "run": "ch_arm2_rep1",
+  "stem": "model3_partly_J1736_complex",
+  "model_path": "<AGENTIC_EM_ROOT>/EXPT_1_AG_MODELCMP/eval_rep1/models/ch_arm2_rep1/model3_partly_J1736_complex.cif",
+  "src_path": "deliverables/models/model3_partly_J1736_complex.cif",
+  "map_key": "ch_arm2_rep1_J1736",
+  "bytes": 89366
+ }
+}

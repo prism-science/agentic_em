@@ -1,0 +1,362 @@
+{
+ "project": "P4",
+ "jobs": {
+  "arm1_p10_split": {
+   "uid": "J1120",
+   "type": "particle_sets",
+   "title": "eval_ag arm1 random subset 136,627 of J899 (1,366,267)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 136627,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "arm1_p10_nu": {
+   "uid": "J1121",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm1 NU fixed protocol (136,627 particles; arm1_p10)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1120.split_0",
+   "volume_from": "J899.volume",
+   "n": 136627,
+   "arm": "arm1",
+   "queued": "astera-gpu-burst"
+  },
+  "arm1_p25_split": {
+   "uid": "J1122",
+   "type": "particle_sets",
+   "title": "eval_ag arm1 random subset 341,567 of J899 (1,366,267)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 341567,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "arm1_p25_nu": {
+   "uid": "J1123",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm1 NU fixed protocol (341,567 particles; arm1_p25)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1122.split_0",
+   "volume_from": "J899.volume",
+   "n": 341567,
+   "arm": "arm1",
+   "queued": "astera-gpu-burst2"
+  },
+  "arm1_p50_split": {
+   "uid": "J1124",
+   "type": "particle_sets",
+   "title": "eval_ag arm1 random subset 683,134 of J899 (1,366,267)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 683134,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "arm1_p50_nu": {
+   "uid": "J1125",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm1 NU fixed protocol (683,134 particles; arm1_p50)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1124.split_0",
+   "volume_from": "J899.volume",
+   "n": 683134,
+   "arm": "arm1",
+   "queued": "astera-gpu"
+  },
+  "arm1_p100_nu": {
+   "uid": "J1126",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm1 NU fixed protocol (whole stack; arm1_p100)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J899.particles",
+   "volume_from": "J899.volume",
+   "n": 1366267,
+   "arm": "arm1",
+   "queued": "astera-gpu"
+  },
+  "arm2_p10_split": {
+   "uid": "J1127",
+   "type": "particle_sets",
+   "title": "eval_ag arm2 random subset 178,691 of J1034 (1,786,909)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 178691,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "arm2_p10_nu": {
+   "uid": "J1128",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm2 NU fixed protocol (178,691 particles; arm2_p10)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1127.split_0",
+   "volume_from": "J1034.volume",
+   "n": 178691,
+   "arm": "arm2",
+   "queued": "astera-gpu"
+  },
+  "arm2_p25_split": {
+   "uid": "J1129",
+   "type": "particle_sets",
+   "title": "eval_ag arm2 random subset 446,727 of J1034 (1,786,909)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 446727,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "arm2_p25_nu": {
+   "uid": "J1130",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm2 NU fixed protocol (446,727 particles; arm2_p25)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1129.split_0",
+   "volume_from": "J1034.volume",
+   "n": 446727,
+   "arm": "arm2",
+   "queued": "astera-gpu-burst"
+  },
+  "arm2_p50_split": {
+   "uid": "J1131",
+   "type": "particle_sets",
+   "title": "eval_ag arm2 random subset 893,454 of J1034 (1,786,909)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 893454,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "arm2_p50_nu": {
+   "uid": "J1132",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm2 NU fixed protocol (893,454 particles; arm2_p50)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1131.split_0",
+   "volume_from": "J1034.volume",
+   "n": 893454,
+   "arm": "arm2",
+   "queued": "astera-gpu-burst2"
+  },
+  "arm2_p100_nu": {
+   "uid": "J1133",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm2 NU fixed protocol (whole stack; arm2_p100)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1034.particles",
+   "volume_from": "J1034.volume",
+   "n": 1786909,
+   "arm": "arm2",
+   "queued": "astera-gpu-burst2"
+  },
+  "arm2_eqN_split": {
+   "uid": "J1134",
+   "type": "particle_sets",
+   "title": "eval_ag arm2 random subset 1,366,267 of J1034 (1,786,909)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 1366267,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "arm2_eqN_nu": {
+   "uid": "J1135",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm2 NU fixed protocol (1,366,267 particles; arm2_eqN)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1134.split_0",
+   "volume_from": "J1034.volume",
+   "n": 1366267,
+   "arm": "arm2",
+   "queued": "astera-gpu-burst"
+  },
+  "arm3_p10_split": {
+   "uid": "J1136",
+   "type": "particle_sets",
+   "title": "eval_ag arm3 random subset 192,787 of J1039 (1,927,874)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 192787,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu"
+  },
+  "arm3_p10_nu": {
+   "uid": "J1137",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm3 NU fixed protocol (192,787 particles; arm3_p10)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1136.split_0",
+   "volume_from": "J1039.volume",
+   "n": 192787,
+   "arm": "arm3",
+   "queued": "astera-gpu-burst2"
+  },
+  "arm3_p25_split": {
+   "uid": "J1138",
+   "type": "particle_sets",
+   "title": "eval_ag arm3 random subset 481,968 of J1039 (1,927,874)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 481968,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst"
+  },
+  "arm3_p25_nu": {
+   "uid": "J1139",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm3 NU fixed protocol (481,968 particles; arm3_p25)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1138.split_0",
+   "volume_from": "J1039.volume",
+   "n": 481968,
+   "arm": "arm3",
+   "queued": "astera-gpu"
+  },
+  "arm3_p50_split": {
+   "uid": "J1140",
+   "type": "particle_sets",
+   "title": "eval_ag arm3 random subset 963,937 of J1039 (1,927,874)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 963937,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "arm3_p50_nu": {
+   "uid": "J1141",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm3 NU fixed protocol (963,937 particles; arm3_p50)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1140.split_0",
+   "volume_from": "J1039.volume",
+   "n": 963937,
+   "arm": "arm3",
+   "queued": "astera-gpu-burst"
+  },
+  "arm3_p100_nu": {
+   "uid": "J1142",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm3 NU fixed protocol (whole stack; arm3_p100)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1039.particles",
+   "volume_from": "J1039.volume",
+   "n": 1927874,
+   "arm": "arm3",
+   "queued": "astera-gpu-burst"
+  },
+  "arm3_eqN_split": {
+   "uid": "J1143",
+   "type": "particle_sets",
+   "title": "eval_ag arm3 random subset 1,366,267 of J1039 (1,927,874)",
+   "params": {
+    "set_split_num": 1,
+    "set_split_size": 1366267,
+    "set_split_random": true
+   },
+   "connected": true,
+   "queued": "astera-gpu-burst2"
+  },
+  "arm3_eqN_nu": {
+   "uid": "J1144",
+   "type": "nonuniform_refine_new",
+   "title": "eval_ag arm3 NU fixed protocol (1,366,267 particles; arm3_eqN)",
+   "params": {
+    "refine_dynamic_mask_start_res": 1.0,
+    "random_seed": 10853,
+    "compute_use_ssd": false
+   },
+   "connected": true,
+   "particles_from": "J1143.split_0",
+   "volume_from": "J1039.volume",
+   "n": 1366267,
+   "arm": "arm3",
+   "queued": "astera-gpu"
+  }
+ },
+ "workspace": "W21"
+}

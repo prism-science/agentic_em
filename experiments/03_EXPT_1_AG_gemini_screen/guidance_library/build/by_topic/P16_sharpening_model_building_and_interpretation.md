@@ -1,0 +1,11 @@
+# Sharpening, model building and interpretation
+
+- Map quality in the region of interest matters more than the resolution number. At about 2.8 Å, well-defined side chains, some backbone carbonyl density and possibly ordered waters in soluble regions are expected; sharpened maps should show features consistent with the reported resolution.
+- In the case study, automatic sharpening (B ≈ −101 Å²) gave good side chains and carbonyls but fragmented the ligand density. Manual sharpening with a less negative B-factor (−50 to −60 Å², CryoSPARC Sharpening Tools) balanced receptor and ligand density.
+- Local or model-based sharpening (for example LocScale, or deep-learning post-processing such as DeepEMhancer or EMReady) is an alternative to a single global B-factor when the ligand site and the core differ in resolution. Deep learning post-processing can also introduce density that is not supported by the data, so comparison with unsharpened and half maps is prudent.
+- Phenix real-space refinement fits an atomic model, including a modelled peptide, into a map; Phenix also provides map–model validation (map–model FSC, model geometry). In the case study, ligand models were built and refined in Phenix.
+- The sample's biology and chemistry (for example additives such as reducing agents) help decide whether an unexpected density feature is real or an artefact.
+- In the case study, peptide models could be built for three of four regrouped maps; the poorly ordered group could not be modelled and probably still mixed binding poses. Q-scores for receptor and ligand were consistent with the reported resolutions.
+- The case study interpreted coexisting circular-ordered and linear-ordered ligand classes as partial reduction of cortistatin-14's disulfide (TCEP was present). The peptide's N-terminus occupied the same place in all modelled poses; its C-terminal part was solvent-exposed and adopted different arrangements.
+- In the case study's improved maps, the peptide's sequence register differed from the deposited model 7S8L; bulky side chains, especially the tryptophan, made the register assignable.
+- In the case study, the same focused classification run on the over-fitted local refinement from the less-curated control route did not recover a circular-ordered ligand class, even though the ligand looked circular in the parent map.

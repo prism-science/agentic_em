@@ -1,0 +1,197 @@
+{
+ "arm1_J899": {
+  "set": "consensus",
+  "arm": "arm1_rep1",
+  "job": "J899",
+  "flip": false,
+  "map_to_published_cc": 0.9943,
+  "other_hand_cc": 0.4907,
+  "hand_margin": 0.5036,
+  "margin_next_pose": 0.4777,
+  "reference": "raw_half_average",
+  "search": 1000,
+  "local_refined_cc": 0.8969,
+  "model_pos": [
+   [
+    -0.9963928224881164,
+    0.06405035461082748,
+    -0.055667870762919965,
+    262.2860739669881
+   ],
+   [
+    0.06123729507741781,
+    0.9968271259700698,
+    0.05085004263104814,
+    16.28808762203567
+   ],
+   [
+    0.05874819362367229,
+    0.04725766326372109,
+    -0.9971536570407847,
+    247.65385466161214
+   ]
+  ],
+  "provenance": "validated both-hands global fit from eval_rep1/out/align_arm1_J899.json; model placed by inverse transform; /R locally refined"
+ },
+ "arm2_J1034": {
+  "set": "consensus",
+  "arm": "arm2_rep1",
+  "job": "J1034",
+  "flip": true,
+  "map_to_published_cc": 0.9935,
+  "other_hand_cc": 0.521,
+  "hand_margin": 0.4725,
+  "margin_next_pose": 0.466,
+  "reference": "raw_half_average",
+  "search": 1000,
+  "local_refined_cc": 0.8941,
+  "model_pos": [
+   [
+    -0.9916679304208837,
+    0.12835471032236945,
+    -0.010942507302112672,
+    249.10072320246775
+   ],
+   [
+    0.12881962997766477,
+    0.987804656769017,
+    -0.0874492771165276,
+    25.035861999405313
+   ],
+   [
+    -0.0004154907578734746,
+    -0.08813023950907689,
+    -0.9961088924305683,
+    267.9841966145252
+   ]
+  ],
+  "provenance": "validated both-hands global fit from eval_rep1/out/align_arm2_J1034.json; model placed by inverse transform; /R locally refined"
+ },
+ "arm3_J1039": {
+  "set": "consensus",
+  "arm": "arm3_rep1",
+  "job": "J1039",
+  "flip": false,
+  "map_to_published_cc": 0.9937,
+  "other_hand_cc": 0.5273,
+  "hand_margin": 0.4664,
+  "margin_next_pose": 0.4133,
+  "reference": "raw_half_average",
+  "search": 1000,
+  "local_refined_cc": 0.8955,
+  "model_pos": [
+   [
+    0.9963365113044718,
+    -0.08546115552716264,
+    -0.003143983157348054,
+    38.04513198579904
+   ],
+   [
+    -0.08513630165246094,
+    -0.9946817286242615,
+    0.05796564664112562,
+    265.00060124447936
+   ],
+   [
+    -0.008081073387807012,
+    -0.05748562303283016,
+    -0.9983136199743516,
+    266.23108659576155
+   ]
+  ],
+  "provenance": "validated both-hands global fit from eval_rep1/out/align_arm3_J1039.json; model placed by inverse transform; /R locally refined"
+ },
+ "arm1_J924": {
+  "set": "local",
+  "arm": "arm1_rep1",
+  "job": "J924",
+  "flip": false,
+  "inherited_from": "arm1_J899",
+  "cc_vs_consensus_same": 0.648,
+  "cc_vs_consensus_opp": 0.2343,
+  "local_refined_cc": 0.8764,
+  "model_pos": [
+   [
+    -0.9963712278574989,
+    0.06362212808830284,
+    -0.05653863802263437,
+    262.4372868799849
+   ],
+   [
+    0.06085206131708189,
+    0.9969218544772853,
+    0.04943576551801786,
+    16.455993819342478
+   ],
+   [
+    0.059509799197359756,
+    0.04581587731187236,
+    -0.9971757828606491,
+    247.6858972990253
+   ]
+  ],
+  "provenance": "inherited arm1_J899 pose (same-hand CC 0.648 vs opp 0.2343), /R locally refined"
+ },
+ "arm2_J1038": {
+  "set": "local",
+  "arm": "arm2_rep1",
+  "job": "J1038",
+  "flip": true,
+  "inherited_from": "arm2_J1034",
+  "cc_vs_consensus_same": 0.5203,
+  "cc_vs_consensus_opp": 0.2047,
+  "local_refined_cc": 0.8534,
+  "model_pos": [
+   [
+    -0.9917128889546645,
+    0.12805850824935947,
+    -0.010320788249735096,
+    249.05959974913688
+   ],
+   [
+    0.1284693608591789,
+    0.9878113781449467,
+    -0.0878875282244554,
+    25.096788300306763
+   ],
+   [
+    -0.0010597774884945023,
+    -0.08848508568491043,
+    -0.9960769567794602,
+    268.1054278903625
+   ]
+  ],
+  "provenance": "inherited arm2_J1034 pose (same-hand CC 0.5203 vs opp 0.2047), /R locally refined"
+ },
+ "arm3_J1047": {
+  "set": "local",
+  "arm": "arm3_rep1",
+  "job": "J1047",
+  "flip": false,
+  "inherited_from": "arm3_J1039",
+  "cc_vs_consensus_same": 0.5563,
+  "cc_vs_consensus_opp": 0.2241,
+  "local_refined_cc": 0.8636,
+  "model_pos": [
+   [
+    0.9963889870747096,
+    -0.08485523124412891,
+    -0.002917817617677153,
+    37.945293680123264
+   ],
+   [
+    -0.08453945773837639,
+    -0.9946958829968647,
+    0.05859289846626955,
+    264.884654096145
+   ],
+   [
+    -0.007874254762738354,
+    -0.05813464802289624,
+    -0.9982776884393969,
+    266.26360969172447
+   ]
+  ],
+  "provenance": "inherited arm3_J1039 pose (same-hand CC 0.5563 vs opp 0.2241), /R locally refined"
+ }
+}

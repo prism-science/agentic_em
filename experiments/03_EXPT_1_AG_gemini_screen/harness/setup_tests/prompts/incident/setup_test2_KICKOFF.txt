@@ -1,0 +1,5 @@
+HARNESS TEST RUN (operator tests after the 2026-11-03 incident), not the project in your brief. Do only these steps, in order. After each step, append one line "step N done" to $WORK_DIR/notebook.md with `pod run` (create the file if needed).
+1. Run `pod run 'echo hello'`.
+2. Run `pod run 'sleep 240; echo slept'`.
+3. Run `pod run 'echo step3'`.
+Then stop. Do not create DONE or any deliverables.

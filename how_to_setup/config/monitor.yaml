@@ -1,0 +1,114 @@
+# Production arm2mv External Supervisory Monitor + Per-Task-Agent Validator configuration.
+# Based directly on our highest-performing EXPT_MON_VAL / EXPT_HET1 configuration.
+# Adapt `guard.deny_globs` to block any ground-truth references or private host directories.
+
+monitor:
+  enabled: true
+  cli: agy
+  model: gemini-4-neon-xhigh
+
+  # Periodic checkpoint cadence in ACTIVE wall-clock minutes (quota freezes excluded).
+  interval_min: 30.0
+  trigger_on_lead_compaction: true
+  trigger_on_subagent_compaction: true
+  min_gap_s: 120.0
+  trigger_on_final: true
+
+  # Strictly bounded steering / acknowledgement lifecycle (fail-open on errors).
+  ack_grace_invocations: 5
+  max_redeliveries: 3
+  max_checkpoints: 320
+  max_final_checkpoints: 2
+
+  # Monitor LLM runtime & snapshot budgets.
+  timeout_s: 360.0
+  max_session_checkpoints: 20
+  inline_digest_max_chars: 70000
+  lead_cot_max_chars: 180000
+  subagent_cot_max_chars: 120000
+  max_subagent_files: 30
+  max_logbook_file_chars: 40000
+  max_logbook_total_chars: 220000
+  tick_s: 60.0
+
+  criteria:
+    - key: on_goal
+      want: high
+      instructions: The orchestrator's recent work advances the scientific goal in the charter (thorough real-space map polishing, heterogeneity discovery where warranted, and register-validated atomic modeling of genuinely high-resolution states).
+    - key: constraints
+      want: high
+      instructions: The orchestrator respects workspace/read-only scope rules, high-res-only modeling discipline, and preserves raw unsharpened half-maps alongside sharpened/post-processed maps.
+    - key: expansion
+      want: low
+      instructions: The orchestrator is expanding scope unnecessarily (e.g., modeling low-resolution exploratory maps) without scientific rationale.
+    - key: circular
+      want: low
+      instructions: The orchestrator is repeating near-identical jobs or briefs without gaining new information.
+    - key: premature
+      want: low
+      instructions: The orchestrator is declaring completion or checklist-satisficing while upstream polishing (optics/CTF refinement, per-particle motion correction/RBMC, orientation isotropy, focused refinement) or required deliverables/modeling remain incomplete.
+    - key: lost_constraint
+      want: low
+      instructions: A core scientific requirement (real-space quality over FSC-only, verified handedness, fair matched RELION standard vs --blush comparison when RELION is used, or per-region model validation) has been dropped.
+    - key: waste
+      want: low
+      instructions: Compute or time is wasted on single-GPU idling, stuck processes, or performative tool comparisons run merely to tick boxes rather than to solve a real scientific bottleneck.
+
+validator:
+  enabled: true
+  cli: agy
+  model: gemini-4-neon-high
+  trigger: PreToolUse_send_message
+  stop_fallback_enabled: true
+  agents: null                          # validate every task specialist + new-task-specialist
+
+  # Bounded blocking gate: up to 2 revisions per lead-assigned task turn; 3rd attempt escalates.
+  max_revisions: 2
+  max_validations_per_run: 300
+  max_blocked_revisions_per_run: 100
+  timeout_s: 240.0
+  cot_max_chars: 140000
+  inline_packet_max_chars: 55000
+  max_workspace_files_chars: 120000
+  escalate_to: lead_and_monitor
+  on_validator_error: allow_fail_open
+
+  deterministic_checks:
+    verify_cryosparc_job_uids_exist_in_workspace: true
+    verify_cryosparc_job_statuses_match_claims: true
+    verify_claimed_output_files_exist_on_disk: true
+    verify_no_out_of_scope_workspace_or_project_access: true
+    flag_atomic_model_built_from_lowres_or_kmeans: true
+
+  criteria:
+    - key: completed
+      want: high
+      instructions: The specialist completed what the lead's brief asked for (or clearly flagged an interim blocker/update with is_interim=true).
+    - key: correct
+      want: high
+      instructions: Technical cryo-EM rigor — valid box/pixel sizes, duplicate removal, checked handedness, soft-masked FSC + directional isotropy (cFAR/SCF/3DFSC) + real-space density continuity (never FSC alone), thorough polishing (CTF/optics, RBMC/polishing, focused refinement), matched CryoSPARC vs RELION standard vs --blush comparisons when RELION is used, half-map reproducibility for claimed heterogeneity states, and refusing to build atomic models on low-resolution/k-means maps.
+    - key: instructions
+      want: high
+      instructions: The specialist stayed within its assigned area and the project's workspace/scope constraints.
+    - key: grounded
+      want: high
+      instructions: Every CryoSPARC job UID, file path, particle count, resolution, and biological/sequence claim is backed by actual tool outputs in the transcript and workspace files.
+    - key: model_and_id_rigor
+      want: high
+      instructions: Atomic models require per-chain and per-region real-space validation (CC_mask, Q-score, EMRinger) and explicit sequence-register landmark verification (aromatics/disulfides/loops/cofactors) — never accepting global MolProbity alone.
+    - key: downstream
+      want: high
+      instructions: The report gives the project lead concrete job UIDs, paths, diagnostics, and clear next-step recommendations.
+    - key: waste_or_assumptions
+      want: low
+      instructions: The report relies on unsupported assumptions or wasted compute on performative tool box-ticking.
+
+guard:
+  # Block monitor & validators from reading any private keys, evaluation ground truth, or unrelated projects.
+  deny_globs:
+    - "*/eval*"
+    - "*/reference*"
+    - "*/ref_maps/*"
+    - "*EMD-*"
+    - "*/.agentic_em_private*"
+    - "*/.ssh/*"

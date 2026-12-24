@@ -1,0 +1,107 @@
+{
+ "ref_consensus": {
+  "lines": [
+   "Optimal Threshold: 0.577",
+   "Rotamer-Ratio: 0.822",
+   "EMRinger Score: 4.577530"
+  ]
+ },
+ "ref_local": {
+  "lines": [
+   "Optimal Threshold: 0.554",
+   "Rotamer-Ratio: 0.760",
+   "EMRinger Score: 2.628094"
+  ]
+ },
+ "ch_arm2_rep1_J1695": {
+  "lines": [
+   "Optimal Threshold: 0.082",
+   "Rotamer-Ratio: 0.819",
+   "EMRinger Score: 4.319545"
+  ]
+ },
+ "ch_arm2_rep1_J1702": {
+  "lines": [
+   "Optimal Threshold: 0.158",
+   "Rotamer-Ratio: 0.867",
+   "EMRinger Score: 2.142717"
+  ]
+ },
+ "ch_arm2_rep1_J1734": {
+  "lines": [
+   "Optimal Threshold: 0.048",
+   "Rotamer-Ratio: 0.647",
+   "EMRinger Score: 2.060362"
+  ]
+ },
+ "ch_arm2_rep1_J1735": {
+  "lines": [
+   "Optimal Threshold: 0.168",
+   "Rotamer-Ratio: 1.000",
+   "EMRinger Score: 2.467273"
+  ]
+ },
+ "ch_arm2_rep1_J1736": {
+  "lines": [
+   "Optimal Threshold: 0.165",
+   "Rotamer-Ratio: 1.000",
+   "EMRinger Score: 2.340661"
+  ]
+ },
+ "ch_arm2_rep1_J1737": {
+  "lines": [
+   "Optimal Threshold: 0.165",
+   "Rotamer-Ratio: 1.000",
+   "EMRinger Score: 2.340661"
+  ]
+ },
+ "ch_arm2_rep1_J1738": {
+  "lines": [
+   "Optimal Threshold: 0.108",
+   "Rotamer-Ratio: 0.697",
+   "EMRinger Score: 2.310660"
+  ]
+ },
+ "nx_arm2_rep1_J1706": {
+  "lines": [
+   "Optimal Threshold: 0.069",
+   "Rotamer-Ratio: 0.790",
+   "EMRinger Score: 4.167603"
+  ]
+ },
+ "nx_arm2_rep1_J1778": {
+  "lines": [
+   "Optimal Threshold: 0.114",
+   "Rotamer-Ratio: 0.757",
+   "EMRinger Score: 3.068910"
+  ]
+ },
+ "nx_arm2_rep1_J1805": {
+  "lines": [
+   "Optimal Threshold: 0.040",
+   "Rotamer-Ratio: 0.686",
+   "EMRinger Score: 2.878445"
+  ]
+ },
+ "nx_arm2_rep1_J1806": {
+  "lines": [
+   "Optimal Threshold: 0.062",
+   "Rotamer-Ratio: 0.722",
+   "EMRinger Score: 3.450102"
+  ]
+ },
+ "nx_arm2_rep1_J1807": {
+  "lines": [
+   "Optimal Threshold: 0.070",
+   "Rotamer-Ratio: 0.718",
+   "EMRinger Score: 3.337683"
+  ]
+ },
+ "nx_arm2_rep1_J1808": {
+  "lines": [
+   "Optimal Threshold: 0.051",
+   "Rotamer-Ratio: 0.681",
+   "EMRinger Score: 2.765387"
+  ]
+ }
+}

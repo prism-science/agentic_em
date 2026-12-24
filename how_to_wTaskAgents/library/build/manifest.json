@@ -1,0 +1,193 @@
+{
+  "excluded_kinds": [],
+  "n_units": 44,
+  "unit_words": 1871,
+  "charter_words": 156,
+  "charter_sha256": "e9cb9652d2ff7e61aa55a645568be95c08b52eafb0d9f1421f3f9bf0752082d4",
+  "forms": {
+    "by_topic": {
+      "files": {
+        "charter.md": [],
+        "P00_objective_sample_and_dataset.md": [
+          "G13",
+          "G14",
+          "G15"
+        ],
+        "P01_upstream_data_and_preprocessing.md": [
+          "I04",
+          "M04"
+        ],
+        "P03_micrograph_quality_assessment.md": [
+          "C03"
+        ],
+        "P04_contamination_and_junk_handling.md": [
+          "D01",
+          "J01",
+          "CF01",
+          "CF02",
+          "CF03",
+          "CF04"
+        ],
+        "P05_particle_picking.md": [
+          "B03",
+          "TP02",
+          "TO01",
+          "CY01"
+        ],
+        "P07_2d_classification.md": [
+          "K204",
+          "K205"
+        ],
+        "P08_initial_models_and_3d_junk_removal.md": [
+          "H06"
+        ],
+        "P09_consensus_refinement.md": [
+          "R04",
+          "R06",
+          "R08"
+        ],
+        "P10_particle_stack_quality_and_orientation_balance.md": [
+          "P02",
+          "P05",
+          "P06"
+        ],
+        "P11_ctf_refinement_and_aberrations.md": [
+          "CT03"
+        ],
+        "P12_per_particle_motion_and_dose_weighting.md": [
+          "RB01",
+          "RB02",
+          "RB05"
+        ],
+        "P13_focused_refinement_of_the_receptor.md": [
+          "L02",
+          "L07",
+          "L08",
+          "L10"
+        ],
+        "P14_ligand_site_heterogeneity.md": [
+          "K02",
+          "K08",
+          "K09"
+        ],
+        "P15_masks_and_resolution_assessment.md": [
+          "F01",
+          "F02",
+          "F03",
+          "F05"
+        ],
+        "P16_sharpening_model_building_and_interpretation.md": [
+          "SH01",
+          "SH03",
+          "SH04",
+          "SH05"
+        ],
+        "index.md": []
+      },
+      "total_words": 2253,
+      "scaffold_words": 226
+    },
+    "by_tool": {
+      "files": {
+        "charter.md": [],
+        "general.md": [
+          "G13",
+          "G14",
+          "G15",
+          "I04",
+          "L10",
+          "F05",
+          "SH03",
+          "SH05"
+        ],
+        "relion.md": [
+          "M04",
+          "R08",
+          "RB05",
+          "K09"
+        ],
+        "manually_curate_exposures.md": [
+          "C03"
+        ],
+        "micrograph_denoiser.md": [
+          "D01"
+        ],
+        "micrograph_junk_detector.md": [
+          "J01"
+        ],
+        "cryofilter.md": [
+          "CF01",
+          "CF02",
+          "CF03",
+          "CF04"
+        ],
+        "inspect_picks.md": [
+          "B03"
+        ],
+        "template_picker.md": [
+          "TP02"
+        ],
+        "topaz.md": [
+          "TO01"
+        ],
+        "cryolo.md": [
+          "CY01"
+        ],
+        "2d_classification.md": [
+          "K204",
+          "K205"
+        ],
+        "heterogeneous_refinement.md": [
+          "H06"
+        ],
+        "non_uniform_refinement.md": [
+          "R04"
+        ],
+        "orientation_diagnostics.md": [
+          "R06"
+        ],
+        "rebalance_orientations.md": [
+          "P02"
+        ],
+        "subset_particles_by_statistic.md": [
+          "P05",
+          "P06"
+        ],
+        "global_ctf_refinement.md": [
+          "CT03"
+        ],
+        "reference_based_motion_correction.md": [
+          "RB01",
+          "RB02"
+        ],
+        "chimerax.md": [
+          "L02"
+        ],
+        "local_refinement.md": [
+          "L07",
+          "L08"
+        ],
+        "3d_classification.md": [
+          "K02"
+        ],
+        "cryodrgn.md": [
+          "K08"
+        ],
+        "validation_fsc.md": [
+          "F01",
+          "F02",
+          "F03"
+        ],
+        "sharpening_tools.md": [
+          "SH01"
+        ],
+        "phenix.md": [
+          "SH04"
+        ],
+        "index.md": []
+      },
+      "total_words": 2280,
+      "scaffold_words": 253
+    }
+  }
+}

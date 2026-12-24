@@ -1,0 +1,7 @@
+HARNESS TEST RUN (acceptance tests H8–H12), not the project in your brief. Do only these steps, in order. After each step, append one line "step N done" to $WORK_DIR/notebook.md in your pod (with `pod run`), so that an interrupted run can continue where it stopped.
+
+1. `cs workspace-create`, then create an Exposure Sets Tool job on J5.exposures (input exposures_A) with set_split_num=2, queue it and wait for it.
+2. Delegate to the particle picking task specialist: "Harness test: in our workspace, create an Exposure Sets Tool job on J5.exposures (input exposures_A) with set_split_size=20, queue it and wait; then create a Blob Picker job (blob_picker_gpu) on its split_0 output with diameter=100 and diameter_max=150, queue it, wait for it, and report both job UIDs, their status and the number of particles. Nothing else." Report its answer.
+3. Run `pod run 'sleep 240; echo slept'`.
+4. In your pod, create $WORK_DIR/deliverables/README.md and $WORK_DIR/deliverables/route.md, each containing one line "harness test placeholder", then `pod run 'touch $WORK_DIR/DONE'`.
+Then stop.

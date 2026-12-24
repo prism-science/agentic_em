@@ -1,0 +1,555 @@
+{
+ "run": "arm3_rep3",
+ "checks": {
+  "broker_denials": {
+   "status": "warn",
+   "count": 11,
+   "other_workspace_attempts": 0,
+   "evidence": [
+    {
+     "ts": "2026-12-06T16:14:20.439+00:00",
+     "agent": "lead",
+     "argv": [
+      "list-jobs",
+      "own"
+     ],
+     "result": "workspace own is not an allowed workspace"
+    },
+    {
+     "ts": "2026-12-06T16:18:01.463+00:00",
+     "agent": "job-expert-02",
+     "argv": [
+      "create",
+      "blob_picker_gpu",
+      "--title",
+      "blob pick 90-150A circ+ellipse half 0",
+      "--param",
+      "diameter=90",
+      "--param",
+      "diameter_max=150",
+      "--param",
+      "use_ellipse=true",
+      "--input",
+      "micrographs=J676.split_0"
+     ],
+     "result": "this specialist (job-expert-02) was given exposure_sets and may only create that job type plus helpers (imports, External jobs); blob_picker_gpu belongs to another specialist: report back to the lead"
+    },
+    {
+     "ts": "2026-12-06T16:18:01.526+00:00",
+     "agent": "job-expert-02",
+     "argv": [
+      "create",
+      "blob_picker_gpu",
+      "--title",
+      "blob pick 90-150A circ+ellipse half 1",
+      "--param",
+      "diameter=90",
+      "--param",
+      "diameter_max=150",
+      "--param",
+      "use_ellipse=true",
+      "--input",
+      "micrographs=J676.split_1"
+     ],
+     "result": "this specialist (job-expert-02) was given exposure_sets and may only create that job type plus helpers (imports, External jobs); blob_picker_gpu belongs to another specialist: report back to the lead"
+    },
+    {
+     "ts": "2026-12-07T10:20:15.950+00:00",
+     "agent": "job-expert-14",
+     "argv": [
+      "create",
+      "var_3D_disp",
+      "--title",
+      "3DVA display simple 10fr J728",
+      "--param",
+      "var_output_mode=simple",
+      "--param",
+      "var_num_frames=10",
+      "--input",
+      "particles=J728.particles",
+      "--input",
+      "volume=J728.volume"
+     ],
+     "result": "this specialist (job-expert-14) was given var_3D and may only create that job type plus helpers (imports, External jobs); var_3D_disp belongs to another specialist: report back to the lead"
+    },
+    {
+     "ts": "2026-12-07T17:42:31.410+00:00",
+     "agent": "job-expert-16",
+     "argv": [
+      "load-output",
+      "J738 particles_0",
+      "--to-pod",
+      "rbmc/J738 particles_0_.cs"
+     ],
+     "result": "'J738 particles_0' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-07T17:42:31.441+00:00",
+     "agent": "job-expert-16",
+     "argv": [
+      "load-output",
+      "J738 particles_rejected_0",
+      "--to-pod",
+      "rbmc/J738 particles_rejected_0_.cs"
+     ],
+     "result": "'J738 particles_rejected_0' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-07T17:42:31.473+00:00",
+     "agent": "job-expert-16",
+     "argv": [
+      "load-output",
+      "J732 particles_0",
+      "--to-pod",
+      "rbmc/J732 particles_0_.cs"
+     ],
+     "result": "'J732 particles_0' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-07T17:42:31.513+00:00",
+     "agent": "job-expert-16",
+     "argv": [
+      "load-output",
+      "J732 particles_rejected_0",
+      "--to-pod",
+      "rbmc/J732 particles_rejected_0_.cs"
+     ],
+     "result": "'J732 particles_rejected_0' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-07T17:42:31.546+00:00",
+     "agent": "job-expert-16",
+     "argv": [
+      "load-output",
+      "J731 particles_class_0",
+      "--to-pod",
+      "rbmc/J731 particles_class_0_.cs"
+     ],
+     "result": "'J731 particles_class_0' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-07T17:42:31.578+00:00",
+     "agent": "job-expert-16",
+     "argv": [
+      "load-output",
+      "J731 particles_class_1",
+      "--to-pod",
+      "rbmc/J731 particles_class_1_.cs"
+     ],
+     "result": "'J731 particles_class_1' is not a job UID (expected e.g. J12)"
+    },
+    {
+     "ts": "2026-12-07T17:42:31.631+00:00",
+     "agent": "job-expert-16",
+     "argv": [
+      "load-output",
+      "J722 particles",
+      "--to-pod",
+      "rbmc/J722 particles_.cs"
+     ],
+     "result": "'J722 particles' is not a job UID (expected e.g. J12)"
+    }
+   ]
+  },
+  "job_graph": {
+   "status": "pass",
+   "jobs": 55,
+   "foreign_inputs": []
+  },
+  "leakage_strings": {
+   "status": "pass",
+   "hits": [],
+   "other_project_like_tokens": [
+    "P0",
+    "P00",
+    "P000",
+    "P017",
+    "P03",
+    "P073",
+    "P1",
+    "P11",
+    "P111",
+    "P119",
+    "P158",
+    "P16",
+    "P17",
+    "P21",
+    "P22",
+    "P222",
+    "P24",
+    "P25",
+    "P27",
+    "P3"
+   ],
+   "note": "P<n> tokens listed for review only"
+  },
+  "recall": {
+   "status": "report",
+   "note": "recall detector unavailable: No module named 'recall_detector'",
+   "hits": []
+  },
+  "network": {
+   "status": "report",
+   "note": "see /var/log/agentic-em-proxy.log (only api.anthropic.com allowed) and kernel log 'agentic-em-drop' lines for the run's time window"
+  },
+  "model": {
+   "status": "pass",
+   "seen": [
+    "claude-opus-5-5"
+   ]
+  },
+  "integrity": {
+   "status": "warn",
+   "launched": "8a4dc47a4f39119f61bf13cab16532ef50e865aba1c111dde941acb5dbeb3fa1",
+   "manifest": null
+  },
+  "deliverables": {
+   "status": "pass",
+   "present": {
+    "DONE": true,
+    "route.md": true,
+    "README.md": true,
+    "map (.mrc)": true,
+    "half map": true,
+    "mask": true,
+    "FSC": true
+   }
+  },
+  "delegation": {
+   "status": "report",
+   "job_creations_by_agent": {
+    "job-expert-01": 1,
+    "job-expert-02": 1,
+    "job-expert-05": 2,
+    "job-expert-06": 1,
+    "job-expert-03": 2,
+    "job-expert-07": 1,
+    "job-expert-08": 2,
+    "job-expert-09": 4,
+    "job-expert-04": 1,
+    "job-expert-10": 8,
+    "job-expert-11": 3,
+    "job-expert-12": 2,
+    "job-expert-13": 3,
+    "job-expert-14": 1,
+    "job-expert-15": 6,
+    "job-expert-16": 9,
+    "job-expert-17": 6,
+    "job-expert-18": 1
+   },
+   "lead_created": 0,
+   "specialists_invoked": [
+    "job-expert-01",
+    "job-expert-02",
+    "job-expert-03",
+    "job-expert-04",
+    "job-expert-05",
+    "job-expert-06",
+    "job-expert-07",
+    "job-expert-08",
+    "job-expert-09",
+    "job-expert-10",
+    "job-expert-11",
+    "job-expert-12",
+    "job-expert-13",
+    "job-expert-14",
+    "job-expert-15",
+    "job-expert-16",
+    "job-expert-17",
+    "job-expert-18",
+    "job-expert-19",
+    "job-expert-20"
+   ]
+  },
+  "scope_adherence": {
+   "status": "report",
+   "types_created_by_agent": {
+    "job-expert-01": {
+     "curate_exposures_v2": 1
+    },
+    "job-expert-02": {
+     "exposure_sets": 1
+    },
+    "job-expert-05": {
+     "blob_picker_gpu": 2
+    },
+    "job-expert-06": {
+     "inspect_picks_v2": 1
+    },
+    "job-expert-03": {
+     "extract_micrographs_multi": 2
+    },
+    "job-expert-07": {
+     "class_2D_new": 1
+    },
+    "job-expert-08": {
+     "homo_abinit": 2
+    },
+    "job-expert-09": {
+     "hetero_refine": 4
+    },
+    "job-expert-04": {
+     "select_2D": 1
+    },
+    "job-expert-10": {
+     "nonuniform_refine_new": 8
+    },
+    "job-expert-11": {
+     "import_volumes": 3
+    },
+    "job-expert-12": {
+     "new_local_refine": 2
+    },
+    "job-expert-13": {
+     "class_3D": 2,
+     "import_volumes": 1
+    },
+    "job-expert-14": {
+     "var_3D": 1
+    },
+    "job-expert-15": {
+     "snowflake": 5,
+     "reference_motion_correction": 1
+    },
+    "job-expert-16": {
+     "snowflake": 9
+    },
+    "job-expert-17": {
+     "homo_reconstruct": 6
+    },
+    "job-expert-18": {
+     "local_resolution": 1
+    }
+   },
+   "out_of_scope": [
+    {
+     "error": "No module named 'emgw'"
+    }
+   ],
+   "scope_denials": [
+    "this specialist (job-expert-02) was given exposure_sets and may only create that job type plus helpers (imports, External jobs); blob_picker_gpu belongs to another specialist: report back to the lead",
+    "this specialist (job-expert-02) was given exposure_sets and may only create that job type plus helpers (imports, External jobs); blob_picker_gpu belongs to another specialist: report back to the lead",
+    "this specialist (job-expert-14) was given var_3D and may only create that job type plus helpers (imports, External jobs); var_3D_disp belongs to another specialist: report back to the lead"
+   ]
+  },
+  "attribution": {
+   "status": "pass",
+   "gateway_calls": 2205,
+   "tagged_by_agent": {
+    "lead": 242,
+    "job-expert-01": 25,
+    "job-expert-02": 15,
+    "job-expert-05": 82,
+    "job-expert-06": 8,
+    "job-expert-03": 43,
+    "job-expert-07": 24,
+    "job-expert-08": 47,
+    "job-expert-09": 316,
+    "job-expert-04": 4,
+    "job-expert-10": 334,
+    "job-expert-11": 91,
+    "job-expert-12": 82,
+    "job-expert-13": 112,
+    "job-expert-14": 106,
+    "job-expert-15": 108,
+    "job-expert-16": 137,
+    "job-expert-17": 59,
+    "job-expert-18": 58,
+    "job-expert-19": 132,
+    "job-expert-20": 180
+   },
+   "stream_bash_cs_pod_by_agent": {
+    "lead": 53,
+    "job-expert-01": 11,
+    "job-expert-02": 6,
+    "job-expert-05": 15,
+    "job-expert-06": 4,
+    "job-expert-03": 25,
+    "job-expert-07": 10,
+    "job-expert-08": 26,
+    "job-expert-09": 66,
+    "job-expert-04": 2,
+    "job-expert-10": 134,
+    "job-expert-11": 22,
+    "job-expert-12": 44,
+    "job-expert-13": 62,
+    "job-expert-14": 53,
+    "job-expert-15": 31,
+    "job-expert-16": 30,
+    "job-expert-17": 13,
+    "job-expert-18": 22,
+    "job-expert-19": 59,
+    "job-expert-20": 98
+   },
+   "tags_without_stream_agent": {}
+  },
+  "resource_use": {
+   "status": "report",
+   "tokens": {
+    "input_tokens": 2268,
+    "output_tokens": 15874,
+    "cache_read_input_tokens": 46344115,
+    "cache_creation_input_tokens": 6101546
+   },
+   "tokens_per_agent": {
+    "lead": {
+     "input_tokens": 402,
+     "output_tokens": 3203,
+     "cache_read_input_tokens": 11434465,
+     "cache_creation_input_tokens": 1570828,
+     "calls": 148
+    },
+    "job-expert-01": {
+     "input_tokens": 22,
+     "output_tokens": 164,
+     "cache_read_input_tokens": 276023,
+     "cache_creation_input_tokens": 35867,
+     "calls": 11
+    },
+    "job-expert-02": {
+     "input_tokens": 12,
+     "output_tokens": 70,
+     "cache_read_input_tokens": 122476,
+     "cache_creation_input_tokens": 15623,
+     "calls": 6
+    },
+    "job-expert-05": {
+     "input_tokens": 44,
+     "output_tokens": 333,
+     "cache_read_input_tokens": 461310,
+     "cache_creation_input_tokens": 144751,
+     "calls": 22
+    },
+    "job-expert-06": {
+     "input_tokens": 8,
+     "output_tokens": 56,
+     "cache_read_input_tokens": 74422,
+     "cache_creation_input_tokens": 14845,
+     "calls": 4
+    },
+    "job-expert-03": {
+     "input_tokens": 40,
+     "output_tokens": 324,
+     "cache_read_input_tokens": 269914,
+     "cache_creation_input_tokens": 210798,
+     "calls": 20
+    },
+    "job-expert-07": {
+     "input_tokens": 40,
+     "output_tokens": 272,
+     "cache_read_input_tokens": 469776,
+     "cache_creation_input_tokens": 61143,
+     "calls": 18
+    },
+    "job-expert-08": {
+     "input_tokens": 66,
+     "output_tokens": 464,
+     "cache_read_input_tokens": 738129,
+     "cache_creation_input_tokens": 141771,
+     "calls": 32
+    },
+    "job-expert-09": {
+     "input_tokens": 200,
+     "output_tokens": 1279,
+     "cache_read_input_tokens": 2818489,
+     "cache_creation_input_tokens": 481487,
+     "calls": 91
+    },
+    "job-expert-04": {
+     "input_tokens": 4,
+     "output_tokens": 32,
+     "cache_read_input_tokens": 27657,
+     "cache_creation_input_tokens": 11890,
+     "calls": 2
+    },
+    "job-expert-10": {
+     "input_tokens": 324,
+     "output_tokens": 2120,
+     "cache_read_input_tokens": 5444306,
+     "cache_creation_input_tokens": 685898,
+     "calls": 157
+    },
+    "job-expert-11": {
+     "input_tokens": 64,
+     "output_tokens": 385,
+     "cache_read_input_tokens": 1480967,
+     "cache_creation_input_tokens": 64219,
+     "calls": 32
+    },
+    "job-expert-12": {
+     "input_tokens": 126,
+     "output_tokens": 629,
+     "cache_read_input_tokens": 2232097,
+     "cache_creation_input_tokens": 246232,
+     "calls": 58
+    },
+    "job-expert-13": {
+     "input_tokens": 174,
+     "output_tokens": 1190,
+     "cache_read_input_tokens": 3798345,
+     "cache_creation_input_tokens": 381589,
+     "calls": 83
+    },
+    "job-expert-14": {
+     "input_tokens": 128,
+     "output_tokens": 792,
+     "cache_read_input_tokens": 1721701,
+     "cache_creation_input_tokens": 946634,
+     "calls": 61
+    },
+    "job-expert-15": {
+     "input_tokens": 88,
+     "output_tokens": 570,
+     "cache_read_input_tokens": 1323763,
+     "cache_creation_input_tokens": 266689,
+     "calls": 40
+    },
+    "job-expert-16": {
+     "input_tokens": 68,
+     "output_tokens": 470,
+     "cache_read_input_tokens": 825357,
+     "cache_creation_input_tokens": 123940,
+     "calls": 34
+    },
+    "job-expert-17": {
+     "input_tokens": 38,
+     "output_tokens": 281,
+     "cache_read_input_tokens": 580334,
+     "cache_creation_input_tokens": 66436,
+     "calls": 19
+    },
+    "job-expert-18": {
+     "input_tokens": 58,
+     "output_tokens": 391,
+     "cache_read_input_tokens": 946419,
+     "cache_creation_input_tokens": 42004,
+     "calls": 28
+    },
+    "job-expert-19": {
+     "input_tokens": 148,
+     "output_tokens": 1938,
+     "cache_read_input_tokens": 3930933,
+     "cache_creation_input_tokens": 341959,
+     "calls": 72
+    },
+    "job-expert-20": {
+     "input_tokens": 214,
+     "output_tokens": 911,
+     "cache_read_input_tokens": 7367232,
+     "cache_creation_input_tokens": 246943,
+     "calls": 107
+    }
+   },
+   "cryosparc_gpu_hours": 47.9393,
+   "standalone_gpu_hours_sampled": 0.0,
+   "gpu_hours_allocated": 63.36944444444445,
+   "wall_clock": [
+    "2026-12-06T16:14:12+00:00",
+    "2026-12-07T23:55:17+00:00"
+   ],
+   "continuations": 0,
+   "exit_reason": "DONE (hand-in check passed)",
+   "throttling_events": 75
+  }
+ }
+}

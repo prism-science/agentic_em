@@ -1,0 +1,2492 @@
+{
+ "J1196": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "curate_exposures_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T20:25:43.463000Z",
+  "completed_at": "2026-12-11T20:25:57.841000Z",
+  "end_at": "2026-12-11T20:25:57.841000Z",
+  "n_particles": null
+ },
+ "J1201": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "curate_exposures_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T20:25:47.179000Z",
+  "completed_at": "2026-12-11T20:26:06.288000Z",
+  "end_at": "2026-12-11T20:26:06.288000Z",
+  "n_particles": null
+ },
+ "J1202": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "denoise_train",
+  "status": "completed",
+  "started_at": "2026-12-11T20:30:45.169000Z",
+  "completed_at": "2026-12-11T20:59:59.603000Z",
+  "end_at": "2026-12-11T20:59:59.603000Z",
+  "n_particles": null
+ },
+ "J1203": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "junk_detector_v1",
+  "status": "completed",
+  "started_at": "2026-12-11T21:00:23.758000Z",
+  "completed_at": "2026-12-11T23:14:06.872000Z",
+  "end_at": "2026-12-11T23:14:06.872000Z",
+  "n_particles": null
+ },
+ "J1221": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "exposure_sets",
+  "status": "completed",
+  "started_at": "2026-12-11T23:18:47.875000Z",
+  "completed_at": "2026-12-11T23:18:49.074000Z",
+  "end_at": "2026-12-11T23:18:49.074000Z",
+  "n_particles": null
+ },
+ "J1222": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "blob_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-11T23:19:24.301000Z",
+  "completed_at": "2026-12-11T23:20:02.379000Z",
+  "end_at": "2026-12-11T23:20:02.379000Z",
+  "n_particles": null
+ },
+ "J1223": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "junk_detector_v1",
+  "status": "completed",
+  "started_at": "2026-12-11T23:20:30.945000Z",
+  "completed_at": "2026-12-11T23:21:10.124000Z",
+  "end_at": "2026-12-11T23:21:10.124000Z",
+  "n_particles": null
+ },
+ "J1224": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "inspect_picks_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T23:26:26.214000Z",
+  "completed_at": "2026-12-11T23:26:39.704000Z",
+  "end_at": "2026-12-11T23:26:39.704000Z",
+  "n_particles": null
+ },
+ "J1229": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-11T23:29:40.149000Z",
+  "completed_at": "2026-12-11T23:30:56.136000Z",
+  "end_at": "2026-12-11T23:30:56.136000Z",
+  "n_particles": null
+ },
+ "J1231": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "class_2D_new",
+  "status": "completed",
+  "started_at": "2026-12-11T23:35:37.384000Z",
+  "completed_at": "2026-12-11T23:41:37.484000Z",
+  "end_at": "2026-12-11T23:41:37.484000Z",
+  "n_particles": null
+ },
+ "J1232": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "select_2D",
+  "status": "completed",
+  "started_at": "2026-12-11T23:46:17.471000Z",
+  "completed_at": "2026-12-11T23:46:26.202000Z",
+  "end_at": "2026-12-11T23:46:26.202000Z",
+  "n_particles": null
+ },
+ "J1233": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "template_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-11T23:49:29.035000Z",
+  "completed_at": "2026-12-12T01:00:03.462000Z",
+  "end_at": "2026-12-12T01:00:03.462000Z",
+  "n_particles": null
+ },
+ "J1234": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_abinit",
+  "status": "completed",
+  "started_at": "2026-12-11T23:49:40.229000Z",
+  "completed_at": "2026-12-11T23:52:14.694000Z",
+  "end_at": "2026-12-11T23:52:14.694000Z",
+  "n_particles": null
+ },
+ "J1235": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_abinit",
+  "status": "completed",
+  "started_at": "2026-12-11T23:52:20.264000Z",
+  "completed_at": "2026-12-12T00:08:34.264000Z",
+  "end_at": "2026-12-12T00:08:34.264000Z",
+  "n_particles": null
+ },
+ "J1243": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "junk_detector_v1",
+  "status": "completed",
+  "started_at": "2026-12-12T01:00:29.217000Z",
+  "completed_at": "2026-12-12T01:20:12.979000Z",
+  "end_at": "2026-12-12T01:20:12.979000Z",
+  "n_particles": null
+ },
+ "J1244": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "inspect_picks_v2",
+  "status": "completed",
+  "started_at": "2026-12-12T01:25:32.704000Z",
+  "completed_at": "2026-12-12T01:33:54.314000Z",
+  "end_at": "2026-12-12T01:33:54.314000Z",
+  "n_particles": null
+ },
+ "J1245": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T01:37:41.310000Z",
+  "completed_at": "2026-12-12T02:41:55.595000Z",
+  "end_at": "2026-12-12T02:41:55.595000Z",
+  "n_particles": null
+ },
+ "J1257": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T02:47:38.748000Z",
+  "completed_at": "2026-12-12T06:29:04.004000Z",
+  "end_at": "2026-12-12T06:29:04.004000Z",
+  "n_particles": null
+ },
+ "J1258": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "particle_sets",
+  "status": "completed",
+  "started_at": "2026-12-12T02:45:57.262000Z",
+  "completed_at": "2026-12-12T02:47:16.920000Z",
+  "end_at": "2026-12-12T02:47:16.920000Z",
+  "n_particles": null
+ },
+ "J1259": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T02:47:41.681000Z",
+  "completed_at": "2026-12-12T06:30:02.224000Z",
+  "end_at": "2026-12-12T06:30:02.224000Z",
+  "n_particles": null
+ },
+ "J1268": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "particle_sets",
+  "status": "completed",
+  "started_at": "2026-12-12T06:33:00.836000Z",
+  "completed_at": "2026-12-12T06:34:30.680000Z",
+  "end_at": "2026-12-12T06:34:30.680000Z",
+  "n_particles": null
+ },
+ "J1269": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_abinit",
+  "status": "completed",
+  "started_at": "2026-12-12T06:34:44.436000Z",
+  "completed_at": "2026-12-12T06:48:35.389000Z",
+  "end_at": "2026-12-12T06:48:35.389000Z",
+  "n_particles": null
+ },
+ "J1270": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T06:50:16.090000Z",
+  "completed_at": "2026-12-12T08:25:36.746000Z",
+  "end_at": "2026-12-12T08:25:36.746000Z",
+  "n_particles": null
+ },
+ "J1271": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T06:50:18.803000Z",
+  "completed_at": "2026-12-12T08:27:15.561000Z",
+  "end_at": "2026-12-12T08:27:15.561000Z",
+  "n_particles": null
+ },
+ "J1275": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T08:29:47.278000Z",
+  "completed_at": "2026-12-12T09:29:48.108000Z",
+  "end_at": "2026-12-12T09:29:48.108000Z",
+  "n_particles": null
+ },
+ "J1276": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T08:29:50.041000Z",
+  "completed_at": "2026-12-12T09:29:50.021000Z",
+  "end_at": "2026-12-12T09:29:50.021000Z",
+  "n_particles": null
+ },
+ "J1279": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "particle_sets",
+  "status": "completed",
+  "started_at": "2026-12-12T09:32:18.271000Z",
+  "completed_at": "2026-12-12T09:33:03.033000Z",
+  "end_at": "2026-12-12T09:33:03.033000Z",
+  "n_particles": null
+ },
+ "J1280": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "remove_duplicate_particles",
+  "status": "completed",
+  "started_at": "2026-12-12T09:36:58.278000Z",
+  "completed_at": "2026-12-12T09:38:07.457000Z",
+  "end_at": "2026-12-12T09:38:07.457000Z",
+  "n_particles": null
+ },
+ "J1281": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T09:39:41.243000Z",
+  "completed_at": "2026-12-12T10:54:17.299000Z",
+  "end_at": "2026-12-12T10:54:17.299000Z",
+  "n_particles": null
+ },
+ "J1282": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T10:57:03.001000Z",
+  "completed_at": "2026-12-12T12:01:25.727000Z",
+  "end_at": "2026-12-12T12:01:25.727000Z",
+  "n_particles": null
+ },
+ "J1283": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T11:10:32.161000Z",
+  "completed_at": "2026-12-12T12:06:49.643000Z",
+  "end_at": "2026-12-12T12:06:49.643000Z",
+  "n_particles": null
+ },
+ "J1284": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:01:52.763000Z",
+  "completed_at": "2026-12-12T12:03:10.017000Z",
+  "end_at": "2026-12-12T12:03:10.017000Z",
+  "n_particles": null
+ },
+ "J1285": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:07:26.623000Z",
+  "completed_at": "2026-12-12T12:08:41.235000Z",
+  "end_at": "2026-12-12T12:08:41.235000Z",
+  "n_particles": null
+ },
+ "J1286": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:15:15.314000Z",
+  "completed_at": "2026-12-12T12:16:23.181000Z",
+  "end_at": "2026-12-12T12:16:23.181000Z",
+  "n_particles": null
+ },
+ "J1287": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "rebalance_3D",
+  "status": "completed",
+  "started_at": "2026-12-12T12:16:44.776000Z",
+  "completed_at": "2026-12-12T12:17:29.739000Z",
+  "end_at": "2026-12-12T12:17:29.739000Z",
+  "n_particles": null
+ },
+ "J1288": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "subset_particles",
+  "status": "completed",
+  "started_at": "2026-12-12T12:18:47.485000Z",
+  "completed_at": "2026-12-12T12:19:53.177000Z",
+  "end_at": "2026-12-12T12:19:53.177000Z",
+  "n_particles": null
+ },
+ "J1289": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T12:23:19.501000Z",
+  "completed_at": "2026-12-12T12:34:36.523000Z",
+  "end_at": "2026-12-12T12:34:36.523000Z",
+  "n_particles": null
+ },
+ "J1290": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "subset_particles",
+  "status": "completed",
+  "started_at": "2026-12-12T12:23:16.619000Z",
+  "completed_at": "2026-12-12T12:23:55.458000Z",
+  "end_at": "2026-12-12T12:23:55.458000Z",
+  "n_particles": null
+ },
+ "J1291": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T12:23:11.965000Z",
+  "completed_at": "2026-12-12T12:23:17.530000Z",
+  "end_at": "2026-12-12T12:23:17.530000Z",
+  "n_particles": null
+ },
+ "J1292": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T12:23:35.013000Z",
+  "completed_at": "2026-12-12T12:31:01.674000Z",
+  "end_at": "2026-12-12T12:31:01.674000Z",
+  "n_particles": null
+ },
+ "J1293": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T12:24:45.979000Z",
+  "end_at": "2026-12-12T12:24:45.979000Z",
+  "n_particles": null
+ },
+ "J1294": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:24:16.950000Z",
+  "completed_at": "2026-12-12T12:25:31.161000Z",
+  "end_at": "2026-12-12T12:25:31.161000Z",
+  "n_particles": null
+ },
+ "J1295": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T12:31:07.558000Z",
+  "completed_at": "2026-12-12T12:39:18.085000Z",
+  "end_at": "2026-12-12T12:39:18.085000Z",
+  "n_particles": null
+ },
+ "J1296": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "snowflake",
+  "status": "building",
+  "started_at": null,
+  "completed_at": null,
+  "end_at": null,
+  "n_particles": null
+ },
+ "J1297": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "rebalance_3D",
+  "status": "completed",
+  "started_at": "2026-12-12T12:25:23.453000Z",
+  "completed_at": "2026-12-12T12:26:00.729000Z",
+  "end_at": "2026-12-12T12:26:00.729000Z",
+  "n_particles": null
+ },
+ "J1298": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T12:27:11.997000Z",
+  "end_at": "2026-12-12T12:27:11.997000Z",
+  "n_particles": null
+ },
+ "J1299": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "rebalance_3D",
+  "status": "completed",
+  "started_at": "2026-12-12T12:27:18.335000Z",
+  "completed_at": "2026-12-12T12:28:02.616000Z",
+  "end_at": "2026-12-12T12:28:02.616000Z",
+  "n_particles": null
+ },
+ "J1300": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T12:34:42.188000Z",
+  "completed_at": "2026-12-12T12:42:51.150000Z",
+  "end_at": "2026-12-12T12:42:51.150000Z",
+  "n_particles": null
+ },
+ "J1302": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T12:39:22.972000Z",
+  "completed_at": "2026-12-12T12:46:24.302000Z",
+  "end_at": "2026-12-12T12:46:24.302000Z",
+  "n_particles": null
+ },
+ "J1303": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:46:45.445000Z",
+  "completed_at": "2026-12-12T12:50:21.099000Z",
+  "end_at": "2026-12-12T12:50:21.099000Z",
+  "n_particles": null
+ },
+ "J1304": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:46:50.565000Z",
+  "completed_at": "2026-12-12T12:50:37.178000Z",
+  "end_at": "2026-12-12T12:50:37.178000Z",
+  "n_particles": null
+ },
+ "J1305": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:46:53.187000Z",
+  "completed_at": "2026-12-12T12:50:35.786000Z",
+  "end_at": "2026-12-12T12:50:35.786000Z",
+  "n_particles": null
+ },
+ "J1306": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:46:55.869000Z",
+  "completed_at": "2026-12-12T12:50:43.230000Z",
+  "end_at": "2026-12-12T12:50:43.230000Z",
+  "n_particles": null
+ },
+ "J1307": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:47:05.323000Z",
+  "completed_at": "2026-12-12T12:50:54.413000Z",
+  "end_at": "2026-12-12T12:50:54.413000Z",
+  "n_particles": null
+ },
+ "J1308": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:47:08.715000Z",
+  "completed_at": "2026-12-12T12:50:53.107000Z",
+  "end_at": "2026-12-12T12:50:53.107000Z",
+  "n_particles": null
+ },
+ "J1309": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:47:16.116000Z",
+  "completed_at": "2026-12-12T12:50:57.323000Z",
+  "end_at": "2026-12-12T12:50:57.323000Z",
+  "n_particles": null
+ },
+ "J1310": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:47:19.310000Z",
+  "completed_at": "2026-12-12T12:50:58.019000Z",
+  "end_at": "2026-12-12T12:50:58.019000Z",
+  "n_particles": null
+ },
+ "J1311": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:47:20.646000Z",
+  "completed_at": "2026-12-12T12:50:54.368000Z",
+  "end_at": "2026-12-12T12:50:54.368000Z",
+  "n_particles": null
+ },
+ "J1312": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T12:47:33.944000Z",
+  "completed_at": "2026-12-12T12:50:57.403000Z",
+  "end_at": "2026-12-12T12:50:57.403000Z",
+  "n_particles": null
+ },
+ "J1319": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T12:53:58.485000Z",
+  "completed_at": "2026-12-12T13:28:03.407000Z",
+  "end_at": "2026-12-12T13:28:03.407000Z",
+  "n_particles": null
+ },
+ "J1320": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T12:54:03.173000Z",
+  "completed_at": "2026-12-12T13:32:59.183000Z",
+  "end_at": "2026-12-12T13:32:59.183000Z",
+  "n_particles": null
+ },
+ "J1322": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T13:33:23.970000Z",
+  "completed_at": "2026-12-12T13:35:08.433000Z",
+  "end_at": "2026-12-12T13:35:08.433000Z",
+  "n_particles": null
+ },
+ "J1323": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T13:33:29.921000Z",
+  "completed_at": "2026-12-12T13:35:21.235000Z",
+  "end_at": "2026-12-12T13:35:21.235000Z",
+  "n_particles": null
+ },
+ "J1324": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T13:33:32.735000Z",
+  "completed_at": "2026-12-12T13:35:23.154000Z",
+  "end_at": "2026-12-12T13:35:23.154000Z",
+  "n_particles": null
+ },
+ "J1325": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T13:33:35.654000Z",
+  "completed_at": "2026-12-12T13:35:24.998000Z",
+  "end_at": "2026-12-12T13:35:24.998000Z",
+  "n_particles": null
+ },
+ "J1326": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "ctf_refine_global",
+  "status": "completed",
+  "started_at": "2026-12-12T13:42:09.505000Z",
+  "completed_at": "2026-12-12T13:55:38.668000Z",
+  "end_at": "2026-12-12T13:55:38.668000Z",
+  "n_particles": null
+ },
+ "J1327": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "ctf_refine_global",
+  "status": "completed",
+  "started_at": "2026-12-12T13:42:12.222000Z",
+  "completed_at": "2026-12-12T13:56:12.403000Z",
+  "end_at": "2026-12-12T13:56:12.403000Z",
+  "n_particles": null
+ },
+ "J1328": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T13:57:03.185000Z",
+  "completed_at": "2026-12-12T14:03:44.953000Z",
+  "end_at": "2026-12-12T14:03:44.953000Z",
+  "n_particles": null
+ },
+ "J1329": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T13:57:06.019000Z",
+  "completed_at": "2026-12-12T14:03:43.990000Z",
+  "end_at": "2026-12-12T14:03:43.990000Z",
+  "n_particles": null
+ },
+ "J1330": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "ctf_refine_local",
+  "status": "completed",
+  "started_at": "2026-12-12T14:04:35.021000Z",
+  "completed_at": "2026-12-12T14:10:54.289000Z",
+  "end_at": "2026-12-12T14:10:54.289000Z",
+  "n_particles": null
+ },
+ "J1331": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T14:04:37.891000Z",
+  "completed_at": "2026-12-12T14:11:24.773000Z",
+  "end_at": "2026-12-12T14:11:24.773000Z",
+  "n_particles": null
+ },
+ "J1333": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-12T14:12:04.070000Z",
+  "completed_at": "2026-12-12T14:19:08.095000Z",
+  "end_at": "2026-12-12T14:19:08.095000Z",
+  "n_particles": null
+ },
+ "J1334": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T14:12:07.135000Z",
+  "completed_at": "2026-12-12T16:09:58.808000Z",
+  "end_at": "2026-12-12T16:09:58.808000Z",
+  "n_particles": null
+ },
+ "J1336": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T14:20:43.536000Z",
+  "completed_at": "2026-12-12T15:49:51.419000Z",
+  "end_at": "2026-12-12T15:49:51.419000Z",
+  "n_particles": null
+ },
+ "J1340": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T16:11:09.504000Z",
+  "completed_at": "2026-12-12T16:12:20.793000Z",
+  "end_at": "2026-12-12T16:12:20.793000Z",
+  "n_particles": null
+ },
+ "J1341": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-12T16:11:12.622000Z",
+  "completed_at": "2026-12-12T16:12:21.490000Z",
+  "end_at": "2026-12-12T16:12:21.490000Z",
+  "n_particles": null
+ },
+ "J1344": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T16:21:43.007000Z",
+  "completed_at": "2026-12-12T17:04:00.394000Z",
+  "end_at": "2026-12-12T17:04:00.394000Z",
+  "n_particles": null
+ },
+ "J1343": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "exposure_tools",
+  "status": "building",
+  "started_at": null,
+  "completed_at": null,
+  "end_at": null,
+  "n_particles": null
+ },
+ "J1345": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T16:20:11.685000Z",
+  "end_at": "2026-12-12T16:20:11.685000Z",
+  "n_particles": null
+ },
+ "J1346": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T16:20:38.762000Z",
+  "end_at": "2026-12-12T16:20:38.762000Z",
+  "n_particles": null
+ },
+ "J1347": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T16:21:47.721000Z",
+  "completed_at": "2026-12-12T17:17:04.972000Z",
+  "end_at": "2026-12-12T17:17:04.972000Z",
+  "n_particles": null
+ },
+ "J1352": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T17:05:21.113000Z",
+  "completed_at": "2026-12-12T17:10:48.189000Z",
+  "end_at": "2026-12-12T17:10:48.189000Z",
+  "n_particles": null
+ },
+ "J1353": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T17:11:38.072000Z",
+  "completed_at": "2026-12-12T17:17:35.266000Z",
+  "end_at": "2026-12-12T17:17:35.266000Z",
+  "n_particles": null
+ },
+ "J1354": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T17:17:37.722000Z",
+  "completed_at": "2026-12-12T17:24:35.156000Z",
+  "end_at": "2026-12-12T17:24:35.156000Z",
+  "n_particles": null
+ },
+ "J1355": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T17:17:40.367000Z",
+  "completed_at": "2026-12-12T17:25:09.219000Z",
+  "end_at": "2026-12-12T17:25:09.219000Z",
+  "n_particles": null
+ },
+ "J1356": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T17:26:01.853000Z",
+  "completed_at": "2026-12-12T19:11:19.737000Z",
+  "end_at": "2026-12-12T19:11:19.737000Z",
+  "n_particles": null
+ },
+ "J1357": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "reference_motion_correction",
+  "status": "completed",
+  "started_at": "2026-12-12T19:11:24.579000Z",
+  "completed_at": "2026-12-12T22:27:33.973000Z",
+  "end_at": "2026-12-12T22:27:33.973000Z",
+  "n_particles": null
+ },
+ "J1383": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T22:28:24.922000Z",
+  "completed_at": "2026-12-13T00:10:59.894000Z",
+  "end_at": "2026-12-13T00:10:59.894000Z",
+  "n_particles": null
+ },
+ "J1384": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T22:29:52.307000Z",
+  "completed_at": "2026-12-12T22:29:58.058000Z",
+  "end_at": "2026-12-12T22:29:58.058000Z",
+  "n_particles": null
+ },
+ "J1390": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-13T00:11:29.786000Z",
+  "completed_at": "2026-12-13T00:13:25.497000Z",
+  "end_at": "2026-12-13T00:13:25.497000Z",
+  "n_particles": null
+ },
+ "J1391": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "orientation_diagnostics",
+  "status": "completed",
+  "started_at": "2026-12-13T00:11:34.153000Z",
+  "completed_at": "2026-12-13T00:13:28.886000Z",
+  "end_at": "2026-12-13T00:13:28.886000Z",
+  "n_particles": null
+ },
+ "J1392": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-13T00:11:47.012000Z",
+  "completed_at": "2026-12-13T00:14:10.274000Z",
+  "end_at": "2026-12-13T00:14:10.274000Z",
+  "n_particles": null
+ },
+ "J1394": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-13T00:35:29.386000Z",
+  "completed_at": "2026-12-13T02:23:09.680000Z",
+  "end_at": "2026-12-13T02:23:09.680000Z",
+  "n_particles": null
+ },
+ "J1393": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T00:34:45.956000Z",
+  "completed_at": "2026-12-13T00:34:51.748000Z",
+  "end_at": "2026-12-13T00:34:51.748000Z",
+  "n_particles": null
+ },
+ "J1395": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T00:34:48.787000Z",
+  "completed_at": "2026-12-13T00:34:54.663000Z",
+  "end_at": "2026-12-13T00:34:54.663000Z",
+  "n_particles": null
+ },
+ "J1396": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T00:34:51.585000Z",
+  "completed_at": "2026-12-13T00:34:57.329000Z",
+  "end_at": "2026-12-13T00:34:57.329000Z",
+  "n_particles": null
+ },
+ "J1397": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-13T00:35:32.086000Z",
+  "completed_at": "2026-12-13T02:25:51.515000Z",
+  "end_at": "2026-12-13T02:25:51.515000Z",
+  "n_particles": null
+ },
+ "J1409": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-13T02:27:34.787000Z",
+  "completed_at": "2026-12-13T02:29:56.079000Z",
+  "end_at": "2026-12-13T02:29:56.079000Z",
+  "n_particles": null
+ },
+ "J1410": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-13T02:27:37.341000Z",
+  "completed_at": "2026-12-13T02:29:59.413000Z",
+  "end_at": "2026-12-13T02:29:59.413000Z",
+  "n_particles": null
+ },
+ "J1411": {
+  "arm": "e1_arm2m",
+  "workspace": "W22",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-13T02:30:01.468000Z",
+  "completed_at": "2026-12-13T02:31:36.632000Z",
+  "end_at": "2026-12-13T02:31:36.632000Z",
+  "n_particles": null
+ },
+ "J1195": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "curate_exposures_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T20:15:53.984000Z",
+  "completed_at": "2026-12-11T20:16:17.044000Z",
+  "end_at": "2026-12-11T20:16:17.044000Z",
+  "n_particles": null
+ },
+ "J1197": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-11T20:17:40.283000Z",
+  "end_at": "2026-12-11T20:17:40.283000Z",
+  "n_particles": null
+ },
+ "J1198": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-11T20:17:59.703000Z",
+  "end_at": "2026-12-11T20:17:59.703000Z",
+  "n_particles": null
+ },
+ "J1199": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "blob_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-11T20:19:53.306000Z",
+  "completed_at": "2026-12-11T20:23:23.427000Z",
+  "end_at": "2026-12-11T20:23:23.427000Z",
+  "n_particles": null
+ },
+ "J1200": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "inspect_picks_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T20:27:46.835000Z",
+  "completed_at": "2026-12-11T20:28:04.444000Z",
+  "end_at": "2026-12-11T20:28:04.444000Z",
+  "n_particles": null
+ },
+ "J1204": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-11T20:30:56.706000Z",
+  "completed_at": "2026-12-11T20:33:43.136000Z",
+  "end_at": "2026-12-11T20:33:43.136000Z",
+  "n_particles": null
+ },
+ "J1205": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "class_2D_new",
+  "status": "completed",
+  "started_at": "2026-12-11T20:36:20.755000Z",
+  "completed_at": "2026-12-11T21:23:52.017000Z",
+  "end_at": "2026-12-11T21:23:52.017000Z",
+  "n_particles": null
+ },
+ "J1211": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "select_2D",
+  "status": "completed",
+  "started_at": "2026-12-11T21:28:56.800000Z",
+  "completed_at": "2026-12-11T21:29:07.729000Z",
+  "end_at": "2026-12-11T21:29:07.729000Z",
+  "n_particles": null
+ },
+ "J1212": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "select_2D",
+  "status": "completed",
+  "started_at": "2026-12-11T21:29:02.525000Z",
+  "completed_at": "2026-12-11T21:29:12.171000Z",
+  "end_at": "2026-12-11T21:29:12.171000Z",
+  "n_particles": null
+ },
+ "J1213": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_abinit",
+  "status": "completed",
+  "started_at": "2026-12-11T21:29:39.120000Z",
+  "completed_at": "2026-12-11T21:41:49.943000Z",
+  "end_at": "2026-12-11T21:41:49.943000Z",
+  "n_particles": null
+ },
+ "J1216": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "create_templates",
+  "status": "completed",
+  "started_at": "2026-12-11T21:47:28.058000Z",
+  "completed_at": "2026-12-11T21:47:40.133000Z",
+  "end_at": "2026-12-11T21:47:40.133000Z",
+  "n_particles": null
+ },
+ "J1217": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "template_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-11T21:48:07.373000Z",
+  "completed_at": "2026-12-11T22:34:24.679000Z",
+  "end_at": "2026-12-11T22:34:24.679000Z",
+  "n_particles": null
+ },
+ "J1220": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "inspect_picks_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T22:42:42.039000Z",
+  "completed_at": "2026-12-11T22:42:57.569000Z",
+  "end_at": "2026-12-11T22:42:57.569000Z",
+  "n_particles": null
+ },
+ "J1241": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T00:48:30.692000Z",
+  "end_at": "2026-12-12T00:48:30.692000Z",
+  "n_particles": null
+ },
+ "J1242": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T00:48:50.765000Z",
+  "completed_at": "2026-12-12T01:59:38.445000Z",
+  "end_at": "2026-12-12T01:59:38.445000Z",
+  "n_particles": null
+ },
+ "J1251": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_abinit",
+  "status": "completed",
+  "started_at": "2026-12-12T02:04:02.227000Z",
+  "completed_at": "2026-12-12T02:14:42.769000Z",
+  "end_at": "2026-12-12T02:14:42.769000Z",
+  "n_particles": null
+ },
+ "J1253": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T02:15:33.981000Z",
+  "completed_at": "2026-12-12T05:57:43.251000Z",
+  "end_at": "2026-12-12T05:57:43.251000Z",
+  "n_particles": null
+ },
+ "J1264": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "remove_duplicate_particles",
+  "status": "completed",
+  "started_at": "2026-12-12T06:02:14.199000Z",
+  "completed_at": "2026-12-12T06:03:00.804000Z",
+  "end_at": "2026-12-12T06:03:00.804000Z",
+  "n_particles": null
+ },
+ "J1265": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "particle_sets",
+  "status": "completed",
+  "started_at": "2026-12-12T06:03:25.376000Z",
+  "completed_at": "2026-12-12T06:04:04.246000Z",
+  "end_at": "2026-12-12T06:04:04.246000Z",
+  "n_particles": null
+ },
+ "J1266": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T06:04:25.711000Z",
+  "completed_at": "2026-12-12T07:12:36.558000Z",
+  "end_at": "2026-12-12T07:12:36.558000Z",
+  "n_particles": null
+ },
+ "J1267": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T06:04:28.441000Z",
+  "completed_at": "2026-12-12T07:15:34.019000Z",
+  "end_at": "2026-12-12T07:15:34.019000Z",
+  "n_particles": null
+ },
+ "J1272": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T07:19:53.106000Z",
+  "completed_at": "2026-12-12T08:39:15.049000Z",
+  "end_at": "2026-12-12T08:39:15.049000Z",
+  "n_particles": null
+ },
+ "J1277": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T08:42:27.975000Z",
+  "completed_at": "2026-12-12T12:27:28.986000Z",
+  "end_at": "2026-12-12T12:27:28.986000Z",
+  "n_particles": null
+ },
+ "J1278": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T08:42:43.071000Z",
+  "completed_at": "2026-12-12T09:36:23.116000Z",
+  "end_at": "2026-12-12T09:36:23.116000Z",
+  "n_particles": null
+ },
+ "J1301": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T12:28:04.574000Z",
+  "completed_at": "2026-12-12T12:30:22.053000Z",
+  "end_at": "2026-12-12T12:30:22.053000Z",
+  "n_particles": null
+ },
+ "J1313": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T12:53:23.172000Z",
+  "completed_at": "2026-12-12T12:53:29.120000Z",
+  "end_at": "2026-12-12T12:53:29.120000Z",
+  "n_particles": null
+ },
+ "J1314": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "particle_subtract",
+  "status": "completed",
+  "started_at": "2026-12-12T12:54:23.099000Z",
+  "completed_at": "2026-12-12T14:04:31.857000Z",
+  "end_at": "2026-12-12T14:04:31.857000Z",
+  "n_particles": null
+ },
+ "J1315": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T12:54:16.885000Z",
+  "completed_at": "2026-12-12T17:48:52.193000Z",
+  "end_at": "2026-12-12T17:48:52.193000Z",
+  "n_particles": null
+ },
+ "J1316": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T12:53:28.662000Z",
+  "completed_at": "2026-12-12T12:53:34.903000Z",
+  "end_at": "2026-12-12T12:53:34.903000Z",
+  "n_particles": null
+ },
+ "J1317": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T12:53:31.433000Z",
+  "completed_at": "2026-12-12T12:53:37.670000Z",
+  "end_at": "2026-12-12T12:53:37.670000Z",
+  "n_particles": null
+ },
+ "J1318": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T12:53:34.286000Z",
+  "completed_at": "2026-12-12T12:53:40.262000Z",
+  "end_at": "2026-12-12T12:53:40.262000Z",
+  "n_particles": null
+ },
+ "J1332": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "new_local_refine",
+  "status": "killed",
+  "started_at": "2026-12-12T16:06:50.091000Z",
+  "completed_at": null,
+  "end_at": "2026-12-12T17:59:15.520000Z",
+  "n_particles": null
+ },
+ "J1359": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T17:49:29.258000Z",
+  "completed_at": "2026-12-12T17:50:58.882000Z",
+  "end_at": "2026-12-12T17:50:58.882000Z",
+  "n_particles": null
+ },
+ "J1360": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T17:51:04.217000Z",
+  "completed_at": "2026-12-12T17:52:35.154000Z",
+  "end_at": "2026-12-12T17:52:35.154000Z",
+  "n_particles": null
+ },
+ "J1362": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T18:01:30.761000Z",
+  "completed_at": "2026-12-12T18:01:36.896000Z",
+  "end_at": "2026-12-12T18:01:36.896000Z",
+  "n_particles": null
+ },
+ "J1363": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T18:01:33.367000Z",
+  "completed_at": "2026-12-12T18:01:39.394000Z",
+  "end_at": "2026-12-12T18:01:39.394000Z",
+  "n_particles": null
+ },
+ "J1364": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T18:02:04.678000Z",
+  "completed_at": "2026-12-12T21:41:52.267000Z",
+  "end_at": "2026-12-12T21:41:52.267000Z",
+  "n_particles": null
+ },
+ "J1365": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "particle_subtract",
+  "status": "completed",
+  "started_at": "2026-12-12T18:02:10.494000Z",
+  "completed_at": "2026-12-12T19:12:45.862000Z",
+  "end_at": "2026-12-12T19:12:45.862000Z",
+  "n_particles": null
+ },
+ "J1368": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T19:13:27.271000Z",
+  "completed_at": "2026-12-12T23:00:38.026000Z",
+  "end_at": "2026-12-12T23:00:38.026000Z",
+  "n_particles": null
+ },
+ "J1379": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T21:42:17.015000Z",
+  "completed_at": "2026-12-12T21:43:37.837000Z",
+  "end_at": "2026-12-12T21:43:37.837000Z",
+  "n_particles": null
+ },
+ "J1380": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T21:43:50.805000Z",
+  "completed_at": "2026-12-12T23:35:44.391000Z",
+  "end_at": "2026-12-12T23:35:44.391000Z",
+  "n_particles": null
+ },
+ "J1385": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T23:01:00.408000Z",
+  "completed_at": "2026-12-12T23:02:23.614000Z",
+  "end_at": "2026-12-12T23:02:23.614000Z",
+  "n_particles": null
+ },
+ "J1386": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T23:02:51.983000Z",
+  "completed_at": "2026-12-13T01:09:23.922000Z",
+  "end_at": "2026-12-13T01:09:23.922000Z",
+  "n_particles": null
+ },
+ "J1389": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T23:36:04.502000Z",
+  "completed_at": "2026-12-12T23:37:24.635000Z",
+  "end_at": "2026-12-12T23:37:24.635000Z",
+  "n_particles": null
+ },
+ "J1402": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-13T01:09:42.132000Z",
+  "completed_at": "2026-12-13T01:11:12.627000Z",
+  "end_at": "2026-12-13T01:11:12.627000Z",
+  "n_particles": null
+ },
+ "J1403": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "class_3D",
+  "status": "completed",
+  "started_at": "2026-12-13T01:25:54.445000Z",
+  "completed_at": "2026-12-13T03:13:41.309000Z",
+  "end_at": "2026-12-13T03:13:41.309000Z",
+  "n_particles": null
+ },
+ "J1404": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "var_3D",
+  "status": "completed",
+  "started_at": "2026-12-13T01:25:57.234000Z",
+  "completed_at": "2026-12-13T09:55:07.754000Z",
+  "end_at": "2026-12-13T09:55:07.754000Z",
+  "n_particles": null
+ },
+ "J1423": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-13T03:18:50.920000Z",
+  "completed_at": "2026-12-13T03:21:13.489000Z",
+  "end_at": "2026-12-13T03:21:13.489000Z",
+  "n_particles": null
+ },
+ "J1425": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-13T03:21:18.138000Z",
+  "completed_at": "2026-12-13T03:23:44.261000Z",
+  "end_at": "2026-12-13T03:23:44.261000Z",
+  "n_particles": null
+ },
+ "J1426": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-13T03:23:48.563000Z",
+  "completed_at": "2026-12-13T03:26:13.793000Z",
+  "end_at": "2026-12-13T03:26:13.793000Z",
+  "n_particles": null
+ },
+ "J1427": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T03:29:41.252000Z",
+  "completed_at": "2026-12-13T03:29:47.206000Z",
+  "end_at": "2026-12-13T03:29:47.206000Z",
+  "n_particles": null
+ },
+ "J1428": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "class_3D",
+  "status": "completed",
+  "started_at": "2026-12-13T03:29:59.849000Z",
+  "completed_at": "2026-12-13T05:02:36.706000Z",
+  "end_at": "2026-12-13T05:02:36.706000Z",
+  "n_particles": null
+ },
+ "J1429": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "var_3D",
+  "status": "completed",
+  "started_at": "2026-12-13T05:02:42.632000Z",
+  "completed_at": "2026-12-13T09:08:03.188000Z",
+  "end_at": "2026-12-13T09:08:03.188000Z",
+  "n_particles": null
+ },
+ "J1442": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-13T09:08:08.240000Z",
+  "completed_at": "2026-12-13T09:12:20.681000Z",
+  "end_at": "2026-12-13T09:12:20.681000Z",
+  "n_particles": null
+ },
+ "J1443": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-13T09:12:24.962000Z",
+  "completed_at": "2026-12-13T09:16:36.323000Z",
+  "end_at": "2026-12-13T09:16:36.323000Z",
+  "n_particles": null
+ },
+ "J1508": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "var_3D_disp",
+  "status": "completed",
+  "started_at": "2026-12-13T09:16:42.151000Z",
+  "completed_at": "2026-12-13T09:18:06.122000Z",
+  "end_at": "2026-12-13T09:18:06.122000Z",
+  "n_particles": null
+ },
+ "J1509": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "var_3D_disp",
+  "status": "completed",
+  "started_at": "2026-12-13T09:18:12.035000Z",
+  "completed_at": "2026-12-13T09:28:34.929000Z",
+  "end_at": "2026-12-13T09:28:34.929000Z",
+  "n_particles": null
+ },
+ "J1516": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-13T09:31:17.329000Z",
+  "completed_at": "2026-12-13T09:33:44.153000Z",
+  "end_at": "2026-12-13T09:33:44.153000Z",
+  "n_particles": null
+ },
+ "J1517": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "homo_reconstruct",
+  "status": "completed",
+  "started_at": "2026-12-13T09:33:50.320000Z",
+  "completed_at": "2026-12-13T09:36:20.356000Z",
+  "end_at": "2026-12-13T09:36:20.356000Z",
+  "n_particles": null
+ },
+ "J1525": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "var_3D_disp",
+  "status": "completed",
+  "started_at": "2026-12-13T09:55:28.711000Z",
+  "completed_at": "2026-12-13T09:57:27.005000Z",
+  "end_at": "2026-12-13T09:57:27.005000Z",
+  "n_particles": null
+ },
+ "J1526": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "var_3D_disp",
+  "status": "completed",
+  "started_at": "2026-12-13T09:55:33.755000Z",
+  "completed_at": "2026-12-13T10:06:42.513000Z",
+  "end_at": "2026-12-13T10:06:42.513000Z",
+  "n_particles": null
+ },
+ "J1527": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_filter",
+  "status": "completed",
+  "started_at": "2026-12-13T10:13:51.369000Z",
+  "completed_at": "2026-12-13T10:14:29.587000Z",
+  "end_at": "2026-12-13T10:14:29.587000Z",
+  "n_particles": null
+ },
+ "J1528": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "sharpen",
+  "status": "completed",
+  "started_at": "2026-12-13T10:54:10.360000Z",
+  "completed_at": "2026-12-13T10:56:50.762000Z",
+  "end_at": "2026-12-13T10:56:50.762000Z",
+  "n_particles": null
+ },
+ "J1530": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_filter",
+  "status": "completed",
+  "started_at": "2026-12-13T10:15:33.776000Z",
+  "completed_at": "2026-12-13T10:16:11.612000Z",
+  "end_at": "2026-12-13T10:16:11.612000Z",
+  "n_particles": null
+ },
+ "J1531": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "local_filter",
+  "status": "completed",
+  "started_at": "2026-12-13T10:15:38.672000Z",
+  "completed_at": "2026-12-13T10:16:15.670000Z",
+  "end_at": "2026-12-13T10:16:15.670000Z",
+  "n_particles": null
+ },
+ "J1533": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "sharpen",
+  "status": "completed",
+  "started_at": "2026-12-13T10:54:06.758000Z",
+  "completed_at": "2026-12-13T10:56:55.493000Z",
+  "end_at": "2026-12-13T10:56:55.493000Z",
+  "n_particles": null
+ },
+ "J1534": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "sharpen",
+  "status": "completed",
+  "started_at": "2026-12-13T10:54:12.293000Z",
+  "completed_at": "2026-12-13T10:56:53.661000Z",
+  "end_at": "2026-12-13T10:56:53.661000Z",
+  "n_particles": null
+ },
+ "J1536": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T11:03:19.096000Z",
+  "completed_at": "2026-12-13T11:03:45.256000Z",
+  "end_at": "2026-12-13T11:03:45.256000Z",
+  "n_particles": null
+ },
+ "J1537": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T11:03:18.968000Z",
+  "completed_at": "2026-12-13T11:03:43.692000Z",
+  "end_at": "2026-12-13T11:03:43.692000Z",
+  "n_particles": null
+ },
+ "J1538": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T11:03:17.861000Z",
+  "completed_at": "2026-12-13T11:03:42.392000Z",
+  "end_at": "2026-12-13T11:03:42.392000Z",
+  "n_particles": null
+ },
+ "J1539": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T11:03:22.945000Z",
+  "completed_at": "2026-12-13T11:03:50.859000Z",
+  "end_at": "2026-12-13T11:03:50.859000Z",
+  "n_particles": null
+ },
+ "J1540": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T11:03:24.868000Z",
+  "completed_at": "2026-12-13T11:03:49.719000Z",
+  "end_at": "2026-12-13T11:03:49.719000Z",
+  "n_particles": null
+ },
+ "J1542": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "validation",
+  "status": "completed",
+  "started_at": "2026-12-13T11:31:49.159000Z",
+  "completed_at": "2026-12-13T11:33:29.297000Z",
+  "end_at": "2026-12-13T11:33:29.297000Z",
+  "n_particles": null
+ },
+ "J1543": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "validation",
+  "status": "completed",
+  "started_at": "2026-12-13T11:31:59.398000Z",
+  "completed_at": "2026-12-13T11:33:34.797000Z",
+  "end_at": "2026-12-13T11:33:34.797000Z",
+  "n_particles": null
+ },
+ "J1544": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "validation",
+  "status": "completed",
+  "started_at": "2026-12-13T11:33:48.460000Z",
+  "completed_at": "2026-12-13T11:35:25.663000Z",
+  "end_at": "2026-12-13T11:35:25.663000Z",
+  "n_particles": null
+ },
+ "J1545": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "validation",
+  "status": "completed",
+  "started_at": "2026-12-13T11:33:51.761000Z",
+  "completed_at": "2026-12-13T11:35:27.500000Z",
+  "end_at": "2026-12-13T11:35:27.500000Z",
+  "n_particles": null
+ },
+ "J1546": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "validation",
+  "status": "completed",
+  "started_at": "2026-12-13T11:36:46.626000Z",
+  "completed_at": "2026-12-13T11:38:22.396000Z",
+  "end_at": "2026-12-13T11:38:22.396000Z",
+  "n_particles": null
+ },
+ "J1547": {
+  "arm": "e2_arm2m",
+  "workspace": "W23",
+  "type": "validation",
+  "status": "completed",
+  "started_at": "2026-12-13T11:36:50.791000Z",
+  "completed_at": "2026-12-13T11:38:31.058000Z",
+  "end_at": "2026-12-13T11:38:31.058000Z",
+  "n_particles": null
+ },
+ "J1206": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "curate_exposures_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T21:15:42.403000Z",
+  "completed_at": "2026-12-11T21:16:05.301000Z",
+  "end_at": "2026-12-11T21:16:05.301000Z",
+  "n_particles": null
+ },
+ "J1207": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-11T21:17:05.234000Z",
+  "end_at": "2026-12-11T21:17:05.234000Z",
+  "n_particles": null
+ },
+ "J1208": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "exposure_sets",
+  "status": "completed",
+  "started_at": "2026-12-11T21:19:44.131000Z",
+  "completed_at": "2026-12-11T21:19:45.487000Z",
+  "end_at": "2026-12-11T21:19:45.487000Z",
+  "n_particles": null
+ },
+ "J1209": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "blob_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-11T21:20:35.722000Z",
+  "completed_at": "2026-12-11T21:26:54.631000Z",
+  "end_at": "2026-12-11T21:26:54.631000Z",
+  "n_particles": null
+ },
+ "J1210": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "inspect_picks_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T21:30:18.686000Z",
+  "completed_at": "2026-12-11T21:30:43.790000Z",
+  "end_at": "2026-12-11T21:30:43.790000Z",
+  "n_particles": null
+ },
+ "J1214": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-11T21:31:57.814000Z",
+  "completed_at": "2026-12-11T21:37:32.482000Z",
+  "end_at": "2026-12-11T21:37:32.482000Z",
+  "n_particles": null
+ },
+ "J1215": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "class_2D_new",
+  "status": "completed",
+  "started_at": "2026-12-11T21:38:03.533000Z",
+  "completed_at": "2026-12-11T22:16:30.368000Z",
+  "end_at": "2026-12-11T22:16:30.368000Z",
+  "n_particles": null
+ },
+ "J1218": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "select_2D",
+  "status": "completed",
+  "started_at": "2026-12-11T22:19:45.786000Z",
+  "completed_at": "2026-12-11T22:19:56.151000Z",
+  "end_at": "2026-12-11T22:19:56.151000Z",
+  "n_particles": null
+ },
+ "J1219": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "template_picker_gpu",
+  "status": "killed",
+  "started_at": "2026-12-11T22:22:49.693000Z",
+  "completed_at": null,
+  "end_at": "2026-12-11T23:24:13.662000Z",
+  "n_particles": null
+ },
+ "J1225": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "exposure_sets",
+  "status": "completed",
+  "started_at": "2026-12-11T23:24:24.758000Z",
+  "completed_at": "2026-12-11T23:24:26.047000Z",
+  "end_at": "2026-12-11T23:24:26.047000Z",
+  "n_particles": null
+ },
+ "J1226": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "template_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-11T23:24:34.703000Z",
+  "completed_at": "2026-12-11T23:29:58.850000Z",
+  "end_at": "2026-12-11T23:29:58.850000Z",
+  "n_particles": null
+ },
+ "J1227": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "template_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-11T23:30:25.375000Z",
+  "completed_at": "2026-12-12T00:03:59.539000Z",
+  "end_at": "2026-12-12T00:03:59.539000Z",
+  "n_particles": null
+ },
+ "J1228": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "template_picker_gpu",
+  "status": "completed",
+  "started_at": "2026-12-12T00:04:15.622000Z",
+  "completed_at": "2026-12-12T00:37:26.252000Z",
+  "end_at": "2026-12-12T00:37:26.252000Z",
+  "n_particles": null
+ },
+ "J1230": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "inspect_picks_v2",
+  "status": "completed",
+  "started_at": "2026-12-11T23:31:38.398000Z",
+  "completed_at": "2026-12-11T23:32:01.873000Z",
+  "end_at": "2026-12-11T23:32:01.873000Z",
+  "n_particles": null
+ },
+ "J1236": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "inspect_picks_v2",
+  "status": "completed",
+  "started_at": "2026-12-12T00:37:51.048000Z",
+  "completed_at": "2026-12-12T00:46:13.847000Z",
+  "end_at": "2026-12-12T00:46:13.847000Z",
+  "n_particles": null
+ },
+ "J1237": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T00:42:05.348000Z",
+  "end_at": "2026-12-12T00:42:05.348000Z",
+  "n_particles": null
+ },
+ "J1238": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T00:42:18.573000Z",
+  "end_at": "2026-12-12T00:42:18.573000Z",
+  "n_particles": null
+ },
+ "J1239": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T00:42:31.833000Z",
+  "end_at": "2026-12-12T00:42:31.833000Z",
+  "n_particles": null
+ },
+ "J1240": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T00:47:35.700000Z",
+  "completed_at": "2026-12-12T03:07:08.924000Z",
+  "end_at": "2026-12-12T03:07:08.924000Z",
+  "n_particles": null
+ },
+ "J1246": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T01:39:37.271000Z",
+  "end_at": "2026-12-12T01:39:37.271000Z",
+  "n_particles": null
+ },
+ "J1247": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T01:40:02.182000Z",
+  "end_at": "2026-12-12T01:40:02.182000Z",
+  "n_particles": null
+ },
+ "J1248": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "homo_abinit",
+  "status": "completed",
+  "started_at": "2026-12-12T01:42:45.038000Z",
+  "completed_at": "2026-12-12T02:03:09.169000Z",
+  "end_at": "2026-12-12T02:03:09.169000Z",
+  "n_particles": null
+ },
+ "J1249": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "particle_sets",
+  "status": "completed",
+  "started_at": "2026-12-12T01:42:34.391000Z",
+  "completed_at": "2026-12-12T01:42:37.123000Z",
+  "end_at": "2026-12-12T01:42:37.123000Z",
+  "n_particles": null
+ },
+ "J1250": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "homo_abinit",
+  "status": "completed",
+  "started_at": "2026-12-12T02:03:14.310000Z",
+  "completed_at": "2026-12-12T02:16:08.832000Z",
+  "end_at": "2026-12-12T02:16:08.832000Z",
+  "n_particles": null
+ },
+ "J1252": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T02:16:14.497000Z",
+  "completed_at": "2026-12-12T02:18:27.658000Z",
+  "end_at": "2026-12-12T02:18:27.658000Z",
+  "n_particles": null
+ },
+ "J1254": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T02:21:44.966000Z",
+  "completed_at": "2026-12-12T02:32:29.419000Z",
+  "end_at": "2026-12-12T02:32:29.419000Z",
+  "n_particles": null
+ },
+ "J1255": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T02:32:51.340000Z",
+  "completed_at": "2026-12-12T02:40:32.271000Z",
+  "end_at": "2026-12-12T02:40:32.271000Z",
+  "n_particles": null
+ },
+ "J1256": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T02:40:38.021000Z",
+  "completed_at": "2026-12-12T04:54:05.414000Z",
+  "end_at": "2026-12-12T04:54:05.414000Z",
+  "n_particles": null
+ },
+ "J1260": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "volume_tools",
+  "status": "completed",
+  "started_at": "2026-12-12T03:02:03.155000Z",
+  "completed_at": "2026-12-12T03:02:10.728000Z",
+  "end_at": "2026-12-12T03:02:10.728000Z",
+  "n_particles": null
+ },
+ "J1261": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "volume_tools",
+  "status": "completed",
+  "started_at": "2026-12-12T03:02:05.968000Z",
+  "completed_at": "2026-12-12T03:02:22.897000Z",
+  "end_at": "2026-12-12T03:02:22.897000Z",
+  "n_particles": null
+ },
+ "J1262": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T03:08:58.175000Z",
+  "completed_at": "2026-12-12T08:10:30.512000Z",
+  "end_at": "2026-12-12T08:10:30.512000Z",
+  "n_particles": null
+ },
+ "J1263": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T04:54:28.768000Z",
+  "completed_at": "2026-12-12T07:10:49.962000Z",
+  "end_at": "2026-12-12T07:10:49.962000Z",
+  "n_particles": null
+ },
+ "J1273": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "remove_duplicate_particles",
+  "status": "completed",
+  "started_at": "2026-12-12T08:15:31.127000Z",
+  "completed_at": "2026-12-12T08:16:43.391000Z",
+  "end_at": "2026-12-12T08:16:43.391000Z",
+  "n_particles": null
+ },
+ "J1274": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "hetero_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T08:17:09.708000Z",
+  "completed_at": "2026-12-12T13:00:38.393000Z",
+  "end_at": "2026-12-12T13:00:38.393000Z",
+  "n_particles": null
+ },
+ "J1321": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "extract_micrographs_multi",
+  "status": "completed",
+  "started_at": "2026-12-12T13:03:22.765000Z",
+  "completed_at": "2026-12-12T14:18:20.861000Z",
+  "end_at": "2026-12-12T14:18:20.861000Z",
+  "n_particles": null
+ },
+ "J1335": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T14:18:46.663000Z",
+  "completed_at": "2026-12-12T14:59:22.345000Z",
+  "end_at": "2026-12-12T14:59:22.345000Z",
+  "n_particles": null
+ },
+ "J1337": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "ctf_refine_global",
+  "status": "completed",
+  "started_at": "2026-12-12T15:00:18.810000Z",
+  "completed_at": "2026-12-12T15:15:53.697000Z",
+  "end_at": "2026-12-12T15:15:53.697000Z",
+  "n_particles": null
+ },
+ "J1338": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "ctf_refine_local",
+  "status": "completed",
+  "started_at": "2026-12-12T15:16:20.018000Z",
+  "completed_at": "2026-12-12T15:24:23.260000Z",
+  "end_at": "2026-12-12T15:24:23.260000Z",
+  "n_particles": null
+ },
+ "J1339": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T15:24:49.273000Z",
+  "completed_at": "2026-12-12T16:11:04.588000Z",
+  "end_at": "2026-12-12T16:11:04.588000Z",
+  "n_particles": null
+ },
+ "J1342": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T16:12:03.090000Z",
+  "completed_at": "2026-12-12T16:13:35.436000Z",
+  "end_at": "2026-12-12T16:13:35.436000Z",
+  "n_particles": null
+ },
+ "J1348": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T16:29:09.193000Z",
+  "completed_at": "2026-12-12T16:29:15.391000Z",
+  "end_at": "2026-12-12T16:29:15.391000Z",
+  "n_particles": null
+ },
+ "J1349": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T16:29:15.026000Z",
+  "completed_at": "2026-12-12T16:29:20.872000Z",
+  "end_at": "2026-12-12T16:29:20.872000Z",
+  "n_particles": null
+ },
+ "J1350": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T16:29:17.682000Z",
+  "completed_at": "2026-12-12T16:29:23.737000Z",
+  "end_at": "2026-12-12T16:29:23.737000Z",
+  "n_particles": null
+ },
+ "J1351": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T16:30:01.967000Z",
+  "completed_at": "2026-12-12T17:48:08.577000Z",
+  "end_at": "2026-12-12T17:48:08.577000Z",
+  "n_particles": null
+ },
+ "J1358": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T17:48:30.875000Z",
+  "completed_at": "2026-12-12T17:49:47.226000Z",
+  "end_at": "2026-12-12T17:49:47.226000Z",
+  "n_particles": null
+ },
+ "J1361": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "class_3D",
+  "status": "completed",
+  "started_at": "2026-12-12T17:51:56.394000Z",
+  "completed_at": "2026-12-12T19:09:46.539000Z",
+  "end_at": "2026-12-12T19:09:46.539000Z",
+  "n_particles": null
+ },
+ "J1366": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T18:11:08.973000Z",
+  "end_at": "2026-12-12T18:11:08.973000Z",
+  "n_particles": null
+ },
+ "J1367": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "snowflake",
+  "status": "completed",
+  "started_at": null,
+  "completed_at": "2026-12-12T18:11:24.543000Z",
+  "end_at": "2026-12-12T18:11:24.543000Z",
+  "n_particles": null
+ },
+ "J1369": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "nonuniform_refine_new",
+  "status": "completed",
+  "started_at": "2026-12-12T19:14:09.995000Z",
+  "completed_at": "2026-12-12T19:38:40.611000Z",
+  "end_at": "2026-12-12T19:38:40.611000Z",
+  "n_particles": null
+ },
+ "J1370": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "particle_subtract",
+  "status": "completed",
+  "started_at": "2026-12-12T19:40:35.358000Z",
+  "completed_at": "2026-12-12T20:06:56.274000Z",
+  "end_at": "2026-12-12T20:06:56.274000Z",
+  "n_particles": null
+ },
+ "J1371": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T19:39:03.208000Z",
+  "completed_at": "2026-12-12T19:40:26.539000Z",
+  "end_at": "2026-12-12T19:40:26.539000Z",
+  "n_particles": null
+ },
+ "J1372": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T19:52:24.574000Z",
+  "completed_at": "2026-12-12T19:52:30.678000Z",
+  "end_at": "2026-12-12T19:52:30.678000Z",
+  "n_particles": null
+ },
+ "J1373": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T19:52:29.890000Z",
+  "completed_at": "2026-12-12T19:52:35.932000Z",
+  "end_at": "2026-12-12T19:52:35.932000Z",
+  "n_particles": null
+ },
+ "J1374": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T19:52:32.567000Z",
+  "completed_at": "2026-12-12T19:52:38.668000Z",
+  "end_at": "2026-12-12T19:52:38.668000Z",
+  "n_particles": null
+ },
+ "J1375": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-12T19:52:35.310000Z",
+  "completed_at": "2026-12-12T19:52:41.482000Z",
+  "end_at": "2026-12-12T19:52:41.482000Z",
+  "n_particles": null
+ },
+ "J1376": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T20:07:27.494000Z",
+  "completed_at": "2026-12-12T20:53:07.818000Z",
+  "end_at": "2026-12-12T20:53:07.818000Z",
+  "n_particles": null
+ },
+ "J1377": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T20:53:27.651000Z",
+  "completed_at": "2026-12-12T20:54:42.375000Z",
+  "end_at": "2026-12-12T20:54:42.375000Z",
+  "n_particles": null
+ },
+ "J1378": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T20:55:06.880000Z",
+  "completed_at": "2026-12-12T21:44:53.548000Z",
+  "end_at": "2026-12-12T21:44:53.548000Z",
+  "n_particles": null
+ },
+ "J1381": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T21:45:16.020000Z",
+  "completed_at": "2026-12-12T21:46:22.537000Z",
+  "end_at": "2026-12-12T21:46:22.537000Z",
+  "n_particles": null
+ },
+ "J1382": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T21:47:42.892000Z",
+  "completed_at": "2026-12-12T23:13:14.762000Z",
+  "end_at": "2026-12-12T23:13:14.762000Z",
+  "n_particles": null
+ },
+ "J1387": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-12T23:13:41.154000Z",
+  "completed_at": "2026-12-12T23:14:48.536000Z",
+  "end_at": "2026-12-12T23:14:48.536000Z",
+  "n_particles": null
+ },
+ "J1388": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "new_local_refine",
+  "status": "completed",
+  "started_at": "2026-12-12T23:21:40.460000Z",
+  "completed_at": "2026-12-13T02:32:03.252000Z",
+  "end_at": "2026-12-13T02:32:03.252000Z",
+  "n_particles": null
+ },
+ "J1398": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T00:59:42.714000Z",
+  "completed_at": "2026-12-13T00:59:49.126000Z",
+  "end_at": "2026-12-13T00:59:49.126000Z",
+  "n_particles": null
+ },
+ "J1399": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T00:59:45.370000Z",
+  "completed_at": "2026-12-13T00:59:51.814000Z",
+  "end_at": "2026-12-13T00:59:51.814000Z",
+  "n_particles": null
+ },
+ "J1400": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T00:59:50.188000Z",
+  "completed_at": "2026-12-13T00:59:56.434000Z",
+  "end_at": "2026-12-13T00:59:56.434000Z",
+  "n_particles": null
+ },
+ "J1401": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T00:59:52.817000Z",
+  "completed_at": "2026-12-13T00:59:59.179000Z",
+  "end_at": "2026-12-13T00:59:59.179000Z",
+  "n_particles": null
+ },
+ "J1405": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T01:44:31.716000Z",
+  "completed_at": "2026-12-13T01:44:38.840000Z",
+  "end_at": "2026-12-13T01:44:38.840000Z",
+  "n_particles": null
+ },
+ "J1406": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T01:44:48.843000Z",
+  "completed_at": "2026-12-13T01:44:55.469000Z",
+  "end_at": "2026-12-13T01:44:55.469000Z",
+  "n_particles": null
+ },
+ "J1407": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T01:45:06.350000Z",
+  "completed_at": "2026-12-13T01:45:12.604000Z",
+  "end_at": "2026-12-13T01:45:12.604000Z",
+  "n_particles": null
+ },
+ "J1408": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "import_volumes",
+  "status": "completed",
+  "started_at": "2026-12-13T01:45:25.227000Z",
+  "completed_at": "2026-12-13T01:45:31.626000Z",
+  "end_at": "2026-12-13T01:45:31.626000Z",
+  "n_particles": null
+ },
+ "J1415": {
+  "arm": "e2x",
+  "workspace": "W24",
+  "type": "local_resolution",
+  "status": "completed",
+  "started_at": "2026-12-13T02:32:32.180000Z",
+  "completed_at": "2026-12-13T02:33:47.450000Z",
+  "end_at": "2026-12-13T02:33:47.450000Z",
+  "n_particles": null
+ }
+}

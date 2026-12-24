@@ -1,0 +1,69 @@
+{
+ "e1_arm2m_J1383": {
+  "set": "consensus",
+  "cc_step1": 0.9936,
+  "other_hand_cc_step1": 0.5194,
+  "hand_margin": 0.4742,
+  "margin_next_distinct_step2": 0.4718,
+  "mirrored": false,
+  "verdict": "correct as delivered"
+ },
+ "e2_arm2m_J1277": {
+  "set": "consensus",
+  "cc_step1": 0.9904,
+  "other_hand_cc_step1": 0.5199,
+  "hand_margin": 0.4705,
+  "margin_next_distinct_step2": 0.4671,
+  "mirrored": false,
+  "verdict": "correct as delivered"
+ },
+ "e2x_J1339": {
+  "set": "consensus",
+  "cc_step1": 0.9884,
+  "other_hand_cc_step1": 0.5158,
+  "hand_margin": 0.4726,
+  "margin_next_distinct_step2": 0.4707,
+  "mirrored": false,
+  "verdict": "correct as delivered"
+ },
+ "e1_arm2m_J1394": {
+  "set": "local",
+  "vs": "e1_arm2m_J1383",
+  "cc_same_hand": 0.5972,
+  "cc_opposite_hand": 0.2101,
+  "mirrored": false,
+  "verdict": "same hand as e1_arm2m_J1383 (inherits flip=False)"
+ },
+ "e2_arm2m_J1380": {
+  "set": "local",
+  "vs": "e2_arm2m_J1277",
+  "cc_same_hand": 0.4211,
+  "cc_opposite_hand": 0.2115,
+  "mirrored": false,
+  "verdict": "same hand as e2_arm2m_J1277 (inherits flip=False)"
+ },
+ "e2_arm2m_J1386": {
+  "set": "local",
+  "vs": "e2_arm2m_J1277",
+  "cc_same_hand": 0.6042,
+  "cc_opposite_hand": 0.2682,
+  "mirrored": false,
+  "verdict": "same hand as e2_arm2m_J1277 (inherits flip=False)"
+ },
+ "e2x_J1351": {
+  "set": "local",
+  "vs": "e2x_J1339",
+  "cc_same_hand": 0.6054,
+  "cc_opposite_hand": 0.2572,
+  "mirrored": false,
+  "verdict": "same hand as e2x_J1339 (inherits flip=False)"
+ },
+ "e2x_J1382": {
+  "set": "local",
+  "vs": "e2x_J1339",
+  "cc_same_hand": 0.6539,
+  "cc_opposite_hand": 0.2545,
+  "mirrored": false,
+  "verdict": "same hand as e2x_J1339 (inherits flip=False)"
+ }
+}

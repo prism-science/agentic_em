@@ -1,0 +1,5 @@
+{"arm2_J264":["eval_rep1/maps/arm2/deliverables/J264_consensus/J264_map_unsharpened.mrc","arm2_J264_orig"],
+ "arm2_J285":["eval_rep1/maps/arm2/deliverables/J285_receptor_local/J285_map_unsharpened.mrc","arm2_J264_orig"],
+ "arm3_J265":["eval_rep1/maps/arm3/deliverables/map1_consensus_J265/J265_008_volume_map.mrc","arm3_J265_orig"],
+ "arm1_J203_orig":["eval_rep1/maps/arm1/deliverables/parent_all_particles_J203/J203_local_refine.mrc","arm1_J203_orig"],
+ "arm1_J203_flip":["eval_rep1/maps/arm1/deliverables/parent_all_particles_J203/J203_local_refine.mrc","arm1_J203_flip"]}

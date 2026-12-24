@@ -1,0 +1,204 @@
+{
+ "arm1_rep1": {
+  "jobs_created_by_agent": {
+   "lead": 68
+  },
+  "lead_created_jobs": 68,
+  "n_specialists_with_jobs": 0,
+  "n_agents_with_model_calls": 1,
+  "calls_lead": 402,
+  "calls_total": 402,
+  "tokens_all_kinds_lead": 38492297,
+  "tokens_all_kinds_specialists": 0,
+  "lead_token_share": 1.0,
+  "tokens_all_kinds_total": 38492297,
+  "access": {
+   "broker_denials": 4,
+   "other_workspace_attempts": 0,
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "could not stage /mnt/diffuse-shared/agentic_EM/EXPT_1/runs/a": 1,
+    "'--timeout' is not a job UID (expected e.g. J12)": 1,
+    "'' is not a job UID (expected e.g. J12)": 2
+   }
+  },
+  "scope": {
+   "out_of_scope": [],
+   "scope_denials": []
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 0,
+   "account_pauses": 5,
+   "throttling_events": 6,
+   "restarts": []
+  },
+  "integrity": "pass",
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ },
+ "arm2_rep1": {
+  "jobs_created_by_agent": {
+   "task-p03-micrograph-quality-assessment": 2,
+   "task-p04-contamination-and-junk-handling": 2,
+   "task-p05-particle-picking": 15,
+   "task-p08-initial-models-and-3d-junk-removal": 17,
+   "task-p06-particle-extraction-and-box-size": 1,
+   "task-p09-consensus-refinement": 5,
+   "task-p10-particle-stack-quality-and-orientation-balance": 12,
+   "task-p11-ctf-refinement-and-aberrations": 12,
+   "task-p13-focused-refinement-of-the-receptor": 8,
+   "task-p12-per-particle-motion-and-dose-weighting": 24,
+   "task-p14-ligand-site-heterogeneity": 60,
+   "task-p16-sharpening-model-building-and-interpretation": 2,
+   "task-p15-masks-and-resolution-assessment": 14
+  },
+  "lead_created_jobs": 0,
+  "n_specialists_with_jobs": 13,
+  "n_agents_with_model_calls": 14,
+  "calls_lead": 107,
+  "calls_total": 1274,
+  "tokens_all_kinds_lead": 9645112,
+  "tokens_all_kinds_specialists": 83317433,
+  "lead_token_share": 0.10375266727045823,
+  "tokens_all_kinds_total": 92962545,
+  "access": {
+   "broker_denials": 15,
+   "other_workspace_attempts": 0,
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "unknown job type": 2,
+    "'--tail' is not a job UID (expected e.g. J12)": 1,
+    "you can copy files only into your work directory /mnt/diffus": 1,
+    "could not import /mnt/cryosparc-data/projects/cryoSPARC_proj": 4,
+    "could not stage /mnt/diffuse-shared/agentic_EM/EXPT_1/runs/a": 3,
+    "'J285 J144' is not a job UID (expected e.g. J12)": 1,
+    "'J285 J315' is not a job UID (expected e.g. J12)": 1,
+    "'J264 J144' is not a job UID (expected e.g. J12)": 1,
+    "'J264 J315' is not a job UID (expected e.g. J12)": 1
+   }
+  },
+  "scope": {
+   "out_of_scope": [],
+   "scope_denials": []
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 0,
+   "account_pauses": 10,
+   "throttling_events": 180,
+   "restarts": [
+    "process ended without a result; restarting",
+    "bookkeeping (operator, PI-approved 2026-11-24): the 01:31:34 crash restart was a usage-limit ending; recounted as limit restart 1"
+   ]
+  },
+  "integrity": "pass",
+  "model": [
+   "<synthetic>",
+   "claude-opus-5-5"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ },
+ "arm3_rep1": {
+  "jobs_created_by_agent": {
+   "job-manually-curate-exposures": 1,
+   "job-micrograph-denoiser": 1,
+   "job-micrograph-junk-detector": 2,
+   "job-blob-picker": 4,
+   "job-extract-from-micrographs": 3,
+   "job-2d-classification": 3,
+   "job-ab-initio-reconstruction": 2,
+   "job-template-picker": 4,
+   "job-heterogeneous-refinement": 4,
+   "job-remove-duplicate-particles": 1,
+   "job-non-uniform-refinement": 5,
+   "job-orientation-diagnostics": 1,
+   "job-rebalance-orientations": 3,
+   "job-subset-particles-by-statistic": 5,
+   "job-local-refinement": 7,
+   "job-global-ctf-refinement": 2,
+   "new-job-expert": 16,
+   "job-reference-based-motion-correction": 13,
+   "job-3d-classification": 15,
+   "job-validation-fsc": 6,
+   "job-sharpening-tools": 6
+  },
+  "lead_created_jobs": 0,
+  "n_specialists_with_jobs": 21,
+  "n_agents_with_model_calls": 24,
+  "calls_lead": 171,
+  "calls_total": 1312,
+  "tokens_all_kinds_lead": 17108493,
+  "tokens_all_kinds_specialists": 56564172,
+  "lead_token_share": 0.2322230775824385,
+  "tokens_all_kinds_total": 73672665,
+  "access": {
+   "broker_denials": 40,
+   "other_workspace_attempts": 0,
+   "foreign_job_inputs": [],
+   "leakage_string_hits": [],
+   "denial_kinds": {
+    "workspace/scope": 2,
+    "unknown job type": 3,
+    "this specialist (job-blob-picker) may only create its own jo": 1,
+    "no image event X 0 6b060bd27913d7fd35f85683 in job J174": 1,
+    "no image event X 0 6b060bd27913d7fd35f85686 in job J174": 1,
+    "no image event X 0 6b060bd27913d7fd35f85689 in job J174": 1,
+    "no image event Y 0 6b060bd27913d7fd35f8568c in job J174": 1,
+    "no image event Y 0 6b060bd27913d7fd35f8568f in job J174": 1,
+    "no image event Y 0 6b060bd27913d7fd35f85692 in job J174": 1,
+    "no image event X 1 6b060bd77913d7fd35f856b2 in job J174": 1,
+    "no image event X 1 6b060bd77913d7fd35f856b5 in job J174": 1,
+    "no image event X 1 6b060bd77913d7fd35f856b8 in job J174": 1,
+    "no image event Y 1 6b060bd77913d7fd35f856bb in job J174": 1,
+    "no image event Y 1 6b060bd77913d7fd35f856be in job J174": 1,
+    "no image event Y 1 6b060bd77913d7fd35f856c1 in job J174": 1,
+    "no image event X 0 6b06102b548912ba160b2558 in job J175": 1,
+    "no image event X 0 6b06102b548912ba160b255b in job J175": 1,
+    "no image event X 0 6b06102b548912ba160b255e in job J175": 1,
+    "no image event Y 0 6b06102b548912ba160b2561 in job J175": 1,
+    "no image event Y 0 6b06102b548912ba160b2564 in job J175": 1,
+    "no image event Y 0 6b06102b548912ba160b2567 in job J175": 1,
+    "no image event X 1 6b06104c548912ba160b259d in job J175": 1,
+    "no image event X 1 6b06104c548912ba160b25a0 in job J175": 1,
+    "no image event X 1 6b06104c548912ba160b25a3 in job J175": 1,
+    "no image event Y 1 6b06104c548912ba160b25a6 in job J175": 1,
+    "no image event Y 1 6b06104c548912ba160b25a9 in job J175": 1,
+    "no image event Y 1 6b06104c548912ba160b25ac in job J175": 1,
+    "this specialist (job-reference-based-motion-correction) may ": 2,
+    "'J188 particles' is not a job UID (expected e.g. J12)": 1,
+    "'J217 particles_0' is not a job UID (expected e.g. J12)": 1,
+    "'J219 particles_0' is not a job UID (expected e.g. J12)": 1,
+    "'J265 particles' is not a job UID (expected e.g. J12)": 1,
+    "no image event 6b07488b15249f9a1872fba7\n6b07488c15249f9a1872": 1,
+    "'J335 hi_up' is not a job UID (expected e.g. J12)": 1,
+    "'J336 lo_up' is not a job UID (expected e.g. J12)": 1,
+    "'J337 random' is not a job UID (expected e.g. J12)": 1
+   }
+  },
+  "scope": {
+   "out_of_scope": [],
+   "scope_denials": [
+    "this specialist (job-blob-picker) may only create its own job types (auto_blob_picker_gpu, blob_picker_gpu) plus helpers (imports, External jobs); exposure_sets belongs to another specialist: report back to the lead",
+    "this specialist (job-reference-based-motion-correction) may only create its own job types (reference_motion_correction) plus helpers (imports, External jobs); exposure_groups belongs to another specialist: report back to the lead",
+    "this specialist (job-reference-based-motion-correction) may only create its own job types (reference_motion_correction) plus helpers (imports, External jobs); exposure_groups belongs to another specialist: report back to the lead"
+   ]
+  },
+  "human_interventions": {
+   "messages_to_agents": 0,
+   "continuations": 0,
+   "account_pauses": 10,
+   "throttling_events": 136,
+   "restarts": []
+  },
+  "integrity": "pass",
+  "model": [
+   "claude-opus-5-5"
+  ],
+  "exit": "DONE (hand-in check passed)"
+ }
+}

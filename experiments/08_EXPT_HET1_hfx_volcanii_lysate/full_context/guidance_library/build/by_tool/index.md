@@ -1,0 +1,37 @@
+# Guidance by tool
+
+- `general.md` — General context and principles
+- `manually_curate_exposures.md` — Manually Curate Exposures
+- `micrograph_denoiser.md` — Micrograph Denoiser
+- `micrograph_junk_detector.md` — Micrograph Junk Detector
+- `blob_picker.md` — Blob Picker
+- `inspect_picks.md` — Inspect Picks
+- `template_picker.md` — Template Picker
+- `cryofilter.md` — cryoFILTER
+- `topaz.md` — Topaz
+- `cryolo.md` — crYOLO
+- `leopard_em.md` — Leopard-EM
+- `extract_from_micrographs.md` — Extract from Micrographs
+- `remove_duplicate_particles.md` — Remove Duplicate Particles
+- `heterogeneous_refinement.md` — Heterogeneous Refinement
+- `ab_initio_reconstruction.md` — Ab-Initio Reconstruction
+- `2d_classification.md` — 2D Classification
+- `subset_particles_by_statistic.md` — Subset Particles by Statistic
+- `homogeneous_refinement.md` — Homogeneous Refinement
+- `non_uniform_refinement.md` — Non-Uniform Refinement
+- `ewald_sphere_correction.md` — Ewald Sphere Correction
+- `global_ctf_refinement.md` — Global CTF Refinement
+- `local_ctf_refinement.md` — Local CTF Refinement
+- `reference_based_motion_correction.md` — Reference Based Motion Correction
+- `relion.md` — RELION
+- `orientation_diagnostics.md` — Orientation Diagnostics
+- `rebalance_orientations.md` — Rebalance Orientations
+- `3d_classification.md` — 3D Classification
+- `cryodrgn.md` — cryoDRGN
+- `maven.md` — MAVEn
+- `local_refinement.md` — Local Refinement
+- `chimerax.md` — ChimeraX
+- `validation_fsc.md` — Validation (FSC)
+- `sharpening_tools.md` — Sharpening Tools
+- `modelangelo.md` — ModelAngelo
+- `phenix.md` — Phenix

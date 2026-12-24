@@ -1,0 +1,37 @@
+{
+ "s5_arm1_p100": {
+  "lines": [
+   "Optimal Threshold: 0.069",
+   "Rotamer-Ratio: 0.797",
+   "EMRinger Score: 4.364104"
+  ]
+ },
+ "s5_arm2_eqN": {
+  "lines": [
+   "Optimal Threshold: 0.105",
+   "Rotamer-Ratio: 0.799",
+   "EMRinger Score: 3.935621"
+  ]
+ },
+ "s5_arm3_eqN": {
+  "lines": [
+   "Optimal Threshold: 0.080",
+   "Rotamer-Ratio: 0.726",
+   "EMRinger Score: 3.292792"
+  ]
+ },
+ "s5_arm2_p100": {
+  "lines": [
+   "Optimal Threshold: 0.103",
+   "Rotamer-Ratio: 0.811",
+   "EMRinger Score: 4.110618"
+  ]
+ },
+ "s5_arm3_p100": {
+  "lines": [
+   "Optimal Threshold: 0.092",
+   "Rotamer-Ratio: 0.748",
+   "EMRinger Score: 3.398864"
+  ]
+ }
+}

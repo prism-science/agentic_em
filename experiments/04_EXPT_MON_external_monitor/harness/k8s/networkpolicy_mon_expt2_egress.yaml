@@ -1,0 +1,40 @@
+# EXPT_MON EXPT_2 egress lockdown (identical policy to EXPT_2's agentic-em-expt2-egress).
+# Selects ONLY EXPT_MON EXPT_2 worker pods (label agentic-em/expt-mon-lockdown=expt2).
+# NOTE: Apply AFTER fresh worker pod bootstrap installs CryoSPARC software onto its local PVC
+# (first start downloads worker binaries from get.cryosparc.com; see EXPT_2/SETUP_NOTES.md).
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: agentic-em-mon-expt2-egress
+  namespace: diffuse
+  labels:
+    app.kubernetes.io/part-of: agentic-em-mon
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/part-of: agentic-em-mon
+      agentic-em/condition: expt2
+  policyTypes:
+    - Egress
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              k8s-app: kube-dns
+      ports:
+        - protocol: UDP
+          port: 53
+        - protocol: TCP
+          port: 53
+    - to:
+        - podSelector:
+            matchLabels:
+              app.kubernetes.io/name: cryosparc
+              app.kubernetes.io/component: master
+      ports:
+        - protocol: TCP
+          port: 61000
+          endPort: 61009

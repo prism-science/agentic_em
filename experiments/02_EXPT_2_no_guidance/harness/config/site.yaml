@@ -1,0 +1,120 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# SITE FACTS — filled in by the PI or by the LLM running on the server.
+# See FILL_IN_GUIDE.md for what each field means and how to find its value.
+#
+# Replace every <<FILL: ...>> with the real value. render_runs.py refuses to
+# render while any <<FILL remains (unless --dry-run).
+#
+# NEVER put secrets here (license ID, passwords, API keys). Give the PATH of
+# the file that holds them; only the broker reads that file.
+#
+# Fields under `agent_facing` are copied into TOOLS.md, which every agent sees.
+# Everything else is for the setup agent only and never reaches the agents.
+# ─────────────────────────────────────────────────────────────────────────────
+
+control_host:
+  # Runs the launcher, gateway and all Claude Code sandboxes. Must be always on (spec/04).
+  kind: workstation           # the PI's always-on Linux workstation
+  hostname: <workstation>                # verified (tailscale 100.99.100.122)
+  repo_path: <AGENTIC_EM_ROOT>   # verified
+  supervisor: "systemd user services of em-gateway (agentic-em-gateway, agentic-em-launcher), linger enabled; runs are transient system units agentic-em-<run>-<n> started via sudo /opt/agentic-em/sbin/start-run"
+  notify: none          # PI may add a webhook later
+
+cryosparc:
+  version: v5.1.2      # after the PRISM rebuild (~2026-11-21); was v5.0.7+260921 (verified 2026-11-02)
+  web_url: https://cryosparc.example.org      # PI-supplied; preprocessing jobs browse as P4-W1-J*
+  master_host: cryosparc-master-0.cryosparc-master.diffuse.svc.cluster.local   # in-cluster pod; web_url (100.102.144.42 via tailscale) proxies the API
+  base_port: 61000            # CRYOSPARC_BASE_PORT in master pod
+  project_uid: P4                            # 2026-11-23: P2 write-locked after the rebuild (failed re-attach); P4 = attached copy of P2 W1 (J1-J6) + W3 canary (J9), PI-approved. Was P2.
+  project_dir: /mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2   # P4 (copy of P2: metadata copied, data hardlinked to P2 J1-J6)
+  preprocessing_workspace_title: preprocessing
+  preprocessing_workspace_uid: W1            # P4-W1 (same jobs J1-J6 as P2-W1)
+  preprocessing_output_jobs: "J5 (session 20210311, J1->J3) and J6 (session 20210312, J2->J4), patch_ctf_estimation_multi; PI-confirmed 2026-11-02"
+  lanes: "one lane per arm: arm1, arm2, arm3 (each the single 2 x H200 target cryosparc-worker-armN-0); tests: st1, st2"
+  credentials_file: /var/lib/agentic-em/gateway/secrets/cryosparc_rmiller   # em-gateway 600; <user> password (PI set 2026-11-02)
+
+cryosparc_tools:
+  # Installed globally on the server. The setup agent finds it (spec/04 D1),
+  # e.g. by running `python -c "import cryosparc, sys; print(cryosparc.__version__, cryosparc.__file__, sys.executable)"`
+  # inside a pod through actl, and checking any module system or shared conda.
+  global_location: /mnt/diffuse-shared/software/cryosparc-tools (venv/bin/python, own CPython 3.12.16; `source .../activate`)
+  version: 5.0.3              # dist-info in shared venv; matches master 5.0.x (import test from gateway still to do, P6)
+
+access:
+  # How the local machine reaches the server. Agents never get raw actl.
+  actl_binary: /opt/agentic-em/gw-bin/actl   # root:emgw 750; the gateway uses kubectl directly (RBAC allows pod specs actl cannot express)
+  actl_version: v0.8.5
+  actl_auth: "/var/lib/agentic-em/gateway/secrets/kube/cluster-oidc.yaml + em-gateway ~/.kube/cache/oidc-login (GitHub OIDC via dex; browser re-login every ~30 days: harness/setup/gw_kube_login.sh)"
+  actl_cluster_or_namespace: "context astera (kctl.example.org:6443), namespace diffuse (always pass -n diffuse)"
+  actl_commands: "create: actl pod up <project> --profile 4x --image <img> --no-attach; delete: actl pod down <project>; list: actl pod list; exec: actl pod exec <project> -- <cmd>; copy: none in actl (attach+scp, or kubectl cp/exec tar); logs: actl pod logs <project>. RBAC also allows raw kubectl create/exec/delete pods in diffuse."
+  gateway_user: em-gateway (uid 2900)
+  observer_user: em-observer (uid 2901)
+  run_users: "em-a{N}r{M} (uid 29NM) for armN_repM; em-st1/em-st2 (2941/2942) for setup_test/setup_test2"
+  gateway_to_cryosparc: "direct from the workstation: cryosparc-tools 5.1.0 since 2026-11-22, was 5.0.3 (local uv venv, Python 3.12) -> https://cryosparc.example.org over Tailscale, as <user> (password set by PI 2026-11-02). Verified test_connection 2026-11-02"
+
+pods:
+  scope: arm                  # one pod per arm; replicates run sequentially, each in a freshly created pod
+  name_pattern: "statefulset cryosparc-worker-arm{N} (pod cryosparc-worker-arm{N}-0); tests cryosparc-worker-st{1,2}"
+  gpus: 2                     # PI decision 2026-11-02 (spec said 4): 3 x 4 GPUs does not fit on diffuse nodes; record as deviation in D8
+  gpu_model: NVIDIA H200 (143771 MiB), driver 580.173.02, CUDA 13.0   # verified in 4x test pod 2026-11-02
+  cpu_cores: "8 requested, limit 48 (profile 4x; node shows 104)"
+  ram_gb: 256
+  local_scratch: "/scratch, node-local NVMe ext4, 439 GB on g424 (PVC cap 1Ti); deleted on pod down"
+  image: "registry.example.org/library/cryosparc:v5.0.7-ubuntu22.04-2026-11-12@sha256:2e39ffc16a110f8830dcb0bfe237639846e1da953d51eab6e8424c236b5cdc7c + env CRYOSPARC_VERSION=v5.1.2 (since 2026-11-22; same for all arms; CryoSPARC worker installed on the pod's local software PVC)"
+  run_as: "container root -> CryoSPARC worker as 1500; every agent command via /agentic/agent-exec as sandbox uid 300NM (setpriv, no caps, no_new_privs) inside bwrap (no network)"
+  mounts: "worker: P2 project dir rw (CryoSPARC writes job dirs), raw ro, exports ro, tools ro, current replicate WORK_DIR rw; agent sandbox: J1-J6 ro, own job dirs ro, raw ro, tools ro, WORK_DIR rw, /scratch/runs/<run> rw"
+  cryosparc_gpu_route: "Route A (PI): per-arm statefulset cryosparc-worker-armN (2 x H200) registered (cryosparcw connect) as the only target of lane armN; broker queues only on the run's lane. Verified for st1 (job J7 ran on cryosparc-worker-st1-0, 2026-11-02)"
+  create_command: "gateway: kubectl apply of emgw.worker.statefulset_manifest(run) (harness/gateway/emgw/worker.py), then cryosparcw connect --lane <lane>"
+
+compute:
+  concurrent_runs: 3          # one per arm, each in its own pod; replicates within an arm are sequential
+  ssd_cache: "/scratch/cryosparc-cache on each arm pod's local-path PVC (1 Ti PVC; quota 800 GB, reserve 50 GB)"
+  cryosparc_output_volume: /mnt/cryosparc-data   # PI-supplied: all CryoSPARC job outputs (P2 project dir) live here, with the raw data
+  output_volume_free_tb: "56 TB free of 182 TB (2026-11-02); same NFS server as /mnt/diffuse-shared and shared with all Astera users. P2 already 2.3 TB. Estimate 2-6 TB per run -> 6-18 TB for 3 concurrent, 18-54 TB for all 9 if nothing is cleaned"
+
+paths:
+  raw_movies_dir: /mnt/cryosparc-data/raw/EMPIAR-10853/   # PI-supplied: 3.7 TB, 12,299 .tif movies + 2 gain references; read-only for runs
+  preprocessed_micrographs_dir: "/mnt/cryosparc-data/projects/cryoSPARC_projects/CS-agenticem-processing-empiar-10853-v2/{J3,J4}/motioncorrected (4161 + 8137 *_patch_aligned_doseweighted.mrc); CTF in {J5,J6}/ctfestimated"
+  work_root: /mnt/diffuse-shared/agentic_EM/EXPT_2/runs   # PI-supplied area /mnt/diffuse-shared/agentic_EM/; one subfolder per run (armN_repM); verify CryoSPARC can read it
+  runs_root: /srv/agentic-em/runs        # rendered dirs deployed from harness/runs via /opt/agentic-em/harness/runs
+  results_root: /srv/agentic-em/results  # harness/results symlinks here
+
+claude_code:
+  # Runs on the LOCAL machine, one sandbox per run.
+  binary: harness/local/claude/2.1.316   # pinned copy, sha256 fd13c700… from downloads.claude.ai (2026-11-23); was ~/.local/share/claude/versions/2.1.316, removed by the auto-updater
+  version: 2.1.316            # verified `claude --version` 2026-11-02
+  model: claude-opus-5-5     # PI-confirmed 2026-11-02
+  account: "Astera claude.ai account (PI) since 2026-11-23: token from `claude setup-token`, stored with local/bin/set-claude-token (test request OK). Before: Davis Lab Team seat (cryosparc-user@example.org, token 2026-11-02, kept as claude_oauth_token.bak-*)"
+  auth_method: "CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token`, read by local/sandbox-run and local/observer-run from ~/.agentic_em_private/claude_oauth_token"
+  auth_secret_location: /etc/agentic-em/credentials/claude_token   # root 600; given to each run unit by systemd LoadCredential (readable only inside that unit)
+  config_isolation: "separate OS user + HOME per run, and CLAUDE_CONFIG_DIR=$HOME/.claude-run (documented env var); do not use --bare (it ignores CLAUDE_CODE_OAUTH_TOKEN and CLAUDE.md)"
+
+isolation:
+  # VERIFIED 2026-11-30 on this workstation. The EXPT_1 text here described a
+  # design that was never built (per-run OS users em-a1r1.., /opt/agentic-em,
+  # /srv/agentic-em, /etc/agentic-em, tinyproxy, an nftables table). None of
+  # those exist: `id em-gateway` fails and all three directories are absent.
+  # reports/setup_report.md 4.2 records why (PI rule: nothing outside the project).
+  # A stale file the next setup agent trusts is worse than a missing one.
+  local_sandbox: "bubblewrap only, one per run, all as the PI's own user (<user>). `bwrap --unshare-all --die-with-parent --clearenv`; new root = /usr ro + a synthetic passwd/group/hosts + the pinned claude binary + the cs/pod clients + the run dir. The repo, <HOME>, /mnt, ~/.kube and ~/.agentic_em_private are ABSENT from the namespace, not merely unreadable. Launcher-written files (CLAUDE.md, .claude/, KICKOFF.txt, run.json) re-bound read-only over the writable run dir. CUDA_VISIBLE_DEVICES='' and no /dev/nvidia*. Verified by local/bin/sandbox-selftest."
+  per_run_os_users: false     # NOT built; isolation is the bwrap namespace, not uid separation
+  settings_tamper_proofing: "--settings /etc/agentic-em/settings.json bound read-only from local/settings/<arm>.json; CLI settings outrank project/user settings and the agent cannot create .claude/settings.local.json (selftest asserts both)"
+  server_side: "NFS is all_squash (every uid 65534), so separation is by MOUNTS, not permissions: each arm pod mounts only the project dir + raw + tools + its own WORK_DIR, and every agent command is re-sandboxed by /agentic/agent-exec (setpriv to uid 300NM, no caps, no_new_privs) inside bwrap with --unshare-net and a bind whitelist. CryoSPARC scope enforced by the broker."
+  anthropic_api_egress: "no network namespace in the sandbox at all. In-sandbox tcp2unix presents 127.0.0.1:3128 and forwards to harness/run/egress-<run>.sock, served by gateway/emgw/egress.py, which allows exactly CONNECT api.anthropic.com:443 and 403s everything else, logging every request. There is no tinyproxy and no nftables rule."
+  pod_egress: "EXPT_2 ONLY: NetworkPolicy agentic-em-expt2-egress (k8s/networkpolicy_expt2_egress.yaml) selects pods labelled app.kubernetes.io/part-of=agentic-em-expt2 and permits egress ONLY to kube-dns and the CryoSPARC master 61000-61009. Namespace `diffuse` otherwise has NO egress restriction: all three pre-existing policies are policyTypes:[Ingress] only (snapshot in k8s/snapshots/). Agent commands additionally run under --unshare-net (belt and braces)."
+  exec_path_pinning: "EXPT_2 ONLY: gateway/emgw/execpin.py. CryoSPARC job types taking an absolute path to an external binary (topaz_*, deepemhancer, motion_correction_motioncor2, ctf_estimation_gctf) would run that binary as uid 1500 OUTSIDE agent-exec's sandbox, with the pod's network. The gateway now substitutes a canonical path and REJECTS any caller-supplied value."
+  deidentification: "EXPT_2 ONLY: gateway/emgw/deident.py rewrites real<->neutral at the gateway boundary (project dir -> /project, raw dir -> /data/movies, project title -> X2_C14). Needed because `cs job J1` returns params_set.blob_paths = <raw dir>/20210311*.tif, verified 2026-11-30."
+# ── Copied into TOOLS.md for every agent (identical in every arm) ────────────
+agent_facing:
+  project_name: X2_C14        # neutral display name; the real CryoSPARC uid/dir never reaches an agent
+  cryosparc_version: v5.1.2
+  cryosparc_client: "the `cs` command on your PATH (run `cs help`)"
+  pod_client: "the `pod` command on your PATH (run `pod help`)"
+  gpu_count: 2
+  gpu_model: NVIDIA H200 (141 GB)
+  lanes: "your own lane only; `cs queue J` picks it automatically (`cs info` shows its name)"
+  preprocessed_micrographs_dir: "/project/J3/motioncorrected and .../J4/motioncorrected (read only; CTF results in J5, J6)"
+  raw_movies_dir: /data/movies/ (read only)
+  python_env: "`python3` in your pod (Python 3.12.16 with numpy, scipy, pandas, matplotlib, mrcfile, starfile, scikit-image, cryosparc-tools 5.0.3 for offline .cs files)"
+  pod_cpu_ram: "24 CPU cores, 240 GiB RAM (shared between your commands and your CryoSPARC jobs)"
+  pod_scratch: "/scratch in your pod (node-local NVMe, private to you)"

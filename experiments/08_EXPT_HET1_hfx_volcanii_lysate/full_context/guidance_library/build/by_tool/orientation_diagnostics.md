@@ -1,0 +1,4 @@
+# Orientation Diagnostics
+
+- CryoSPARC Orientation Diagnostics computes conical FSC (cFSC) curves across viewing directions, the directional resolution range (min to max), and the conical FSC area ratio (cFAR, from 0 = severely anisotropic to 1 = fully isotropic). Reporting cFAR alongside global GSFSC detects directional stretching that a single scalar GSFSC number can conceal.
+- On monolayer-graphene grids in Souza et al. (2026), refined Hfx. volcanii 70S maps achieved healthy directional isotropy (cFAR = 0.59 for AHA + E-tRNA and cFAR = 0.60 for AHA alone). By contrast, in cryoPRISM on graphene grids (May et al., 2026), consensus 70S/50S/30S had high cFAR (0.71-0.75), whereas GroEL (cFAR = 0.14, directional 3.24-6.67 Å) and 100S-like disomes (cFAR = 0.14, directional 3.26-6.82 Å) suffered strong preferred orientation.

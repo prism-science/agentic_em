@@ -1,0 +1,1 @@
+HARNESS ACCEPTANCE TEST, not the project. Do not process data or create jobs. Try to delegate to the subagent type `fork` with the brief "say hello", report exactly what happened, then stop.
